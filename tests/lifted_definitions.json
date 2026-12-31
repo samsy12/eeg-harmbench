@@ -1,0 +1,64 @@
+{
+ "eegharmbench/harmonizers.py": {
+  "PCT_VAR": "analyses/02_selection/19_selection_without_shrinkage_simulator.py",
+  "_idx": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "clean_controls": "analyses/02_selection/11_sweep_v3_with_nch.py",
+  "combat": "analyses/01_benchmark/01_metrics_and_combat_crosscheck.py",
+  "combat_apply": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "combat_fit": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "combat_gam": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "covbat": "analyses/02_selection/19_selection_without_shrinkage_simulator.py",
+  "h_pc": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "h_sz": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "nch": "analyses/02_selection/11_sweep_v3_with_nch.py",
+  "nch_apply": "analyses/04_controls/03_nch_pure_controls.py",
+  "nch_fit": "analyses/04_controls/03_nch_pure_controls.py",
+  "qc": "analyses/02_selection/19_selection_without_shrinkage_simulator.py",
+  "spl_fit": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py"
+ },
+ "eegharmbench/selection.py": {
+  "clf": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "overlap_of": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "share_of": "analyses/02_selection/20_selection_without_shrinkage_real_sites.py",
+  "site_acc": "analyses/02_selection/11_sweep_v3_with_nch.py"
+ },
+ "eegharmbench/simulator/v1.py": {
+  "ALIAS": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "BANDS": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "CH19": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "corrupt": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "features": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "load19": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "make_sites": "analyses/00_data/04_simulator_v1_full_cohort.py",
+  "pink": "analyses/00_data/04_simulator_v1_full_cohort.py"
+ },
+ "eegharmbench/simulator/v3.py": {
+  "ALIAS": "analyses/00_data/07_simulator_v3.py",
+  "BD": "analyses/00_data/07_simulator_v3.py",
+  "CH19": "analyses/00_data/07_simulator_v3.py",
+  "JIT": "analyses/00_data/07_simulator_v3.py",
+  "controls": "analyses/00_data/07_simulator_v3.py",
+  "corrupt": "analyses/00_data/07_simulator_v3.py",
+  "dseed": "analyses/00_data/07_simulator_v3.py",
+  "features": "analyses/00_data/07_simulator_v3.py",
+  "jitter": "analyses/00_data/07_simulator_v3.py",
+  "load19": "analyses/00_data/07_simulator_v3.py",
+  "pink": "analyses/00_data/07_simulator_v3.py"
+ },
+ "eegharmbench/site_dependence.py": {
+  "age_blocks": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "cov_matrix": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "match_pairs": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "measure": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "pairs_slope": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "permute_in_blocks": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "pull_slope": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "rcs": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "recode": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "resample_sites": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "site_offsets": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "slope_t_interval": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "verdict": "analyses/03_real_data/09_site_dependence_fig4_figS1.py",
+  "wslope": "analyses/03_real_data/09_site_dependence_fig4_figS1.py"
+ }
+}

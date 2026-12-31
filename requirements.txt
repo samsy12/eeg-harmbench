@@ -1,0 +1,22 @@
+# Environment of the analyses as recorded for the Google Colab runs of 20-30 November 2026 (Python 3.13.18).
+# The runs of August and September 2026 used the Colab runtime of their day; its versions were not recorded.
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+statsmodels==0.15.0
+mne==1.13.2
+fooof==1.1.0
+# installed by the cells without a pinned version (the versions that ran were not recorded):
+neuroCombat
+neuroHarmonize
+synapseclient
+awscli
+requests
+tqdm
+torch
+h5py
+huggingface_hub
+ipython
+pytest

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eegharmbench"
+version = "1.0.0"
+description = "EEG-HarmBench: ground-truth evaluation of multi-site harmonization (simulator, metric suites with the Destroyer null, harmonization methods, selection criterion)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Samayan Bhattacharya"}, {name = "Kseniia Kriukova"}, {name = "Dominique Duncan"}]
+keywords = ["harmonization", "site effects", "ComBat", "EEG", "confounding", "identifiability"]
+dependencies = ["numpy", "scipy", "pandas", "scikit-learn"]
+
+[project.optional-dependencies]
+eeg = ["mne>=1.6", "fooof==1.1.0"]
+combat = ["neuroCombat"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["eegharmbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not slow'"
+markers = ["slow: reruns of two analyses against their saved results (a few minutes; run with -m slow)"]

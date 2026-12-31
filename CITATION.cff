@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its result tables, please cite the paper named under preferred-citation."
+title: "EEG-HarmBench: ground-truth evaluation of multi-site harmonization"
+type: software
+abstract: "Code, result tables and figures of the paper 'Ground-truth evaluation reveals failure modes and identifiability limits in multi-site harmonization'. EEG-HarmBench is a ground-truth benchmark for multi-site harmonization: it applies parameterized site effects to the recordings of a single-site resting-state EEG cohort, so that every subject exists at every simulated site and the error of a harmonization method against the truth can be computed. The repository holds the library (simulator, metrics with the Destroyer null, harmonization methods, the site-removal criterion, a measure of site dependence), the analyses of the paper as they were run, their result tables, the figure scripts, and the dated plans that were fixed before the prespecified tests."
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Bhattacharya
+    given-names: Samayan
+    affiliation: "Department of Neurology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA"
+  - family-names: Kriukova
+    given-names: Kseniia
+    affiliation: "Department of Neurology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA"
+  - family-names: Duncan
+    given-names: Dominique
+    affiliation: "Department of Neurology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA"
+keywords:
+  - multi-site harmonization
+  - site effects
+  - ComBat
+  - electroencephalography
+  - confounding
+  - identifiability
+preferred-citation:
+  type: unpublished
+  title: "Ground-truth evaluation reveals failure modes and identifiability limits in multi-site harmonization"
+  authors:
+    - family-names: Bhattacharya
+      given-names: Samayan
+    - family-names: Kriukova
+      given-names: Kseniia
+    - family-names: Duncan
+      given-names: Dominique
+  year: 2026
+  notes: "Manuscript submitted for publication."
