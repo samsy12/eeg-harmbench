@@ -1,0 +1,3 @@
+# No conversion of line endings, on any system: git stores and checks out every file byte for byte,
+# so that the SHA-256 values of MANIFEST.sha256 hold for a clone as they do for a download.
+* -text
