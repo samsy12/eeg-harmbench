@@ -1,0 +1,6 @@
+lam,"inside folds, with shrinkage","inside folds, without","covariates removed, with shrinkage","covariates removed, without","uncorrected, inside folds","uncorrected, covariates removed",n
+0.0,0.222,0.416,0.217,0.34,0.324,0.33,100
+0.25,0.239,0.45,0.229,0.338,0.355,0.343,100
+0.5,0.263,0.546,0.219,0.347,0.371,0.336,100
+0.75,0.354,0.687,0.223,0.356,0.448,0.329,100
+1.0,0.937,0.973,0.271,0.347,0.57,0.331,100

@@ -1,0 +1,15 @@
+site,outcome,n,ages,distinct_ages,r,R2_line,R2_curve,F,p
+NYU (placebo of Cell 86),mean of the features,167,7.2-30.1,154,-0.7539,0.5684,0.622,4.5345,0.0007
+NYU (placebo of Cell 86),fixed age score,167,7.2-30.1,154,0.7753,0.6011,0.6206,1.6492,0.15
+Cuba90 (placebo of Cell 86),mean of the features,190,6.0-78.9,188,-0.615,0.3783,0.6016,20.5134,0.0
+Cuba90 (placebo of Cell 86),fixed age score,190,6.0-78.9,188,0.8796,0.7738,0.8044,5.7438,0.0001
+UM_1 (ABIDE-I),mean of the features,97,8.9-18.9,51,-0.2755,0.0759,0.1116,0.7233,0.6076
+UM_1 (ABIDE-I),fixed age score,97,8.9-18.9,51,0.553,0.3058,0.3374,0.8569,0.5134
+5 (ADHD-200),mean of the features,247,7.3-17.4,213,-0.4788,0.2292,0.2402,0.6938,0.6286
+5 (ADHD-200),fixed age score,247,7.3-17.4,213,0.5133,0.2634,0.2872,1.5995,0.1609
+Switzerland (HarMNqEEG),mean of the features,204,19.0-84.6,117,-0.0973,0.0095,0.0167,0.288,0.9193
+Switzerland (HarMNqEEG),fixed age score,204,19.0-84.6,117,0.6106,0.3729,0.3877,0.9573,0.4452
+Germany (HarMNqEEG),mean of the features,200,22.5-72.5,8,-0.2001,0.04,0.076,1.5015,0.1911
+Germany (HarMNqEEG),fixed age score,200,22.5-72.5,8,0.7145,0.5105,0.5258,1.2428,0.2907
+"NYU, ages to 18.9",mean of the features,125,7.2-17.7,111,-0.644,0.4148,0.4248,0.4114,0.8401
+"NYU, ages to 18.9",fixed age score,125,7.2-17.7,111,0.58,0.3364,0.3622,0.9553,0.4483

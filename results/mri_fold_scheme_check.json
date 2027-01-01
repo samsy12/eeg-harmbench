@@ -1,0 +1,823 @@
+{
+ "run_at": "2026-11-20 02:18:38",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1"
+ },
+ "alpha": 10.0,
+ "kfold": 5,
+ "n_fold_seeds": 20,
+ "results": {
+  "ABIDE-I": {
+   "n": 1027,
+   "largest": "NYU",
+   "schemes": {
+    "G1  GroupKFold; reference: GroupKFold on the site's own rows": {
+     "pooled": 0.5936305507605824,
+     "floor": 0.4824728029433488,
+     "floor_over_pooled": 0.8127492803818571,
+     "within": 0.18764471856757348,
+     "ref": {
+      "MAX_MUN": 0.6839764266998558,
+      "NYU": 0.5730093886076162,
+      "PITT": 0.48276197381630914,
+      "UCLA_1": 0.25995643838443117,
+      "UM_1": 0.24962932572809604,
+      "USM": 0.25231887135143005,
+      "YALE": 0.011551412864883481
+     },
+     "per": {
+      "CALTECH": 0.08219517021107614,
+      "CMU": 0.43185385738737625,
+      "KKI": -8.809293966740636,
+      "LEUVEN_1": 0.05170537205472736,
+      "LEUVEN_2": -5.210670882453116,
+      "MAX_MUN": 0.38522485778585247,
+      "NYU": 0.5617941816575818,
+      "OHSU": -2.5239397816915945,
+      "OLIN": -0.20802664915631164,
+      "PITT": 0.4439006405359357,
+      "SBL": 0.1252499579109816,
+      "SDSU": -3.3889875783597168,
+      "STANFORD": -9.371646208362415,
+      "TRINITY": -0.0622953768160186,
+      "UCLA_1": -1.1695850779551944,
+      "UCLA_2": -3.2850090024045446,
+      "UM_1": -0.7919835527641352,
+      "UM_2": -1.270988841068867,
+      "USM": 0.5155248852171652,
+      "YALE": -2.2670299268106158
+     }
+    },
+    "G2  GroupKFold; reference: the pooled folds within the site": {
+     "pooled": 0.5936305507605824,
+     "floor": 0.4824728029433488,
+     "floor_over_pooled": 0.8127492803818571,
+     "within": 0.18764471856757348,
+     "ref": {
+      "MAX_MUN": 0.6839764266998558,
+      "NYU": 0.5730093886076162,
+      "PITT": 0.48276197381630914,
+      "UCLA_1": 0.25995643838443117,
+      "UM_1": 0.24962932572809604,
+      "USM": 0.25231887135143005,
+      "YALE": 0.011551412864883481
+     },
+     "per": {
+      "CALTECH": 0.08219517021107614,
+      "CMU": 0.43185385738737625,
+      "KKI": -8.809293966740636,
+      "LEUVEN_1": 0.05170537205472736,
+      "LEUVEN_2": -5.210670882453116,
+      "MAX_MUN": 0.38522485778585247,
+      "NYU": 0.5617941816575818,
+      "OHSU": -2.5239397816915945,
+      "OLIN": -0.20802664915631164,
+      "PITT": 0.4439006405359357,
+      "SBL": 0.1252499579109816,
+      "SDSU": -3.3889875783597168,
+      "STANFORD": -9.371646208362415,
+      "TRINITY": -0.0622953768160186,
+      "UCLA_1": -1.1695850779551944,
+      "UCLA_2": -3.2850090024045446,
+      "UM_1": -0.7919835527641352,
+      "UM_2": -1.270988841068867,
+      "USM": 0.5155248852171652,
+      "YALE": -2.2670299268106158
+     }
+    },
+    "K0  KFold(shuffle=True, random_state=0), pooled and within the site": {
+     "pooled": 0.5975493422164189,
+     "floor": 0.48091144034244526,
+     "floor_over_pooled": 0.8048062417049235,
+     "within": 0.195478602098777,
+     "ref": {
+      "MAX_MUN": 0.7021881997651407,
+      "NYU": 0.6116289114019484,
+      "PITT": 0.47835274753871593,
+      "UCLA_1": 0.3820570455425264,
+      "UM_1": 0.3463515637347854,
+      "USM": 0.23742068604757327,
+      "YALE": 0.06033899007633092
+     },
+     "per": {
+      "CALTECH": 0.12657306602782137,
+      "CMU": 0.41475662518966905,
+      "KKI": -7.91410199985982,
+      "LEUVEN_1": 0.07211972044183834,
+      "LEUVEN_2": -5.081660943360738,
+      "MAX_MUN": 0.379470278215572,
+      "NYU": 0.5689878677930619,
+      "OHSU": -2.729276908893223,
+      "OLIN": -0.12850477009014405,
+      "PITT": 0.45025725518339577,
+      "SBL": 0.08269263801248494,
+      "SDSU": -3.0959634335315656,
+      "STANFORD": -8.953281502288176,
+      "TRINITY": -0.11210238647995263,
+      "UCLA_1": -1.1006030467744252,
+      "UCLA_2": -3.5979963516286952,
+      "UM_1": -0.8749863356510317,
+      "UM_2": -1.25746527529214,
+      "USM": 0.5163628212578251,
+      "YALE": -2.120848385423989
+     }
+    },
+    "K42  KFold(shuffle=True, random_state=42), pooled and within the site": {
+     "pooled": 0.6062249652241927,
+     "floor": 0.48840994205706123,
+     "floor_over_pooled": 0.8056579159131769,
+     "within": 0.2128216582346959,
+     "ref": {
+      "MAX_MUN": 0.6711788206290938,
+      "NYU": 0.6095485684030411,
+      "PITT": 0.4314100784902104,
+      "UCLA_1": 0.22088935986253366,
+      "UM_1": 0.23043977669997473,
+      "USM": 0.2582248684894185,
+      "YALE": -0.08844892257300785
+     },
+     "per": {
+      "CALTECH": 0.07954829916468398,
+      "CMU": 0.4429175121475919,
+      "KKI": -8.015228843003081,
+      "LEUVEN_1": 0.09445312466684896,
+      "LEUVEN_2": -4.68144723521104,
+      "MAX_MUN": 0.4016197894978446,
+      "NYU": 0.5704889268022328,
+      "OHSU": -2.602183131745619,
+      "OLIN": -0.050092599503022806,
+      "PITT": 0.4359213016410025,
+      "SBL": 0.10545905020581936,
+      "SDSU": -3.3164437507544537,
+      "STANFORD": -7.29037693928038,
+      "TRINITY": -0.0241821345633082,
+      "UCLA_1": -0.9619327073899877,
+      "UCLA_2": -2.8599306237047784,
+      "UM_1": -0.7412869398621509,
+      "UM_2": -1.264895179306023,
+      "USM": 0.5217167868326213,
+      "YALE": -1.9698836569672933
+     }
+    }
+   },
+   "september": {
+    "pooled": [
+     0.594,
+     3
+    ],
+    "floor_over_pooled": [
+     0.807,
+     3
+    ],
+    "within": [
+     0.189,
+     3
+    ],
+    "ref": [
+     0.573,
+     3
+    ],
+    "per": {
+     "UM_1": [
+      -0.81,
+      2
+     ],
+     "UCLA_1": [
+      -1.23,
+      2
+     ],
+     "NYU": [
+      0.58,
+      2
+     ],
+     "USM": [
+      0.51,
+      2
+     ]
+    }
+   },
+   "reproduced_by": [],
+   "groupkfold_is_reverse_round_robin": true,
+   "random": {
+    "pooled": [
+     0.5974791415313951,
+     0.5911214603041623,
+     0.6043627373823603
+    ],
+    "within": [
+     0.19533826699891693,
+     0.18262890626258954,
+     0.20909896051375676
+    ],
+    "ref": [
+     0.6122886037191655,
+     0.5888201015791223,
+     0.6372807362082458
+    ]
+   },
+   "per_site": [
+    {
+     "site": "NYU",
+     "n": 175,
+     "age_mean": 15.3,
+     "age_sd": 6.5,
+     "pooled_in_site": 0.562,
+     "random_mean": 0.574,
+     "random_min": 0.553,
+     "random_max": 0.589,
+     "negative_in": "0 of 20",
+     "own_reference": 0.573,
+     "own_ref_random_mean": 0.612,
+     "own_ref_min": 0.589,
+     "own_ref_max": 0.637
+    },
+    {
+     "site": "UM_1",
+     "n": 100,
+     "age_mean": 13.4,
+     "age_sd": 2.9,
+     "pooled_in_site": -0.792,
+     "random_mean": -0.802,
+     "random_min": -0.955,
+     "random_max": -0.715,
+     "negative_in": "20 of 20",
+     "own_reference": 0.25,
+     "own_ref_random_mean": 0.298,
+     "own_ref_min": 0.245,
+     "own_ref_max": 0.386
+    },
+    {
+     "site": "UCLA_1",
+     "n": 72,
+     "age_mean": 13.2,
+     "age_sd": 2.4,
+     "pooled_in_site": -1.17,
+     "random_mean": -1.043,
+     "random_min": -1.253,
+     "random_max": -0.908,
+     "negative_in": "20 of 20",
+     "own_reference": 0.26,
+     "own_ref_random_mean": 0.248,
+     "own_ref_min": 0.126,
+     "own_ref_max": 0.336
+    },
+    {
+     "site": "USM",
+     "n": 71,
+     "age_mean": 22.7,
+     "age_sd": 8.3,
+     "pooled_in_site": 0.516,
+     "random_mean": 0.519,
+     "random_min": 0.503,
+     "random_max": 0.535,
+     "negative_in": "0 of 20",
+     "own_reference": 0.252,
+     "own_ref_random_mean": 0.27,
+     "own_ref_min": 0.158,
+     "own_ref_max": 0.371
+    },
+    {
+     "site": "PITT",
+     "n": 56,
+     "age_mean": 18.9,
+     "age_sd": 6.9,
+     "pooled_in_site": 0.444,
+     "random_mean": 0.444,
+     "random_min": 0.414,
+     "random_max": 0.482,
+     "negative_in": "0 of 20",
+     "own_reference": 0.483,
+     "own_ref_random_mean": 0.444,
+     "own_ref_min": 0.346,
+     "own_ref_max": 0.52
+    },
+    {
+     "site": "YALE",
+     "n": 56,
+     "age_mean": 12.7,
+     "age_sd": 2.9,
+     "pooled_in_site": -2.267,
+     "random_mean": -2.183,
+     "random_min": -2.461,
+     "random_max": -1.9,
+     "negative_in": "20 of 20",
+     "own_reference": 0.012,
+     "own_ref_random_mean": -0.072,
+     "own_ref_min": -0.272,
+     "own_ref_max": 0.166
+    },
+    {
+     "site": "MAX_MUN",
+     "n": 52,
+     "age_mean": 25.3,
+     "age_sd": 11.8,
+     "pooled_in_site": 0.385,
+     "random_mean": 0.386,
+     "random_min": 0.359,
+     "random_max": 0.415,
+     "negative_in": "0 of 20",
+     "own_reference": 0.684,
+     "own_ref_random_mean": 0.682,
+     "own_ref_min": 0.631,
+     "own_ref_max": 0.746
+    },
+    {
+     "site": "KKI",
+     "n": 48,
+     "age_mean": 10.0,
+     "age_sd": 1.3,
+     "pooled_in_site": -8.809,
+     "random_mean": -8.313,
+     "random_min": -9.085,
+     "random_max": -7.607,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "TRINITY",
+     "n": 47,
+     "age_mean": 17.0,
+     "age_sd": 3.4,
+     "pooled_in_site": -0.062,
+     "random_mean": -0.069,
+     "random_min": -0.132,
+     "random_max": -0.016,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "STANFORD",
+     "n": 38,
+     "age_mean": 10.0,
+     "age_sd": 1.6,
+     "pooled_in_site": -9.372,
+     "random_mean": -8.315,
+     "random_min": -10.098,
+     "random_max": -6.877,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "CALTECH",
+     "n": 37,
+     "age_mean": 27.7,
+     "age_sd": 10.3,
+     "pooled_in_site": 0.082,
+     "random_mean": 0.084,
+     "random_min": 0.044,
+     "random_max": 0.108,
+     "negative_in": "0 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "SDSU",
+     "n": 36,
+     "age_mean": 14.4,
+     "age_sd": 1.8,
+     "pooled_in_site": -3.389,
+     "random_mean": -3.456,
+     "random_min": -3.752,
+     "random_max": -3.093,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "LEUVEN_2",
+     "n": 34,
+     "age_mean": 14.1,
+     "age_sd": 1.4,
+     "pooled_in_site": -5.211,
+     "random_mean": -4.981,
+     "random_min": -5.578,
+     "random_max": -4.194,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "OLIN",
+     "n": 34,
+     "age_mean": 16.6,
+     "age_sd": 3.4,
+     "pooled_in_site": -0.208,
+     "random_mean": -0.155,
+     "random_min": -0.331,
+     "random_max": -0.072,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "UM_2",
+     "n": 34,
+     "age_mean": 16.0,
+     "age_sd": 3.3,
+     "pooled_in_site": -1.271,
+     "random_mean": -1.312,
+     "random_min": -1.519,
+     "random_max": -1.118,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "SBL",
+     "n": 30,
+     "age_mean": 34.4,
+     "age_sd": 8.5,
+     "pooled_in_site": 0.125,
+     "random_mean": 0.089,
+     "random_min": 0.037,
+     "random_max": 0.134,
+     "negative_in": "0 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "LEUVEN_1",
+     "n": 29,
+     "age_mean": 22.6,
+     "age_sd": 3.5,
+     "pooled_in_site": 0.052,
+     "random_mean": 0.09,
+     "random_min": -0.006,
+     "random_max": 0.22,
+     "negative_in": "1 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "CMU",
+     "n": 27,
+     "age_mean": 26.6,
+     "age_sd": 5.6,
+     "pooled_in_site": 0.432,
+     "random_mean": 0.416,
+     "random_min": 0.344,
+     "random_max": 0.488,
+     "negative_in": "0 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "OHSU",
+     "n": 26,
+     "age_mean": 10.7,
+     "age_sd": 1.8,
+     "pooled_in_site": -2.524,
+     "random_mean": -2.746,
+     "random_min": -3.292,
+     "random_max": -2.306,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "UCLA_2",
+     "n": 25,
+     "age_mean": 12.5,
+     "age_sd": 1.5,
+     "pooled_in_site": -3.285,
+     "random_mean": -3.322,
+     "random_min": -4.048,
+     "random_max": -2.785,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    }
+   ]
+  },
+  "ADHD-200": {
+   "n": 536,
+   "largest": "5",
+   "schemes": {
+    "G1  GroupKFold; reference: GroupKFold on the site's own rows": {
+     "pooled": 0.6277174679272023,
+     "floor": 0.43695310203889515,
+     "floor_over_pooled": 0.6960983632999194,
+     "within": 0.32589540196789135,
+     "ref": {
+      "3": 0.1556676111619707,
+      "4": 0.21236403383277158,
+      "5": 0.6364978450990557
+     },
+     "per": {
+      "1": -1.121157403825071,
+      "2": 0.002222875885413589,
+      "3": -0.7427594316558208,
+      "4": 0.16538126969332612,
+      "5": 0.5607611249360229,
+      "6": -2.282381916591921,
+      "7": 0.5113556310582537
+     }
+    },
+    "G2  GroupKFold; reference: the pooled folds within the site": {
+     "pooled": 0.6277174679272023,
+     "floor": 0.43695310203889515,
+     "floor_over_pooled": 0.6960983632999194,
+     "within": 0.32589540196789135,
+     "ref": {
+      "3": 0.11652302925279501,
+      "4": 0.21236403383277158,
+      "5": 0.6364978450990557
+     },
+     "per": {
+      "1": -1.121157403825071,
+      "2": 0.002222875885413589,
+      "3": -0.7427594316558208,
+      "4": 0.16538126969332612,
+      "5": 0.5607611249360229,
+      "6": -2.282381916591921,
+      "7": 0.5113556310582537
+     }
+    },
+    "K0  KFold(shuffle=True, random_state=0), pooled and within the site": {
+     "pooled": 0.6215181269247598,
+     "floor": 0.4302762277382338,
+     "floor_over_pooled": 0.6922987586335072,
+     "within": 0.31467004510989594,
+     "ref": {
+      "3": 0.1647932985170092,
+      "4": 0.14211546533457442,
+      "5": 0.6248145273300887
+     },
+     "per": {
+      "1": -1.1882550707751394,
+      "2": -0.03328852944785088,
+      "3": -0.7725093118708886,
+      "4": 0.11872809873004786,
+      "5": 0.5664057437239183,
+      "6": -2.1761090588334846,
+      "7": 0.46812562917016387
+     }
+    },
+    "K42  KFold(shuffle=True, random_state=42), pooled and within the site": {
+     "pooled": 0.6357149241587576,
+     "floor": 0.43742400946278615,
+     "floor_over_pooled": 0.688082020477386,
+     "within": 0.3403766670120374,
+     "ref": {
+      "3": 0.2639902696800517,
+      "4": 0.17537165740370952,
+      "5": 0.6538481608953091
+     },
+     "per": {
+      "1": -1.171968357207815,
+      "2": 0.1182974534980007,
+      "3": -0.655898061437364,
+      "4": 0.1983438572374121,
+      "5": 0.559188605366032,
+      "6": -2.0230163653436,
+      "7": 0.504894628422556
+     }
+    }
+   },
+   "september": {
+    "pooled": [
+     0.618,
+     3
+    ],
+    "floor": [
+     0.435,
+     3
+    ],
+    "floor_over_pooled": [
+     0.704,
+     3
+    ],
+    "within": [
+     0.308,
+     3
+    ],
+    "ref": [
+     0.631,
+     3
+    ],
+    "per": {
+     "3": [
+      -0.592,
+      3
+     ],
+     "5": [
+      0.545,
+      3
+     ]
+    }
+   },
+   "reproduced_by": [],
+   "groupkfold_is_reverse_round_robin": true,
+   "random": {
+    "pooled": [
+     0.6268188309662749,
+     0.6139034286424248,
+     0.6416765363664113
+    ],
+    "within": [
+     0.3242682095665991,
+     0.30088185285663804,
+     0.3511715602843275
+    ],
+    "ref": [
+     0.6376994126994814,
+     0.6010592048202809,
+     0.6612017218832378
+    ]
+   },
+   "per_site": [
+    {
+     "site": "5",
+     "n": 259,
+     "age_mean": 11.4,
+     "age_sd": 2.9,
+     "pooled_in_site": 0.561,
+     "random_mean": 0.56,
+     "random_min": 0.538,
+     "random_max": 0.583,
+     "negative_in": "0 of 20",
+     "own_reference": 0.636,
+     "own_ref_random_mean": 0.638,
+     "own_ref_min": 0.601,
+     "own_ref_max": 0.661
+    },
+    {
+     "site": "3",
+     "n": 83,
+     "age_mean": 10.2,
+     "age_sd": 1.3,
+     "pooled_in_site": -0.743,
+     "random_mean": -0.653,
+     "random_min": -0.799,
+     "random_max": -0.505,
+     "negative_in": "20 of 20",
+     "own_reference": 0.156,
+     "own_ref_random_mean": 0.216,
+     "own_ref_min": 0.089,
+     "own_ref_max": 0.363
+    },
+    {
+     "site": "4",
+     "n": 54,
+     "age_mean": 17.6,
+     "age_sd": 3.2,
+     "pooled_in_site": 0.165,
+     "random_mean": 0.133,
+     "random_min": 0.086,
+     "random_max": 0.173,
+     "negative_in": "0 of 20",
+     "own_reference": 0.212,
+     "own_ref_random_mean": 0.059,
+     "own_ref_min": -0.179,
+     "own_ref_max": 0.263
+    },
+    {
+     "site": "1",
+     "n": 38,
+     "age_mean": 11.1,
+     "age_sd": 1.7,
+     "pooled_in_site": -1.121,
+     "random_mean": -1.093,
+     "random_min": -1.351,
+     "random_max": -0.866,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "6",
+     "n": 38,
+     "age_mean": 8.8,
+     "age_sd": 1.1,
+     "pooled_in_site": -2.282,
+     "random_mean": -2.25,
+     "random_min": -2.59,
+     "random_max": -1.719,
+     "negative_in": "20 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "7",
+     "n": 38,
+     "age_mean": 14.7,
+     "age_sd": 2.9,
+     "pooled_in_site": 0.511,
+     "random_mean": 0.494,
+     "random_min": 0.451,
+     "random_max": 0.529,
+     "negative_in": "0 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    },
+    {
+     "site": "2",
+     "n": 26,
+     "age_mean": 14.5,
+     "age_sd": 2.5,
+     "pooled_in_site": 0.002,
+     "random_mean": 0.012,
+     "random_min": -0.094,
+     "random_max": 0.105,
+     "negative_in": "10 of 20",
+     "own_reference": NaN,
+     "own_ref_random_mean": NaN,
+     "own_ref_min": NaN,
+     "own_ref_max": NaN
+    }
+   ]
+  }
+ },
+ "files": {
+  "abide_audit.csv": {
+   "rows": 1,
+   "columns": [
+    "n",
+    "n_features",
+    "share_between",
+    "R2_floor",
+    "R2_pool",
+    "R2_pool_within",
+    "R2_ceiling",
+    "R2_pool_on_nyu",
+    "R2_loso"
+   ]
+  },
+  "abide_audit_boot.csv": {
+   "rows": 3,
+   "columns": [
+    "R2_pool",
+    "R2_floor",
+    "R2_within",
+    "between_share",
+    "floor_fraction",
+    "ref_NYU",
+    "pool_on_NYU",
+    "ref_UM_1",
+    "pool_on_UM_1",
+    "ref_UCLA_1",
+    "pool_on_UCLA_1",
+    "ref_USM",
+    "pool_on_USM",
+    "stat"
+   ]
+  },
+  "adhd200_audit_boot.csv": {
+   "rows": 3,
+   "columns": [
+    "R2_pool",
+    "R2_floor",
+    "R2_within",
+    "between_share",
+    "floor_fraction",
+    "ref_5",
+    "pool_on_5",
+    "ref_3",
+    "pool_on_3",
+    "ref_4",
+    "pool_on_4",
+    "ref_1",
+    "pool_on_1",
+    "stat"
+   ]
+  }
+ },
+ "printed_output": "numpy 2.4.6, pandas 2.2.3, scikit-learn 1.6.1\n\n================================================================================================================\nABIDE-I\n================================================================================================================\nABIDE-I: 1035 rows, 8 dropped for missing values -> 1027 subjects; 68 regional columns (first: thk_lh_bankssts); age column AGE_AT_SCAN; site column SITE_ID\n1027 subjects, 20 site codes, largest NYU (n = 175).  GroupKFold with one group per subject puts row i of 1027 in fold (n-1-i) mod 5, as its stable sort implies\nG1 and G2 split the subjects of NYU identically here, so they are one scheme for this data set.\n\n1. FOLD SCHEME.  September value | each candidate scheme | 20 random fold assignments of Cell 83: mean (lowest to highest)\n   quantity                            September       G1       G2       K0      K42   random: mean (range)\n   pooled R2                               0.594    0.594*   0.594*   0.598    0.606    0.597 (0.591 to 0.604)\n   site-only floor R2                        n/a    0.482    0.482    0.481    0.488    0.479 (0.465 to 0.488)\n   floor / pooled                          0.807    0.813    0.813    0.805    0.806    0.802 (0.782 to 0.821)\n   within-site skill                       0.189    0.188    0.188    0.195    0.213    0.195 (0.183 to 0.209)\n   NYU single-site reference               0.573    0.573*   0.573*   0.612    0.610    0.612 (0.589 to 0.637)\n   pooled model inside site UM_1           -0.81   -0.792   -0.792   -0.875   -0.741    -0.802 (-0.955 to -0.715)\n   pooled model inside site UCLA_1         -1.23   -1.170   -1.170   -1.101   -0.962    -1.043 (-1.253 to -0.908)\n   pooled model inside site NYU             0.58    0.562    0.562    0.569    0.570    0.574 (0.553 to 0.589)\n   pooled model inside site USM             0.51    0.516    0.516    0.516    0.522    0.519 (0.503 to 0.535)\n   (* = rounds to the September value at its recorded decimals)\n   G1  GroupKFold; reference: GroupKFold on the site's own rows\n   G2  GroupKFold; reference: the pooled folds within the site\n   K0  KFold(shuffle=True, random_state=0), pooled and within the site\n   K42  KFold(shuffle=True, random_state=42), pooled and within the site\n   VERDICT: NOT REPRODUCED by any of the candidate schemes (closest: G1, 2 of 8 quantities). The fold scheme of the September cell cannot be named from here; its code (Cell 60b) would have to be read. Please paste that cell if it is easy to find.\n\n2. PER-SITE VALUES of the pooled model (R2 inside the site, around the site's own mean; negative = worse than the site-mean constant),\n   under G1 and over the 20 random fold assignments; and each site's own within-site reference where n >= 50.\n    site   n  age_mean  age_sd  pooled_in_site  random_mean  random_min  random_max negative_in  own_reference  own_ref_random_mean  own_ref_min  own_ref_max\n     NYU 175      15.3     6.5           0.562        0.574       0.553       0.589     0 of 20          0.573                0.612        0.589        0.637\n    UM_1 100      13.4     2.9          -0.792       -0.802      -0.955      -0.715    20 of 20          0.250                0.298        0.245        0.386\n  UCLA_1  72      13.2     2.4          -1.170       -1.043      -1.253      -0.908    20 of 20          0.260                0.248        0.126        0.336\n     USM  71      22.7     8.3           0.516        0.519       0.503       0.535     0 of 20          0.252                0.270        0.158        0.371\n    PITT  56      18.9     6.9           0.444        0.444       0.414       0.482     0 of 20          0.483                0.444        0.346        0.520\n    YALE  56      12.7     2.9          -2.267       -2.183      -2.461      -1.900    20 of 20          0.012               -0.072       -0.272        0.166\n MAX_MUN  52      25.3    11.8           0.385        0.386       0.359       0.415     0 of 20          0.684                0.682        0.631        0.746\n     KKI  48      10.0     1.3          -8.809       -8.313      -9.085      -7.607    20 of 20            NaN                  NaN          NaN          NaN\n TRINITY  47      17.0     3.4          -0.062       -0.069      -0.132      -0.016    20 of 20            NaN                  NaN          NaN          NaN\nSTANFORD  38      10.0     1.6          -9.372       -8.315     -10.098      -6.877    20 of 20            NaN                  NaN          NaN          NaN\n CALTECH  37      27.7    10.3           0.082        0.084       0.044       0.108     0 of 20            NaN                  NaN          NaN          NaN\n    SDSU  36      14.4     1.8          -3.389       -3.456      -3.752      -3.093    20 of 20            NaN                  NaN          NaN          NaN\nLEUVEN_2  34      14.1     1.4          -5.211       -4.981      -5.578      -4.194    20 of 20            NaN                  NaN          NaN          NaN\n    OLIN  34      16.6     3.4          -0.208       -0.155      -0.331      -0.072    20 of 20            NaN                  NaN          NaN          NaN\n    UM_2  34      16.0     3.3          -1.271       -1.312      -1.519      -1.118    20 of 20            NaN                  NaN          NaN          NaN\n     SBL  30      34.4     8.5           0.125        0.089       0.037       0.134     0 of 20            NaN                  NaN          NaN          NaN\nLEUVEN_1  29      22.6     3.5           0.052        0.090      -0.006       0.220     1 of 20            NaN                  NaN          NaN          NaN\n     CMU  27      26.6     5.6           0.432        0.416       0.344       0.488     0 of 20            NaN                  NaN          NaN          NaN\n    OHSU  26      10.7     1.8          -2.524       -2.746      -3.292      -2.306    20 of 20            NaN                  NaN          NaN          NaN\n  UCLA_2  25      12.5     1.5          -3.285       -3.322      -4.048      -2.785    20 of 20            NaN                  NaN          NaN          NaN\n\n================================================================================================================\nADHD-200\n================================================================================================================\nADHD-200: 536 rows, 0 dropped for missing values -> 536 subjects; 68 regional columns (first: thk_lh_bankssts); age column age; site column site\n536 subjects, 7 site codes, largest 5 (n = 259).  GroupKFold with one group per subject puts row i of 536 in fold (n-1-i) mod 5, as its stable sort implies\nG1 and G2 split the subjects of 5 identically here, so they are one scheme for this data set.\n\n1. FOLD SCHEME.  September value | each candidate scheme | 20 random fold assignments of Cell 83: mean (lowest to highest)\n   quantity                            September       G1       G2       K0      K42   random: mean (range)\n   pooled R2                               0.618    0.628    0.628    0.622    0.636    0.627 (0.614 to 0.642)\n   site-only floor R2                      0.435    0.437    0.437    0.430    0.437    0.433 (0.420 to 0.440)\n   floor / pooled                          0.704    0.696    0.696    0.692    0.688    0.690 (0.659 to 0.710)\n   within-site skill                       0.308    0.326    0.326    0.315    0.340    0.324 (0.301 to 0.351)\n   5 single-site reference                 0.631    0.636    0.636    0.625    0.654    0.638 (0.601 to 0.661)\n   pooled model inside site 3             -0.592   -0.743   -0.743   -0.773   -0.656    -0.653 (-0.799 to -0.505)\n   pooled model inside site 5              0.545    0.561    0.561    0.566    0.559    0.560 (0.538 to 0.583)\n   (* = rounds to the September value at its recorded decimals)\n   G1  GroupKFold; reference: GroupKFold on the site's own rows\n   G2  GroupKFold; reference: the pooled folds within the site\n   K0  KFold(shuffle=True, random_state=0), pooled and within the site\n   K42  KFold(shuffle=True, random_state=42), pooled and within the site\n   VERDICT: NOT REPRODUCED by any of the candidate schemes (closest: G1, 0 of 7 quantities). The fold scheme of the September cell cannot be named from here; its code (Cell 60b) would have to be read. Please paste that cell if it is easy to find.\n\n2. PER-SITE VALUES of the pooled model (R2 inside the site, around the site's own mean; negative = worse than the site-mean constant),\n   under G1 and over the 20 random fold assignments; and each site's own within-site reference where n >= 50.\nsite   n  age_mean  age_sd  pooled_in_site  random_mean  random_min  random_max negative_in  own_reference  own_ref_random_mean  own_ref_min  own_ref_max\n   5 259      11.4     2.9           0.561        0.560       0.538       0.583     0 of 20          0.636                0.638        0.601        0.661\n   3  83      10.2     1.3          -0.743       -0.653      -0.799      -0.505    20 of 20          0.156                0.216        0.089        0.363\n   4  54      17.6     3.2           0.165        0.133       0.086       0.173     0 of 20          0.212                0.059       -0.179        0.263\n   1  38      11.1     1.7          -1.121       -1.093      -1.351      -0.866    20 of 20            NaN                  NaN          NaN          NaN\n   6  38       8.8     1.1          -2.282       -2.250      -2.590      -1.719    20 of 20            NaN                  NaN          NaN          NaN\n   7  38      14.7     2.9           0.511        0.494       0.451       0.529     0 of 20            NaN                  NaN          NaN          NaN\n   2  26      14.5     2.5           0.002        0.012      -0.094       0.105    10 of 20            NaN                  NaN          NaN          NaN\n\n================================================================================================================\n3. THE SAVED SEPTEMBER FILES (read only)\n================================================================================================================\n\nabide_audit.csv: 1 rows x 9 columns; columns: ['n', 'n_features', 'share_between', 'R2_floor', 'R2_pool', 'R2_pool_within', 'R2_ceiling', 'R2_pool_on_nyu', 'R2_loso']\n   n  n_features  share_between  R2_floor  R2_pool  R2_pool_within  R2_ceiling  R2_pool_on_nyu  R2_loso\n1027          68            0.5     0.481    0.598           0.195       0.612           0.569    0.439\n\nabide_audit_boot.csv: 3 rows x 14 columns; columns: ['R2_pool', 'R2_floor', 'R2_within', 'between_share', 'floor_fraction', 'ref_NYU', 'pool_on_NYU', 'ref_UM_1', 'pool_on_UM_1', 'ref_UCLA_1', 'pool_on_UCLA_1', 'ref_USM', 'pool_on_USM', 'stat']\n R2_pool  R2_floor  R2_within  between_share  floor_fraction  ref_NYU  pool_on_NYU  ref_UM_1  pool_on_UM_1  ref_UCLA_1  pool_on_UCLA_1  ref_USM  pool_on_USM  stat\n   0.594     0.480      0.189          0.500           0.807    0.573        0.578     0.250        -0.808       0.260          -1.226    0.252        0.512 point\n   0.517     0.419      0.013          0.463           0.733    0.344        0.382    -0.259        -2.087      -0.426          -2.987   -0.366        0.382 0.025\n   0.613     0.518      0.218          0.549           0.922    0.690        0.663     0.501        -0.442       0.597          -0.406    0.624        0.607 0.975\n\nadhd200_audit_boot.csv: 3 rows x 14 columns; columns: ['R2_pool', 'R2_floor', 'R2_within', 'between_share', 'floor_fraction', 'ref_5', 'pool_on_5', 'ref_3', 'pool_on_3', 'ref_4', 'pool_on_4', 'ref_1', 'pool_on_1', 'stat']\n R2_pool  R2_floor  R2_within  between_share  floor_fraction  ref_5  pool_on_5  ref_3  pool_on_3  ref_4  pool_on_4  ref_1  pool_on_1  stat\n   0.618     0.435      0.308          0.448           0.704  0.631      0.545  0.156     -0.592  0.212      0.087    NaN        NaN point\n   0.499     0.365      0.049          0.401           0.612  0.394      0.311 -0.324     -2.150 -0.597     -0.359    NaN        NaN 0.025\n   0.648     0.488      0.371          0.510           0.912  0.694      0.595  0.508     -0.265  0.480      0.352    NaN        NaN 0.975"
+}

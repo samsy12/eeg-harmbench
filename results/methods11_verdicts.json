@@ -1,0 +1,125 @@
+{
+ "run_at": "2026-11-24 19:02:02",
+ "covbat_check": {
+  "md5": "85422525796e02d29a5f0ec220b3ff39",
+  "url": "https://raw.githubusercontent.com/andy1764/CovBat_Harmonization/master/Python/covbat.py",
+  "iteritems_shim": true,
+  "largest_difference_feature_SD": {
+   "CovBat": 0.0001306480262533857,
+   "CovBat_cov": 0.00015293179044197905
+  }
+ },
+ "pct_var": 0.95,
+ "verdicts": {
+  "T1": {
+   "text": "FC, five age generators: 90th-percentile regret above 0.20 in at least one of the two highest correlation bins",
+   "values": {
+    ".6-.8": {
+     "median": 0.031,
+     "p90": 0.435,
+     "share_above_02": 0.171
+    },
+    ".8-1": {
+     "median": 0.038,
+     "p90": 0.429,
+     "share_above_02": 0.175
+    }
+   },
+   "held": true
+  },
+  "S1": {
+   "text": "real placebos, lambda = 0: fold-wise ComBat-noEB at least 0.30 in both",
+   "values": {
+    "abide_placebo": {
+     "site-z": 0.322,
+     "ComBat (EB)": 0.253,
+     "ComBat-noEB": 0.354,
+     "ComBat+cov (EB)": 0.231,
+     "ComBat+cov-noEB": 0.366
+    },
+    "eeg_placebo": {
+     "site-z": 0.32,
+     "ComBat (EB)": 0.283,
+     "ComBat-noEB": 0.351,
+     "ComBat+cov (EB)": 0.277,
+     "ComBat+cov-noEB": 0.344
+    }
+   },
+   "held": true
+  },
+  "S2": {
+   "text": "real placebos, lambda = 0: fold-wise ComBat+cov-noEB at least 0.30 in both",
+   "values": {
+    "abide_placebo": {
+     "site-z": 0.322,
+     "ComBat (EB)": 0.253,
+     "ComBat-noEB": 0.354,
+     "ComBat+cov (EB)": 0.231,
+     "ComBat+cov-noEB": 0.366
+    },
+    "eeg_placebo": {
+     "site-z": 0.32,
+     "ComBat (EB)": 0.283,
+     "ComBat-noEB": 0.351,
+     "ComBat+cov (EB)": 0.277,
+     "ComBat+cov-noEB": 0.344
+    }
+   },
+   "held": true
+  },
+  "M1": {
+   "text": "eleven candidates, five age generators: WM median regret above a random choice among the eleven in each of the two highest bins",
+   "values": {
+    ".6-.8": {
+     "regret_WM_11": 0.329,
+     "random_11": 0.189,
+     "regret_WM_6": 0.33
+    },
+    ".8-1": {
+     "regret_WM_11": 0.394,
+     "random_11": 0.22,
+     "regret_WM_6": 0.388
+    }
+   },
+   "held": true
+  },
+  "M3_abide_K3": {
+   "text": "abide_K3, primary outcome, eleven candidates: WM regret at lambda 1 above lambda 0 and above random",
+   "values": {
+    "lam0": 0.009,
+    "lam1": 0.256,
+    "random_lam1": 0.141,
+    "six_lam1": 0.251
+   },
+   "held": true
+  },
+  "M3_eeg_K3": {
+   "text": "eeg_K3, secondary outcome, eleven candidates: WM regret at lambda 1 above lambda 0 and above random",
+   "values": {
+    "lam0": 0.038,
+    "lam1": 0.598,
+    "random_lam1": 0.243,
+    "six_lam1": 0.599
+   },
+   "held": true
+  },
+  "M2": {
+   "text": "real placebos, lambda = 1, eleven candidates: WM picks 'none' in < 5% and its pick keeps less than half of the true age correlation, in both",
+   "values": {
+    "abide_placebo": {
+     "share_none": 0.0,
+     "median_true": -0.7900286913339177,
+     "median_pick": -0.13565169672599003,
+     "median_fraction_kept": 0.17064100537114796
+    },
+    "eeg_placebo": {
+     "share_none": 0.0,
+     "median_true": -0.7273896856446398,
+     "median_pick": -0.12710604903118272,
+     "median_fraction_kept": 0.17844333287930597
+    }
+   },
+   "held": true
+  }
+ }
+}

@@ -1,0 +1,103 @@
+
+======================== A  the files: one copy each from the Drive to the runtime's disk, with a time limit; neuroCombat ========================
+v3: a copy from an earlier run of this cell is in /content/cell102_tmp/features_sim_v3.csv and is used
+    features_sim_v3.csv: 5.79 MB, md5 aa27b94a8dcb4d1ae84816addf212898, 2025 rows x 153 columns
+sweep_v3: a copy from an earlier run of this cell is in /content/cell102_tmp/rankflip_v3_age.csv and is used
+    rankflip_v3_age.csv: 0.67 MB, md5 4c05e9c6a8b6ef8bc8cf32a9cd6f911b, 750 rows x 51 columns
+variant: a copy from an earlier run of this cell is in /content/cell102_tmp/rankflip_v3_nch_variant.json and is used
+    rankflip_v3_nch_variant.json: {'controls': ['nc_line50', 'nc_line60', 'nc_hf_floor'], 'log': False, 'non_finite_values': 'missing -> site mean', 'ridge': 0.01}
+abide: a copy from an earlier run of this cell is in /content/cell102_tmp/abide_thickness.csv and is used
+    abide_thickness.csv: 0.54 MB, md5 674b39cc4dc29763b7a61ee2525cee26, 1035 rows x 75 columns
+neuroCombat: 0.2.12
+   [version 3] 203 subjects, 134 features; truth on the clean site: age effect -0.569 (Cell 73 uses -0.569), eyes-closed effect d = 1.66
+   [version 3] numeric columns that are neither features nor design: ['n_epochs', 'nc_line50', 'nc_line60', 'nc_hf_floor', 'nc_rolloff', 'nc_ap_resid_hf', 'nc_lf_slope', 'nc_max_chcorr', 'nc_len_s', 'true_noise_uv', 'true_pink_uv', 'true_line_uv', 'true_gain', 'true_nbad']
+   [version 3] gated controls: ['nc_line50', 'nc_line60', 'nc_hf_floor']
+   NCH reads its controls as: untransformed controls, missing -> site mean
+[0 s]
+
+======================== V  the sweeps' own numbers found again on the hard partition at full confounding ========================
+v3: truth -0.569; participants per site {1: 68, 2: 68, 4: 67}; recomputed: none -0.683, site-z -0.014, ComBat -0.034, ComBat+cov -0.011, PC-remove(3) -0.034, ComBat-GAM -0.321, NCH -0.568
+     against the saved sweep row (rank, lambda 1): largest difference 0.0000 over 7 methods -> V True
+     Cell 81's own expectation on version 3: none -0.683 (here -0.683), ComBat -0.034 (here -0.034), ComBat+cov -0.011 (here -0.011), ComBat-GAM -0.321 (here -0.321), NCH -0.570 (here -0.568)
+[0 s]
+
+======================== R6  the simulated controls: support ratio, the gate site by site, a curved relation (comments 31, 52, 92) ========================
+gated controls of the paper: ['nc_line50', 'nc_line60', 'nc_hf_floor']; values that are missing or infinite at the corrupted sites: {'nc_line50': 0, 'nc_line60': 0, 'nc_hf_floor': 16, 'nc_rolloff': 0, 'nc_ap_resid_hf': 0, 'nc_lf_slope': 0, 'nc_max_chcorr': 0}
+
+support ratio = (largest minus smallest site mean) / (mean within-site SD); the paper's limit is 2   (* = gated control; 'log' = natural log, where all values are positive)
+                sites_1_2_4  sites_1_2_4_log  sites_1_to_4  hard_partition  hard_partition_log
+control                                                                                       
+nc_line50 *            0.83              NaN         16.22            0.70                 NaN
+nc_line60 *            1.57              NaN          6.86            1.93                 NaN
+nc_hf_floor *          3.34              NaN          3.17            3.25                 NaN
+nc_rolloff             3.70              NaN          4.26            4.20                 NaN
+nc_ap_resid_hf         1.54              NaN          2.13            1.25                 NaN
+nc_lf_slope            0.29              NaN          4.12            0.48                 NaN
+nc_max_chcorr          0.89             0.88          1.00            1.16                1.14
+
+the gate as Fig. 4A computes it (pooled over the four corrupted sites after site means are removed; the largest of three |Spearman|), and a curved relation
+(|Spearman| with the distance of age from its median, and with the size of the alpha deviation):
+   nc_line50        gate 0.043 PASS   curved: age 0.021, alpha 0.008
+   nc_line60        gate 0.026 PASS   curved: age 0.026, alpha 0.021
+   nc_hf_floor      gate 0.049 PASS   curved: age 0.011, alpha 0.043
+   nc_rolloff       gate 0.109 fail   curved: age 0.118, alpha 0.063
+   nc_ap_resid_hf   gate 0.403 fail   curved: age 0.111, alpha 0.045
+   nc_lf_slope      gate 0.286 fail   curved: age 0.161, alpha 0.084
+   nc_max_chcorr    gate 0.556 fail   curved: age 0.100, alpha 0.204
+
+the same three |Spearman| inside each corrupted site (participants resampled 500 times; the largest over sites and variables per control):
+   nc_line50        largest 0.162 [0.064, 0.269] (site 4, with age); by site, largest of the three: 1: 0.147, 2: 0.118, 3: 0.032, 4: 0.162
+   nc_line60        largest 0.097 [0.010, 0.187] (site 2, with age); by site, largest of the three: 1: 0.049, 2: 0.097, 3: 0.067, 4: 0.032
+   nc_hf_floor      largest 0.119 [0.024, 0.227] (site 2, with age); by site, largest of the three: 1: 0.087, 2: 0.119, 3: 0.058, 4: 0.059
+   nc_rolloff       largest 0.231 [0.118, 0.346] (site 1, with age); by site, largest of the three: 1: 0.231, 2: 0.108, 3: 0.041, 4: 0.097
+   nc_ap_resid_hf   largest 0.491 [0.409, 0.567] (site 2, with alpha); by site, largest of the three: 1: 0.480, 2: 0.491, 3: 0.320, 4: 0.362
+   nc_lf_slope      largest 0.311 [0.208, 0.409] (site 2, with age); by site, largest of the three: 1: 0.287, 2: 0.311, 3: 0.275, 4: 0.294
+   nc_max_chcorr    largest 0.613 [0.543, 0.675] (site 2, with alpha); by site, largest of the three: 1: 0.542, 2: 0.613, 3: 0.559, 4: 0.515
+
+RULE R6 (the three gated controls below 2 at sites 1, 2 and 4): False; their ratios: [0.83, 1.57, 3.34]
+[4 s]
+
+======================== S  NCH with the controls that pass both screens, with the floor alone and with all three; contrasts by family of features; the gate inside sites against chance (comments 31, 32, 52) ========================
+support ratio at sites 1, 2 and 4: {'nc_line50': 0.83, 'nc_line60': 1.57, 'nc_hf_floor': 3.34}; below 2 (pass both screens): ['nc_line50', 'nc_line60']; at or above 2: ['nc_hf_floor']
+
+NCH by set of controls (controls read as: untransformed controls, missing -> site mean); truth of the age correlation -0.569.
+'error / true': root mean square error of the between-site contrasts that NCH removes against the true instrument contrasts, over the true contrasts' size (1 = no better than no correction).
+  lambda 0.0: 20 assignments; features per family: {'band power': 95, 'aperiodic exponent': 19, 'aperiodic offset': 19, 'alpha frequency': 1}
+     controls                               age r: median [min, max]   error/true: all  band power  aperiodic exponent  aperiodic offset  alpha frequency
+     no correction                        -0.423 [-0.478, -0.357]              1.00        1.00                1.00              1.00             1.00
+     all three (the paper)                -0.500 [-0.538, -0.460]              0.77        0.88                0.27              0.96             1.52
+     those that pass both screens         -0.456 [-0.505, -0.401]              0.83        0.87                0.70              0.95             1.60
+     nc_hf_floor alone                    -0.510 [-0.548, -0.474]              0.75        0.87                0.26              0.95             1.81
+  lambda 0.5: 20 assignments; features per family: {'band power': 95, 'aperiodic exponent': 19, 'aperiodic offset': 19, 'alpha frequency': 1}
+     controls                               age r: median [min, max]   error/true: all  band power  aperiodic exponent  aperiodic offset  alpha frequency
+     no correction                        -0.651 [-0.702, -0.597]              1.00        1.00                1.00              1.00             1.00
+     all three (the paper)                -0.561 [-0.617, -0.525]              0.81        0.95                0.21              0.95             2.30
+     those that pass both screens         -0.626 [-0.665, -0.588]              0.83        0.88                0.64              0.92             2.33
+     nc_hf_floor alone                    -0.565 [-0.624, -0.531]              0.80        0.93                0.22              0.94             2.56
+  lambda 1.0: 50 random orders of tied ages; features per family: {'band power': 95, 'aperiodic exponent': 19, 'aperiodic offset': 19, 'alpha frequency': 1}
+     controls                               age r: median [min, max]   error/true: all  band power  aperiodic exponent  aperiodic offset  alpha frequency
+     no correction                        -0.683 [-0.690, -0.675]              1.00        1.00                1.00              1.00             1.00
+     all three (the paper)                -0.582 [-0.597, -0.572]              0.82        0.95                0.22              0.97             3.25
+     those that pass both screens         -0.664 [-0.671, -0.654]              0.84        0.88                0.64              0.97             2.95
+     nc_hf_floor alone                    -0.583 [-0.594, -0.573]              0.78        0.90                0.24              0.95             3.15
+  (to compare: Cell 102 gave, for NCH with all three controls, -0.500 and -0.561 at lambda 0 and 0.5 (R9, the same assignments), and a median of -0.582, from -0.597 to -0.572, at lambda 1 (R4, the same orders))
+
+RULE S1 (NCH on the controls that pass both screens: median at full confounding within 0.05 of the truth): False
+
+the gate inside single sites against chance (500 exchanges of a control's values among the participants of a site and between a participant's two states; participants with both states: {1: 202, 2: 202, 3: 202, 4: 202}):
+   nc_line50      largest inside a site 0.162; under exchange: median 0.095, 95th percentile 0.147; share of exchanges at least as large 0.022  -> MORE THAN CHANCE GIVES
+   nc_line60      largest inside a site 0.097; under exchange: median 0.094, 95th percentile 0.138; share of exchanges at least as large 0.461  -> no more than chance gives
+   nc_hf_floor    largest inside a site 0.117; under exchange: median 0.092, 95th percentile 0.142; share of exchanges at least as large 0.196  -> no more than chance gives
+[3 s]
+
+======================== R7  the published ComBat-GAM package (neuroHarmonize) on the hard partition, in a process of its own (comment 50) ========================
+(left out: its switch is off)
+[0 s]
+
+======================== Z  the rules, and the files ========================
+RULES, as fixed in the header:
+   V   v1: not judged, v3: True
+   R6  False
+   S1  False
+   S3  nc_line50: False, nc_line60: True, nc_hf_floor: True
+   R7  not judged

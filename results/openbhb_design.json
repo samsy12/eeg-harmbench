@@ -1,0 +1,30 @@
+{
+ "all rows with age and site": {
+  "n": 3984,
+  "sites": 62,
+  "share": 0.666002844678492,
+  "overlap": 0.0,
+  "connected": 1
+ },
+ "split=external_test": {
+  "n": 395,
+  "sites": 6,
+  "share": 0.5489537864746166,
+  "overlap": 0.4151898734177215,
+  "connected": 1
+ },
+ "split=internal_test": {
+  "n": 362,
+  "sites": 55,
+  "share": 0.759448298323502,
+  "overlap": 0.0,
+  "connected": 1
+ },
+ "split=train": {
+  "n": 3227,
+  "sites": 57,
+  "share": 0.6732661024993184,
+  "overlap": 0.0,
+  "connected": 1
+ }
+}

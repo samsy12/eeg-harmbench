@@ -1,0 +1,7 @@
+condition,method,FPR,n_reps,n_features
+balanced,none+t,0.05399999999999999,100,30
+balanced,none+LM(site fixed),0.04933333333333333,100,30
+balanced,none+MixedLM(site random),0.052333333333333336,100,30
+imbalanced,none+t,0.4273333333333334,100,30
+imbalanced,none+LM(site fixed),0.04166666666666666,100,30
+imbalanced,none+MixedLM(site random),0.04333333333333333,100,30

@@ -1,0 +1,11 @@
+condition,method,FPR,FPR_lo,FPR_hi,mean_sig,frac_reps_gt10x,n_reps
+balanced,none+t,0.0469,0.0,0.336,6.3,0.005,200
+balanced,ComBat+t,0.0496,0.0,0.4106,6.6,0.01,200
+balanced,ComBat[grp]+t,0.0533,0.0,0.4403,7.1,0.01,200
+balanced,site-z+t,0.049,0.0,0.4108,6.6,0.005,200
+balanced,none+LM(site),0.0491,0.0,0.4035,6.6,0.01,200
+imbalanced,none+t,0.3329,0.2386,0.4787,44.6,0.025,200
+imbalanced,ComBat+t,0.0246,0.0,0.1797,3.3,0.0,200
+imbalanced,ComBat[grp]+t,0.0906,0.0,0.3674,12.1,0.015,200
+imbalanced,site-z+t,0.0219,0.0,0.1646,2.9,0.0,200
+imbalanced,none+LM(site),0.0464,0.0,0.2841,6.2,0.01,200
