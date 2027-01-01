@@ -1,0 +1,155 @@
+{
+ "abide_UM_1": {
+  "site": "UM_1",
+  "rule": "rank",
+  "n": 97,
+  "window": [
+   8.892,
+   18.9
+  ],
+  "band_counts": [
+   33,
+   32,
+   32
+  ],
+  "band_ages": [
+   [
+    8.9,
+    11.6
+   ],
+   [
+    11.6,
+    14.8
+   ],
+   [
+    15.0,
+    18.9
+   ]
+  ],
+  "distinct_ages": 51,
+  "m": 25,
+  "n_score_train": 927,
+  "age_sd": 2.9378690827664102,
+  "base": 9976600000,
+  "data": "ABIDE-I",
+  "covariates": [
+   "age",
+   "sex_i",
+   "dx_i"
+  ]
+ },
+ "adhd_5": {
+  "site": "5",
+  "rule": "rank",
+  "n": 247,
+  "window": [
+   7.2648,
+   17.5812
+  ],
+  "band_counts": [
+   83,
+   82,
+   82
+  ],
+  "band_ages": [
+   [
+    7.29,
+    9.57
+   ],
+   [
+    9.59,
+    12.41
+   ],
+   [
+    12.41,
+    17.43
+   ]
+  ],
+  "distinct_ages": 213,
+  "m": 40,
+  "n_score_train": 277,
+  "age_sd": 2.9326771166437275,
+  "base": 10444800000,
+  "data": "ADHD-200",
+  "covariates": [
+   "age",
+   "diagnosis_i"
+  ]
+ },
+ "eeg_Switzerland": {
+  "site": "Switzerland",
+  "rule": "rank",
+  "n": 204,
+  "window": [
+   19.0,
+   84.64481861738535
+  ],
+  "band_counts": [
+   68,
+   68,
+   68
+  ],
+  "band_ages": [
+   [
+    19.0,
+    66.0
+   ],
+   [
+    66.0,
+    73.40451745379877
+   ],
+   [
+    73.4072553045859,
+    84.56399726214921
+   ]
+  ],
+  "distinct_ages": 117,
+  "m": 40,
+  "n_score_train": 1603,
+  "age_sd": 22.95328732565733,
+  "base": 1139200000,
+  "data": "HarMNqEEG",
+  "covariates": [
+   "age",
+   "sex_i"
+  ]
+ },
+ "eeg_Germany": {
+  "site": "Germany",
+  "rule": "rank",
+  "n": 200,
+  "window": [
+   22.5,
+   72.5
+  ],
+  "band_counts": [
+   67,
+   67,
+   66
+  ],
+  "band_ages": [
+   [
+    22.5,
+    22.5
+   ],
+   [
+    22.5,
+    32.5
+   ],
+   [
+    32.5,
+    72.5
+   ]
+  ],
+  "distinct_ages": 8,
+  "m": 40,
+  "n_score_train": 1610,
+  "age_sd": 20.129076724868415,
+  "base": 14351400000,
+  "data": "HarMNqEEG",
+  "covariates": [
+   "age",
+   "sex_i"
+  ]
+ }
+}

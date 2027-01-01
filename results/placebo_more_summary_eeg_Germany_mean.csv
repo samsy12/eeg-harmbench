@@ -1,0 +1,6 @@
+lam,distance of the selection from the truth,ties averaged,random choice among eleven,uncorrected data selected,selected / true,exact ties,"inside folds, six: distance",inside folds: uncorrected selected
+0.0,0.008,0.008,0.019,0.0,0.998,67,0.009,0.0
+0.25,0.016,0.016,0.024,0.0,0.938,90,0.016,0.02
+0.5,0.042,0.043,0.044,0.0,0.788,98,0.046,0.0
+0.75,0.114,0.115,0.084,0.0,0.399,100,0.114,0.0
+1.0,0.228,0.228,0.276,0.0,-0.282,100,0.23,0.0
