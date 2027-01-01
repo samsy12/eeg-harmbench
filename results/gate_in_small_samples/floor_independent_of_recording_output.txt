@@ -1,0 +1,24 @@
+(run of 22 Dec 2026 in the analysis tool; 33.6 s; the lines of the run's standard output, without the warning of the fooof package)
+the 60 to 90 Hz control of the CLEAN recordings: {'as it is': -3.323, 'alpha rhythm x 2.2': -3.323, 'residue: power x 2': -3.022, 'residue: power x 0.5': -3.622}
+after the simulator (the paper's setting), same seed for the four variants; difference from 'as it is' in log10 units:
+   site 1, draw 0: floor -2.979; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00002; residue: power x 0.5 -0.00001
+   site 1, draw 1: floor -2.335; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00000
+   site 1, draw 2: floor -2.950; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00002; residue: power x 0.5 -0.00001
+   site 1, draw 3: floor -2.605; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00001
+   site 1, draw 4: floor -2.219; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00000; residue: power x 0.5 -0.00000
+   site 1, draw 5: floor -2.434; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00000
+   site 2, draw 0: floor -2.329; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00001
+   site 2, draw 1: floor -2.579; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00002; residue: power x 0.5 -0.00001
+   site 2, draw 2: floor -2.792; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00002; residue: power x 0.5 -0.00001
+   site 2, draw 3: floor -2.317; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00000
+   site 2, draw 4: floor -2.645; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00001; residue: power x 0.5 -0.00001
+   site 2, draw 5: floor -3.055; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00004; residue: power x 0.5 -0.00002
+   site 4, draw 0: floor -1.019; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00000; residue: power x 0.5 -0.00000
+   site 4, draw 1: floor -1.380; alpha rhythm x 2.2 +0.00000; residue: power x 2 +0.00000; residue: power x 0.5 +0.00000
+   site 4, draw 2: floor -1.583; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00000; residue: power x 0.5 -0.00000
+   site 4, draw 3: floor -1.114; alpha rhythm x 2.2 +0.00000; residue: power x 2 -0.00000; residue: power x 0.5 +0.00000
+   site 4, draw 4: floor -1.501; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00000; residue: power x 0.5 -0.00000
+   site 4, draw 5: floor -1.084; alpha rhythm x 2.2 -0.00000; residue: power x 2 +0.00000; residue: power x 0.5 -0.00000
+largest difference over the 18 draws: {'alpha rhythm x 2.2': 0.0, 'residue: power x 2': 4e-05, 'residue: power x 0.5': 2e-05}
+as a correlation with a two-valued variable at a within-site SD of 0.33 (difference / (2 x SD)): {'alpha rhythm x 2.2': 0.0, 'residue: power x 2': 0.0001, 'residue: power x 0.5': 0.0}
+(from the run's own values: the largest differences were 1.6e-10, 3.9e-05 and 1.8e-05)

@@ -1,0 +1,293 @@
+
+======================== A  the six files: one copy each from the Drive to the runtime's disk, with a time limit; neuroCombat ========================
+v1: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim/features_sim.csv in 12 s
+    features_sim.csv: 5.36 MB, md5 13b5a9b8b6ad1318bbfef36d2350b1e5, 2025 rows x 140 columns
+v3: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim_v3/features_sim_v3.csv in 1 s
+    features_sim_v3.csv: 5.79 MB, md5 aa27b94a8dcb4d1ae84816addf212898, 2025 rows x 153 columns
+abide: copied /content/drive/MyDrive/eeg_harmbench/features/abide/abide_thickness.csv in 1 s
+    abide_thickness.csv: 0.54 MB, md5 674b39cc4dc29763b7a61ee2525cee26, 1035 rows x 75 columns
+sweep_v1: copied /content/drive/MyDrive/eeg_harmbench/release/eeg-harmbench/results/rankflip_gam_replicate.csv in 3 s
+    rankflip_gam_replicate.csv: 1.01 MB, md5 f9185c7c092f3742201c77862d5ae59c, 2500 rows x 26 columns
+sweep_v3: copied /content/drive/MyDrive/eeg_harmbench/release/eeg-harmbench/results/rankflip_v3_age.csv in 1 s
+    rankflip_v3_age.csv: 0.67 MB, md5 4c05e9c6a8b6ef8bc8cf32a9cd6f911b, 750 rows x 51 columns
+variant: copied /content/drive/MyDrive/eeg_harmbench/release/eeg-harmbench/results/rankflip_v3_nch_variant.json in 1 s
+    rankflip_v3_nch_variant.json: {'controls': ['nc_line50', 'nc_line60', 'nc_hf_floor'], 'log': False, 'non_finite_values': 'missing -> site mean', 'ridge': 0.01}
+installing neuroCombat (as the sweep cells did) ...
+neuroCombat: 0.2.12
+   [version 1] 203 subjects, 134 features; truth on the clean site: age effect -0.569 (Cell 73 uses -0.569), eyes-closed effect d = 1.72
+   [version 1] numeric columns that are neither features nor design: ['n_epochs']
+   [version 1] gated controls: NOT IDENTIFIED (line 50: []; line 60: []; noise floor: []) -> NCH will be left out
+   [version 3] 203 subjects, 134 features; truth on the clean site: age effect -0.569 (Cell 73 uses -0.569), eyes-closed effect d = 1.66
+   [version 3] numeric columns that are neither features nor design: ['n_epochs', 'nc_line50', 'nc_line60', 'nc_hf_floor', 'nc_rolloff', 'nc_ap_resid_hf', 'nc_lf_slope', 'nc_max_chcorr', 'nc_len_s', 'true_noise_uv', 'true_pink_uv', 'true_line_uv', 'true_gain', 'true_nbad']
+   [version 3] gated controls: ['nc_line50', 'nc_line60', 'nc_hf_floor']
+   NCH reads its controls as: untransformed controls, missing -> site mean
+[46 s]
+
+======================== R3  recordings by state, the participant with one state, recording length and epochs kept (comments 45, 46) ========================
+v1: site 0 holds 405 recordings of 203 participants; by state {'EC': 203, 'EO': 202}; participants with one state only: 1
+     sub-010229: has EC only; age 32.5; its eyes-closed alpha power enters the alpha-trait and the multivariate generators
+     recordings per site: {0: 405, 1: 405, 2: 405, 3: 405, 4: 405}
+     n_epochs by site (median, min, max): site 0: 238, 202, 240; site 1: 238, 202, 240; site 2: 60, 57, 60; site 3: 60, 59, 60; site 4: 120, 118, 120
+v3: site 0 holds 405 recordings of 203 participants; by state {'EC': 203, 'EO': 202}; participants with one state only: 1
+     sub-010229: has EC only; age 32.5; its eyes-closed alpha power enters the alpha-trait and the multivariate generators
+     recordings per site: {0: 405, 1: 405, 2: 405, 3: 405, 4: 405}
+     n_epochs by site (median, min, max): site 0: 238, 202, 240; site 1: 238, 202, 240; site 2: 60, 58, 60; site 3: 60, 59, 60; site 4: 120, 119, 120
+     nc_len_s by site (median, min, max): site 0: 476.3, 404.4, 480; site 1: 476.3, 404.4, 480; site 2: 120, 120, 120; site 3: 120, 120, 120; site 4: 240, 240, 240
+[0 s]
+
+======================== V  the sweeps' own numbers found again on the hard partition at full confounding ========================
+v1: truth -0.569; participants per site {1: 68, 2: 68, 4: 67}; recomputed: none -0.693, site-z -0.043, ComBat -0.061, ComBat+cov -0.217, PC-remove(3) -0.112, ComBat-GAM -0.574
+     against the saved sweep row (rank, lambda 1): largest difference 0.0000 over 6 methods -> V True
+v3: truth -0.569; participants per site {1: 68, 2: 68, 4: 67}; recomputed: none -0.683, site-z -0.014, ComBat -0.034, ComBat+cov -0.011, PC-remove(3) -0.034, ComBat-GAM -0.321, NCH -0.568
+     against the saved sweep row (rank, lambda 1): largest difference 0.0000 over 7 methods -> V True
+     Cell 81's own expectation on version 3: none -0.683 (here -0.683), ComBat -0.034 (here -0.034), ComBat+cov -0.011 (here -0.011), ComBat-GAM -0.321 (here -0.321), NCH -0.570 (here -0.568)
+[0 s]
+
+======================== R1  what the selected data keep, signed and paired, by bin of the rank correlation and of the between-site share (comments 2, 13, 15, 88) ========================
+
+v1: 2500 saved rows; assignments drawn again from the seeds: largest difference of the rank correlation from the saved one 1.11e-16 (the assignments are the sweep's)
+v1, distinct assignments 2203, truth -0.569; by bin of |Spearman(age, ordered site)|:
+            n  b (mean)  selected age r (median)  share kept (median)  regret  random  excess (median)  worse than random  95% lo  95% hi  uncorrected better
+conf_bin                                                                                                                                                     
+0-.2      702     0.017                   -0.565                0.992   0.002   0.132           -0.129              0.000   0.000   0.005               0.026
+.2-.4     323     0.125                   -0.528                0.928   0.027   0.120           -0.088              0.003   0.001   0.017               0.672
+.4-.6     430     0.324                   -0.413                0.725   0.141   0.149           -0.011              0.405   0.359   0.452               0.874
+.6-.8     611     0.642                   -0.242                0.426   0.303   0.194            0.100              0.993   0.983   0.997               1.000
+.8-1      137     0.782                   -0.121                0.213   0.365   0.220            0.157              1.000   0.973   1.000               1.000
+v1, by bin of the between-site share of age variance b:
+          n  b (mean)  selected age r (median)  share kept (median)  regret  random  excess (median)  worse than random  95% lo  95% hi  uncorrected better
+b_bin                                                                                                                                                      
+0-.05   666     0.014                   -0.566                0.994   0.002   0.133           -0.131              0.000   0.000   0.006               0.015
+.05-.1  162     0.071                   -0.544                0.956   0.017   0.121           -0.101              0.000   0.000   0.023               0.432
+.1-.2   176     0.143                   -0.521                0.915   0.031   0.119           -0.083              0.000   0.000   0.021               0.761
+.2-.4   453     0.310                   -0.413                0.726   0.141   0.150           -0.011              0.402   0.358   0.448               0.883
+.4-.6   426     0.495                   -0.271                0.476   0.274   0.192            0.081              0.979   0.960   0.989               0.998
+.6-.8    19     0.627                   -0.181                0.318   0.360   0.214            0.146              1.000   0.832   1.000               1.000
+.8-1    301     0.936                   -0.112                0.196   0.373   0.215            0.171              1.000   0.987   1.000               1.000
+v1, rank correlation at least 0.6, by generator (n, median share kept, share worse than random):
+                 n   kept  worse
+gen                             
+abide_matched  274  0.451  0.985
+gaussian       200  0.201  1.000
+rank           163  0.208  1.000
+unequal_n      111  0.472  1.000
+
+v3: 750 saved rows; assignments drawn again from the seeds: largest difference of the rank correlation from the saved one 1.11e-16 (the assignments are the sweep's)
+v3, distinct assignments 663, truth -0.569; by bin of |Spearman(age, ordered site)|:
+            n  b (mean)  selected age r (median)  share kept (median)  regret  random  excess (median)  worse than random  95% lo  95% hi  uncorrected better
+conf_bin                                                                                                                                                     
+0-.2      212     0.017                   -0.491                0.863   0.007   0.128           -0.120              0.000   0.000   0.018               0.132
+.2-.4      90     0.114                   -0.451                0.793   0.074   0.138           -0.063              0.022   0.006   0.077               0.989
+.4-.6     134     0.319                   -0.355                0.623   0.181   0.166            0.015              0.634   0.550   0.711               1.000
+.6-.8     187     0.639                   -0.194                0.341   0.330   0.213            0.112              1.000   0.980   1.000               1.000
+.8-1       40     0.785                   -0.101                0.177   0.388   0.234            0.159              1.000   0.912   1.000               1.000
+v3, by bin of the between-site share of age variance b:
+          n  b (mean)  selected age r (median)  share kept (median)  regret  random  excess (median)  worse than random  95% lo  95% hi  uncorrected better
+b_bin                                                                                                                                                      
+0-.05   199     0.014                   -0.491                0.864   0.007   0.128           -0.121              0.000   0.000   0.019               0.095
+.05-.1   57     0.071                   -0.465                0.818   0.048   0.130           -0.080              0.000   0.000   0.063               0.912
+.1-.2    41     0.141                   -0.449                0.789   0.091   0.147           -0.054              0.000   0.000   0.086               1.000
+.2-.4   143     0.307                   -0.350                0.615   0.187   0.172            0.015              0.643   0.562   0.717               1.000
+.4-.6   124     0.492                   -0.220                0.386   0.303   0.203            0.099              0.992   0.956   0.999               1.000
+.6-.8     8     0.626                   -0.148                0.261   0.381   0.225            0.144              1.000   0.676   1.000               1.000
+.8-1     91     0.932                   -0.091                0.160   0.393   0.225            0.172              1.000   0.959   1.000               1.000
+v3, rank correlation at least 0.6, by generator (n, median share kept, share worse than random):
+                n   kept  worse
+gen                            
+abide_matched  84  0.379    1.0
+gaussian       60  0.163    1.0
+rank           47  0.165    1.0
+unequal_n      36  0.368    1.0
+
+RULE R1 (median share kept below 0.5 in the two highest bins, both versions): True; the four medians: [0.426, 0.213, 0.341, 0.177]
+[18 s]
+
+======================== R2  the unequal-size generator: chance level of the alternative rules, and balanced accuracy (comment 54) ========================
+median regret by rule, unequal-size generator (20/30/50%), from the saved accuracies (all rows; 'lowest' uses no chance level):
+                              chance   bin   n  lowest  closest_to_chance  tied_at_or_below  mean_tied
+                        1/3 (as run)  0-.2 122   0.002              0.002             0.003      4.000
+                        1/3 (as run) .2-.4  78   0.033              0.001             0.018      3.987
+                        1/3 (as run) .4-.6  90   0.167              0.001             0.165      2.289
+                        1/3 (as run) .6-.8 110   0.268              0.426             0.271      2.018
+                        1/3 (as run)  .8-1 100   0.355              0.000             0.345      2.000
+0.38 (guessing by the sites' shares)  0-.2 122   0.002              0.004             0.003      4.000
+0.38 (guessing by the sites' shares) .2-.4  78   0.033              0.615             0.018      4.000
+0.38 (guessing by the sites' shares) .4-.6  90   0.167              0.003             0.087      3.700
+0.38 (guessing by the sites' shares) .6-.8 110   0.268              0.210             0.277      2.455
+0.38 (guessing by the sites' shares)  .8-1 100   0.355              0.000             0.345      2.000
+     0.50 (the largest site's share)  0-.2 122   0.002              0.701             0.003      4.082
+     0.50 (the largest site's share) .2-.4  78   0.033              0.633             0.138      4.667
+     0.50 (the largest site's share) .4-.6  90   0.167              0.540             0.176      5.000
+     0.50 (the largest site's share) .6-.8 110   0.268              0.000             0.210      5.000
+     0.50 (the largest site's share)  .8-1 100   0.355              0.025             0.280      4.000
+RULE R2 (the two rules within 0.02 between chance 1/3 and 0.50 in the two highest bins): False; largest difference 0.426
+
+computed again for 31 assignments of that generator (lambda 0.75 and 1); largest difference of the raw accuracy from the saved one: 8.33e-17
+  lambda 0.75: n 30; same pick by raw and balanced accuracy in 0.97; median regret raw 0.264, balanced 0.264
+     mean raw accuracy:      none 0.831, site-z 0.213, ComBat 0.210, ComBat+cov 0.400, PC-remove(3) 0.394, ComBat-GAM 0.413
+     mean balanced accuracy: none 0.776, site-z 0.152, ComBat 0.150, ComBat+cov 0.302, PC-remove(3) 0.340, ComBat-GAM 0.317
+  lambda 1.0: n 1; same pick by raw and balanced accuracy in 1.00; median regret raw 0.355, balanced 0.355
+     mean raw accuracy:      none 0.869, site-z 0.220, ComBat 0.225, ComBat+cov 0.432, PC-remove(3) 0.447, ComBat-GAM 0.521
+     mean balanced accuracy: none 0.830, site-z 0.161, ComBat 0.167, ComBat+cov 0.338, PC-remove(3) 0.405, ComBat-GAM 0.449
+[56 s]
+
+======================== R4  the hard partition at full confounding under random orders of tied ages (comment 48) ========================
+
+v1: 203 participants, 9 distinct ages; ages at the two cuts [22.5, 32.5]; participants with exactly those ages: [71, 12]
+   ages held by more than one site in the sweep's order (rows: age; columns: site):
+site   1   2  4
+age            
+22.5  68   3  0
+32.5   0  11  1
+   50 random orders (50 distinct assignments; participants at another site than in the sweep's order: median 8, at most 8)
+   method         sweep order   median      min      max     2.5%    97.5%  within 0.05
+   none                -0.693   -0.693   -0.698   -0.685   -0.698   -0.686  True
+   site-z              -0.043   -0.032   -0.051   -0.007   -0.046   -0.012  True
+   ComBat              -0.061   -0.050   -0.067   -0.025   -0.064   -0.029  True
+   ComBat+cov          -0.217   -0.208   -0.434   +0.135   -0.407   +0.116  False
+   PC-remove(3)        -0.112   -0.113   -0.124   -0.102   -0.122   -0.104  True
+   ComBat-GAM          -0.574   -0.426   -0.728   +0.189   -0.669   +0.122  False
+   the values the sweep SAVED lie inside the range over these orders (to 0.002): none True, site-z True, ComBat True, ComBat+cov True, PC-remove(3) True, ComBat-GAM True   (if V is False only because the sort split the ties differently then than now, these are True)
+   RULE R4 for v1 (every method within 0.05 of the sweep's order): False
+
+v3: 203 participants, 9 distinct ages; ages at the two cuts [22.5, 32.5]; participants with exactly those ages: [71, 12]
+   50 random orders (50 distinct assignments; participants at another site than in the sweep's order: median 8, at most 8)
+   method         sweep order   median      min      max     2.5%    97.5%  within 0.05
+   none                -0.683   -0.683   -0.690   -0.675   -0.688   -0.676  True
+   site-z              -0.014   -0.009   -0.022   +0.012   -0.020   +0.011  True
+   ComBat              -0.034   -0.029   -0.044   -0.006   -0.040   -0.009  True
+   ComBat+cov          -0.011   -0.143   -0.284   +0.159   -0.260   +0.144  False
+   PC-remove(3)        -0.034   -0.041   -0.049   -0.034   -0.048   -0.035  True
+   ComBat-GAM          -0.321   -0.263   -0.631   +0.263   -0.569   +0.225  False
+   NCH                 -0.568   -0.582   -0.597   -0.572   -0.593   -0.573  True
+   the values the sweep SAVED lie inside the range over these orders (to 0.002): none True, site-z True, ComBat True, ComBat+cov True, PC-remove(3) True, ComBat-GAM True, NCH False   (if V is False only because the sort split the ties differently then than now, these are True)
+   RULE R4 for v3 (every method within 0.05 of the sweep's order): False
+[16 s]
+
+======================== R5  leave-one-site-out prediction over many assignments, and with the held-out site unseen by the correction (comment 28) ========================
+
+lambda 0.0: the assignment of the paper (seed 1000): none 10.9 (Fig. 3: 10.9); ComBat (no covariates) 9.2 (Fig. 3: 9.2); ComBat+cov (requires test-set ages) 9.3 (Fig. 3: 9.3); ComBat fitted on the training sites only 10.5; single-site reference 9.1 (Fig. 3: 9.1)
+   the figure's numbers found again (to 0.06 years): True
+   40 assignments with new seeds; mean absolute error in years, median [2.5%, 97.5%]; share of assignments below the reference; within 1.5 years of it
+   none                                           11.1 [  9.5,  12.0]   0.05   0.42
+   ComBat (no covariates)                          9.7 [  9.1,  10.6]   0.23   0.97
+   ComBat+cov (requires test-set ages)             9.6 [  9.1,  10.1]   0.47   1.00
+   ComBat fitted on the training sites only       10.9 [  9.9,  12.2]   0.00   0.57
+   single-site reference                           9.5 [  9.1,  10.0]   0.00   1.00
+
+lambda 1.0: the assignment of the paper (seed 1000): none 17.6 (Fig. 3: 17.6); ComBat (no covariates) 27.5 (Fig. 3: 27.5); ComBat+cov (requires test-set ages) 15.5 (Fig. 3: 15.5); ComBat fitted on the training sites only 22.6; single-site reference 19.5 (Fig. 3: 19.5)
+   the figure's numbers found again (to 0.06 years): True
+   40 random orders of tied ages; mean absolute error in years, median [2.5%, 97.5%]; share of assignments below the reference; within 1.5 years of it
+   none                                           17.4 [ 17.0,  17.7]   1.00   0.00
+   ComBat (no covariates)                         27.5 [ 27.5,  27.6]   0.00   0.00
+   ComBat+cov (requires test-set ages)            15.4 [ 14.9,  16.0]   1.00   0.00
+   ComBat fitted on the training sites only       22.4 [ 21.5,  22.8]   0.00   0.00
+   single-site reference                          19.4 [ 19.3,  19.6]   0.00   1.00
+
+RULE R5 (full confounding: ComBat without covariates above the reference and no correction below it in at least 90% each; independent of age: all three within 1.5 years in at least 90%): False
+[12 s]
+
+======================== R6  the simulated controls: support ratio, the gate site by site, a curved relation (comments 31, 52, 92) ========================
+gated controls of the paper: ['nc_line50', 'nc_line60', 'nc_hf_floor']; values that are missing or infinite at the corrupted sites: {'nc_line50': 0, 'nc_line60': 0, 'nc_hf_floor': 16, 'nc_rolloff': 0, 'nc_ap_resid_hf': 0, 'nc_lf_slope': 0, 'nc_max_chcorr': 0}
+
+support ratio = (largest minus smallest site mean) / (mean within-site SD); the paper's limit is 2   (* = gated control; 'log' = natural log, where all values are positive)
+                sites_1_2_4  sites_1_2_4_log  sites_1_to_4  hard_partition  hard_partition_log
+control                                                                                       
+nc_line50 *            0.83              NaN         16.22            0.70                 NaN
+nc_line60 *            1.57              NaN          6.86            1.93                 NaN
+nc_hf_floor *          3.34              NaN          3.17            3.25                 NaN
+nc_rolloff             3.70              NaN          4.26            4.20                 NaN
+nc_ap_resid_hf         1.54              NaN          2.13            1.25                 NaN
+nc_lf_slope            0.29              NaN          4.12            0.48                 NaN
+nc_max_chcorr          0.89             0.88          1.00            1.16                1.14
+
+the gate as Fig. 4A computes it (pooled over the four corrupted sites after site means are removed; the largest of three |Spearman|), and a curved relation
+(|Spearman| with the distance of age from its median, and with the size of the alpha deviation):
+   nc_line50        gate 0.043 PASS   curved: age 0.021, alpha 0.008
+   nc_line60        gate 0.026 PASS   curved: age 0.026, alpha 0.021
+   nc_hf_floor      gate 0.049 PASS   curved: age 0.011, alpha 0.043
+   nc_rolloff       gate 0.109 fail   curved: age 0.118, alpha 0.063
+   nc_ap_resid_hf   gate 0.403 fail   curved: age 0.111, alpha 0.045
+   nc_lf_slope      gate 0.286 fail   curved: age 0.161, alpha 0.084
+   nc_max_chcorr    gate 0.556 fail   curved: age 0.100, alpha 0.204
+
+the same three |Spearman| inside each corrupted site (participants resampled 500 times; the largest over sites and variables per control):
+   nc_line50        largest 0.162 [0.064, 0.269] (site 4, with age); by site, largest of the three: 1: 0.147, 2: 0.118, 3: 0.032, 4: 0.162
+   nc_line60        largest 0.097 [0.010, 0.187] (site 2, with age); by site, largest of the three: 1: 0.049, 2: 0.097, 3: 0.067, 4: 0.032
+   nc_hf_floor      largest 0.119 [0.024, 0.227] (site 2, with age); by site, largest of the three: 1: 0.087, 2: 0.119, 3: 0.058, 4: 0.059
+   nc_rolloff       largest 0.231 [0.118, 0.346] (site 1, with age); by site, largest of the three: 1: 0.231, 2: 0.108, 3: 0.041, 4: 0.097
+   nc_ap_resid_hf   largest 0.491 [0.409, 0.567] (site 2, with alpha); by site, largest of the three: 1: 0.480, 2: 0.491, 3: 0.320, 4: 0.362
+   nc_lf_slope      largest 0.311 [0.208, 0.409] (site 2, with age); by site, largest of the three: 1: 0.287, 2: 0.311, 3: 0.275, 4: 0.294
+   nc_max_chcorr    largest 0.613 [0.543, 0.675] (site 2, with alpha); by site, largest of the three: 1: 0.542, 2: 0.613, 3: 0.559, 4: 0.515
+
+RULE R6 (the three gated controls below 2 at sites 1, 2 and 4): False; their ratios: [0.83, 1.57, 3.34]
+[3 s]
+
+======================== R8  the false-positive rates of Supplementary Note 3 with their Monte Carlo standard errors (comments 36, 82) ========================
+203 recordings (eyes closed only, one per participant), 134 features, 200 replicates per condition; nominal level 0.05   [7 s]
+  balanced labels:   rate, Monte Carlo standard error, [rate - 1.96 SE, rate + 1.96 SE]   (kept output of Cell 26)
+     none+t           0.0469  0.0066  [0.0340, 0.0599]   (0.0469)
+     ComBat+t         0.0496  0.0076  [0.0348, 0.0644]   (0.0496)
+     ComBat[grp]+t    0.0533  0.0079  [0.0377, 0.0688]   (0.0533)
+     site-z+t         0.0490  0.0075  [0.0344, 0.0637]   (0.0490)
+     none+LM(site)    0.0491  0.0076  [0.0342, 0.0641]   (0.0491)
+  imbalanced labels:   rate, Monte Carlo standard error, [rate - 1.96 SE, rate + 1.96 SE]   (kept output of Cell 26)
+     none+t           0.3329  0.0048  [0.3234, 0.3424]   (0.3329)
+     ComBat+t         0.0246  0.0040  [0.0167, 0.0325]   (0.0246)
+     ComBat[grp]+t    0.0906  0.0090  [0.0731, 0.1081]   (0.0906)
+     site-z+t         0.0219  0.0039  [0.0143, 0.0296]   (0.0219)
+     none+LM(site)    0.0464  0.0061  [0.0344, 0.0584]   (0.0464)
+largest difference of a rate from Cell 26's kept output: 0.0000
+[7 s]
+
+======================== R9  the site offsets that each method removes against the true ones (comments 3, 32, 33) ========================
+between-site contrasts of what a method removes (site means of input minus output) against the true instrument contrasts (site means of input minus the same
+recordings at site 0), per feature and site pair, in units of the feature's SD at site 0. Medians over assignments. 'error / true' below 1: closer than no correction.
+  lambda 0.0: 20 assignments; size of the true contrasts 0.675 (the 19 exponents: 1.013); truth of the age correlation -0.569
+     method           error error/true  exponents correlation   slope   age r
+     none             0.675       1.00       1.00         nan    0.00  -0.423
+     site-z           0.146       0.21       0.14        0.98    0.97  -0.493
+     ComBat           0.149       0.21       0.17        0.98    0.94  -0.490
+     ComBat+cov       0.140       0.20       0.14        0.99    0.94  -0.502
+     PC-remove(3)     0.195       0.28       0.26        0.97    0.91  +0.192
+     ComBat-GAM       0.142       0.21       0.14        0.98    0.95  -0.503
+     NCH              0.522       0.77       0.27        0.65    0.49  -0.500
+  lambda 0.5: 20 assignments; size of the true contrasts 0.618 (the 19 exponents: 0.853); truth of the age correlation -0.569
+     method           error error/true  exponents correlation   slope   age r
+     none             0.618       1.00       1.00         nan    0.00  -0.651
+     site-z           0.433       0.70       0.80        0.94    1.32  -0.260
+     ComBat           0.416       0.67       0.76        0.94    1.29  -0.274
+     ComBat+cov       0.171       0.28       0.21        0.98    1.03  -0.508
+     PC-remove(3)     0.432       0.70       0.75        0.93    1.28  +0.011
+     ComBat-GAM       0.167       0.27       0.21        0.98    1.06  -0.509
+     NCH              0.506       0.81       0.21        0.60    0.50  -0.561
+  lambda 1.0: 20 assignments; size of the true contrasts 0.577 (the 19 exponents: 0.804); truth of the age correlation -0.569
+     method           error error/true  exponents correlation   slope   age r
+     none             0.577       1.00       1.00         nan    0.00  -0.683
+     site-z           0.603       1.05       1.15        0.89    1.37  -0.008
+     ComBat           0.591       1.02       1.12        0.89    1.35  -0.028
+     ComBat+cov       0.604       1.05       0.98        0.91    1.29  -0.124
+     PC-remove(3)     0.597       1.03       1.13        0.89    1.35  -0.043
+     ComBat-GAM       0.643       1.10       0.85        0.87    1.48  -0.230
+     NCH              0.467       0.81       0.22        0.60    0.50  -0.581
+
+RULE R9 (NCH at full confounding: error below half the true contrasts and correlation at least 0.8): False
+[9 s]
+
+======================== R7  the published ComBat-GAM package (neuroHarmonize) on the hard partition, in a process of its own (comment 50) ========================
+installing neuroHarmonize (Cell 27 of September installed it the same way) ...
+v1: neuroHarmonize DID NOT COME BACK within 300 s; given up (it hung in September too)
+v3: neuroHarmonize DID NOT COME BACK within 300 s; given up (it hung in September too)
+RULE R7 (package and paper's implementation within 0.03): not judged (the package did not run)
+[714 s]
+
+======================== Z  the rules, and the files ========================
+RULES, as fixed in the header:
+   V   v1: True, v3: True
+   R1  True
+   R2  False
+   R4  v1: False, v3: False
+   R5  False
+   R6  False
+   R7  not judged
+   R9  False

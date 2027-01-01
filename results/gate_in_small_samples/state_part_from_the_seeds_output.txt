@@ -1,0 +1,23 @@
+(run of 22 Dec 2026 in the analysis tool)
+A. THE SEEDING AND THE STATE: 20,000 made-up names (sub-900000 ...), both states, the simulator's own draw of the noise levels
+   site 1: log noise_uv, eyes closed minus open: mean +0.0153 (standard error 0.0045; SD of one level 0.453); log pink_uv, eyes closed minus open: mean -0.0006 (standard error 0.0045; SD of one level 0.452)
+   site 2: log noise_uv, eyes closed minus open: mean +0.0042 (standard error 0.0045; SD of one level 0.447); log pink_uv, eyes closed minus open: mean -0.0005 (standard error 0.0045; SD of one level 0.448)
+   site 4: log noise_uv, eyes closed minus open: mean -0.0011 (standard error 0.0045; SD of one level 0.446); log pink_uv, eyes closed minus open: mean -0.0045 (standard error 0.0045; SD of one level 0.447)
+
+B. THE COHORT'S NAMES: 404 recordings of 202 participants in Cell 98's list; without the two participants at 100 Hz: 200 participants, 400 recordings per site
+   the made-up recording (the same for every name): 19 channels, 250 Hz, 480 s; its clean 60 to 90 Hz control -3.323
+   site 1: 400 simulations done [213 s]; floor mean -2.556, SD 0.326
+   site 2: 400 simulations done [286 s]; floor mean -2.511, SD 0.319
+   site 4: 400 simulations done [446 s]; floor mean -1.462, SD 0.341
+   correlation (Spearman) with the state, eyes closed = 1; the saved table gives the absolute values:
+      site 1: simulated floor of the made-up recording -0.032 (the paper's table: |0.024|); drawn white noise +0.011; drawn 1/f noise -0.017; number of interpolated channels +0.016
+      site 2: simulated floor of the made-up recording -0.065 (the paper's table: |0.061|); drawn white noise +0.005; drawn 1/f noise -0.056; number of interpolated channels +0.061
+      site 4: simulated floor of the made-up recording -0.060 (the paper's table: |0.059|); drawn white noise -0.054; drawn 1/f noise -0.038; number of interpolated channels -0.005
+      sites 1, 2 and 4 after the site means are removed: simulated floor -0.051 (the paper's table, 1,215 rows: 0.047); drawn white noise -0.012; drawn 1/f noise -0.037
+
+C. THE STATES EXCHANGED inside each participant at a site (20,000 exchanges; the null that the state in the name means nothing to the seed)
+   sites 1, 2 and 4 together: observed -0.051; SD under exchange 0.029; share of exchanges with |rho| at or above the observed: 0.077; at or above 0.10: 0.0003
+   site 1: observed -0.032; SD under exchange 0.048; share at or above the observed: 0.514
+   site 2: observed -0.065; SD under exchange 0.049; share at or above the observed: 0.188
+   site 4: observed -0.060; SD under exchange 0.052; share at or above the observed: 0.248
+[496 s]

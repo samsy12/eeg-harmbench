@@ -1,0 +1,960 @@
+{
+ "run_at": "2026-11-19 18:30:40 UTC",
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "alpha": 10.0,
+ "k": 5,
+ "seed": 0,
+ "n_boot": 500,
+ "n_files": 1966,
+ "n_without_age": 17,
+ "abide_check": {
+  "seed0": {
+   "pooled_r2": 0.5931596006240603,
+   "pooled_mae": 3.6759152082755393,
+   "pooled_mae_fold_sd": 0.3438194601852196,
+   "floor_r2": 0.48018315576518433,
+   "floor_mae": 3.9570675296642395,
+   "share": 0.499763885915943,
+   "within_A": 0.18670326287642536,
+   "within_B": -1.2870302457990381,
+   "ceil_r2": 0.6062754476565568,
+   "ceil_mae": 3.029012318570726,
+   "ceil_mae_fold_sd": 0.3966897504848074,
+   "loso_r2": 0.43851866153179353,
+   "loso_mae": 3.750045708148046
+  },
+  "mean20": {
+   "pooled_r2": 0.5974791415313951,
+   "pooled_mae": 3.6429771246688576,
+   "pooled_mae_fold_sd": 0.23231847241851628,
+   "floor_r2": 0.47932654880821046,
+   "floor_mae": 3.9464236939957034,
+   "share": 0.499763885915943,
+   "within_A": 0.19533826699891693,
+   "within_B": -1.2580749189352276,
+   "ceil_r2": 0.6122886037191655,
+   "ceil_mae": 2.999131425195271,
+   "ceil_mae_fold_sd": 0.4175622974937154,
+   "loso_r2": 0.4385186615317934,
+   "loso_mae": 3.750045708148046
+  },
+  "formula": "A"
+ },
+ "design": [
+  {
+   "study": "Barbados",
+   "n": 70,
+   "excluded": 0,
+   "age_min": 5.18,
+   "age_median": 9.24,
+   "age_max": 51.17,
+   "age_mean": 13.18,
+   "age_sd": 13.08,
+   "reference": "Average/LinkedEars",
+   "device": "DEDAAS/MEDICID-4",
+   "labels": "Brb2"
+  },
+  {
+   "study": "Bern",
+   "n": 46,
+   "excluded": 0,
+   "age_min": 10.17,
+   "age_median": 12.96,
+   "age_max": 16.25,
+   "age_mean": 12.62,
+   "age_sd": 1.52,
+   "reference": "common",
+   "device": "NihonKohden",
+   "labels": "BE"
+  },
+  {
+   "study": "CHBMP",
+   "n": 133,
+   "excluded": 0,
+   "age_min": 17.5,
+   "age_median": 31.01,
+   "age_max": 62.09,
+   "age_mean": 31.36,
+   "age_sd": 9.27,
+   "reference": "LinkedEars",
+   "device": "Medicid-128Ch",
+   "labels": "CHBMP"
+  },
+  {
+   "study": "Chengdu",
+   "n": 40,
+   "excluded": 0,
+   "age_min": 21.0,
+   "age_median": 24.0,
+   "age_max": 28.0,
+   "age_mean": 23.95,
+   "age_sd": 1.65,
+   "reference": "REST",
+   "device": "BrainAmp DC",
+   "labels": "Chengdu"
+  },
+  {
+   "study": "Chongqing",
+   "n": 256,
+   "excluded": 17,
+   "age_min": 15.0,
+   "age_median": 20.0,
+   "age_max": 26.0,
+   "age_mean": 20.05,
+   "age_sd": 1.64,
+   "reference": "common",
+   "device": "BrainAmp MR plus amplifier",
+   "labels": "Chongqing"
+  },
+  {
+   "study": "Colombia",
+   "n": 21,
+   "excluded": 0,
+   "age_min": 22.0,
+   "age_median": 34.0,
+   "age_max": 45.0,
+   "age_mean": 33.14,
+   "age_sd": 6.99,
+   "reference": "M2",
+   "device": "neuroscan synamps 2",
+   "labels": "Colombia"
+  },
+  {
+   "study": "Cuba2003",
+   "n": 55,
+   "excluded": 0,
+   "age_min": 5.17,
+   "age_median": 25.84,
+   "age_max": 69.64,
+   "age_mean": 28.15,
+   "age_sd": 11.28,
+   "reference": "common",
+   "device": "Medicid-4",
+   "labels": "Cuba2003"
+  },
+  {
+   "study": "Cuba2004",
+   "n": 14,
+   "excluded": 0,
+   "age_min": 22.76,
+   "age_median": 27.66,
+   "age_max": 38.28,
+   "age_mean": 28.51,
+   "age_sd": 4.52,
+   "reference": "LinkedEars",
+   "device": "MEDICID-4",
+   "labels": "Cuba2004"
+  },
+  {
+   "study": "Cuba90",
+   "n": 198,
+   "excluded": 0,
+   "age_min": 5.35,
+   "age_median": 18.79,
+   "age_max": 97.0,
+   "age_mean": 30.87,
+   "age_sd": 23.22,
+   "reference": "AVR",
+   "device": "Medicid-3E",
+   "labels": "CU90"
+  },
+  {
+   "study": "Germany",
+   "n": 203,
+   "excluded": 0,
+   "age_min": 22.5,
+   "age_median": 27.5,
+   "age_max": 77.5,
+   "age_mean": 38.95,
+   "age_sd": 20.13,
+   "reference": "common",
+   "device": "BrainAmp MR plus amplifier",
+   "labels": "Germany"
+  },
+  {
+   "study": "Malaysia",
+   "n": 28,
+   "excluded": 0,
+   "age_min": 19.0,
+   "age_median": 26.0,
+   "age_max": 60.0,
+   "age_mean": 32.21,
+   "age_sd": 12.95,
+   "reference": "averef",
+   "device": "ANT Neuro",
+   "labels": "Malaysia"
+  },
+  {
+   "study": "NewYork",
+   "n": 376,
+   "excluded": 0,
+   "age_min": 5.98,
+   "age_median": 12.22,
+   "age_max": 80.4,
+   "age_mean": 16.37,
+   "age_sd": 12.41,
+   "reference": "common",
+   "device": "DEDAAS",
+   "labels": "NY_1/NY_2/NY_3"
+  },
+  {
+   "study": "Russia",
+   "n": 299,
+   "excluded": 0,
+   "age_min": 16.0,
+   "age_median": 21.0,
+   "age_max": 82.0,
+   "age_mean": 25.5,
+   "age_sd": 10.53,
+   "reference": "Cz",
+   "device": "actiChamp/nvx136",
+   "labels": "Russia"
+  },
+  {
+   "study": "Switzerland",
+   "n": 210,
+   "excluded": 0,
+   "age_min": 18.0,
+   "age_median": 71.65,
+   "age_max": 89.42,
+   "age_mean": 59.76,
+   "age_sd": 22.95,
+   "reference": "average",
+   "device": "EGI-256 HCGSN",
+   "labels": "Switzerland"
+  }
+ ],
+ "overlap_statistic": 0.0,
+ "results": {
+  "PRIMARY (registered): native reference, bins 1-49 (0.39-19.14 Hz)": {
+   "label": "PRIMARY (registered): native reference, bins 1-49 (0.39-19.14 Hz)",
+   "n": 1949,
+   "n_features": 882,
+   "channels": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4",
+    "O1",
+    "O2",
+    "F7",
+    "F8",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "Fz",
+    "Pz"
+   ],
+   "dropped_channels": [
+    [
+     "Cz",
+     "Russia",
+     1.0
+    ]
+   ],
+   "largest_site": "NewYork",
+   "n_largest": 376,
+   "point": {
+    "pooled_r2": 0.6856294129281358,
+    "pooled_mae": 8.586503623083994,
+    "pooled_mae_fold_sd": 0.33305555683552196,
+    "floor_r2": 0.43141026227379975,
+    "floor_mae": 10.416613062372827,
+    "share": 0.4408713232321466,
+    "within_A": 0.43774912621341233,
+    "within_B": -4.272640995348145,
+    "ceil_r2": 0.7309599919793595,
+    "ceil_mae": 4.59201223531056,
+    "ceil_mae_fold_sd": 0.49040073605595214,
+    "loso_r2": 0.3716897525553834,
+    "loso_mae": 7.769537320987696
+   },
+   "ci": {
+    "pooled_r2": [
+     0.6359613181332932,
+     0.7002909543179704
+    ],
+    "floor_r2": [
+     0.38143197252332456,
+     0.4762071487864791
+    ],
+    "share": [
+     0.39974301540196466,
+     0.48794560874968623
+    ],
+    "within_A": [
+     0.32965741099466767,
+     0.4701550864906364
+    ],
+    "within_B": [
+     -6.242082603719684,
+     -3.7035962452635496
+    ],
+    "ceil_r2": [
+     0.6189886969584644,
+     0.7795405559024314
+    ],
+    "pooled_mae": [
+     8.398826653173002,
+     9.277969173927875
+    ],
+    "ceil_mae": [
+     3.966826702791063,
+     5.5852350876097905
+    ],
+    "pooled_minus_ceil_r2": [
+     -0.12538975384372258,
+     0.058493019520200036
+    ],
+    "pooled_minus_ceil_mae": [
+     3.081328350866021,
+     5.033651385291681
+    ],
+    "floor_over_pooled": [
+     0.5679110672242735,
+     0.7151160885664437
+    ]
+   },
+   "within_formula": "A",
+   "flagged": false,
+   "fold_sd_used": 0.49040073605595214,
+   "size_matched": {
+    "r2_median": 0.6379561862531219,
+    "r2_p05": 0.5813030255759926,
+    "r2_p95": 0.6801432532712165,
+    "mae_median": 9.287528639610834
+   },
+   "per_site": [
+    {
+     "site": "Bern",
+     "n": 46,
+     "age_mean": 12.6163,
+     "age_sd": 1.5174,
+     "R2_within_site": -60.3736,
+     "MAE_pooled_model": 8.8593,
+     "MAE_site_mean_constant": 1.365,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Barbados",
+     "n": 70,
+     "age_mean": 13.1767,
+     "age_sd": 13.0775,
+     "R2_within_site": 0.5757,
+     "MAE_pooled_model": 6.828,
+     "MAE_site_mean_constant": 8.2736,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "NewYork",
+     "n": 376,
+     "age_mean": 16.3691,
+     "age_sd": 12.4073,
+     "R2_within_site": 0.4617,
+     "MAE_pooled_model": 7.2663,
+     "MAE_site_mean_constant": 8.1691,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Chongqing",
+     "n": 256,
+     "age_mean": 20.0469,
+     "age_sd": 1.6443,
+     "R2_within_site": -18.8082,
+     "MAE_pooled_model": 5.8034,
+     "MAE_site_mean_constant": 1.2059,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Chengdu",
+     "n": 40,
+     "age_mean": 23.95,
+     "age_sd": 1.6478,
+     "R2_within_site": -30.4165,
+     "MAE_pooled_model": 7.1331,
+     "MAE_site_mean_constant": 1.289,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Russia",
+     "n": 299,
+     "age_mean": 25.4983,
+     "age_sd": 10.5313,
+     "R2_within_site": -0.0445,
+     "MAE_pooled_model": 8.3471,
+     "MAE_site_mean_constant": 7.7629,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Cuba2003",
+     "n": 55,
+     "age_mean": 28.1529,
+     "age_sd": 11.2826,
+     "R2_within_site": 0.148,
+     "MAE_pooled_model": 7.9666,
+     "MAE_site_mean_constant": 8.1653,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Cuba2004",
+     "n": 14,
+     "age_mean": 28.5079,
+     "age_sd": 4.5231,
+     "R2_within_site": null,
+     "MAE_pooled_model": 5.6892,
+     "MAE_site_mean_constant": 3.7702,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Cuba90",
+     "n": 198,
+     "age_mean": 30.8662,
+     "age_sd": 23.2181,
+     "R2_within_site": 0.7368,
+     "MAE_pooled_model": 9.3792,
+     "MAE_site_mean_constant": 20.2349,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "CHBMP",
+     "n": 133,
+     "age_mean": 31.3569,
+     "age_sd": 9.267,
+     "R2_within_site": -0.3591,
+     "MAE_pooled_model": 8.2577,
+     "MAE_site_mean_constant": 7.5206,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Malaysia",
+     "n": 28,
+     "age_mean": 32.2143,
+     "age_sd": 12.9511,
+     "R2_within_site": null,
+     "MAE_pooled_model": 6.9071,
+     "MAE_site_mean_constant": 11.4086,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Colombia",
+     "n": 21,
+     "age_mean": 33.1429,
+     "age_sd": 6.9877,
+     "R2_within_site": null,
+     "MAE_pooled_model": 8.9839,
+     "MAE_site_mean_constant": 6.0209,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Germany",
+     "n": 203,
+     "age_mean": 38.9532,
+     "age_sd": 20.1291,
+     "R2_within_site": 0.563,
+     "MAE_pooled_model": 10.7179,
+     "MAE_site_mean_constant": 18.4164,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Switzerland",
+     "n": 210,
+     "age_mean": 59.7588,
+     "age_sd": 22.9533,
+     "R2_within_site": 0.5028,
+     "MAE_pooled_model": 13.4274,
+     "MAE_site_mean_constant": 20.0669,
+     "worse_than_site_mean": false
+    }
+   ]
+  },
+  "S1: average reference, bins 3-49 (1.17-19.14 Hz)": {
+   "label": "S1: average reference, bins 3-49 (1.17-19.14 Hz)",
+   "n": 1949,
+   "n_features": 893,
+   "channels": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4",
+    "O1",
+    "O2",
+    "F7",
+    "F8",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "Fz",
+    "Cz",
+    "Pz"
+   ],
+   "dropped_channels": [],
+   "largest_site": "NewYork",
+   "n_largest": 376,
+   "point": {
+    "pooled_r2": 0.7045892534896943,
+    "pooled_mae": 8.275864301112744,
+    "pooled_mae_fold_sd": 0.4819155985929606,
+    "floor_r2": 0.43141026227379975,
+    "floor_mae": 10.416613062372827,
+    "share": 0.4408713232321466,
+    "within_A": 0.47165874550026265,
+    "within_B": -3.594221314932158,
+    "ceil_r2": 0.7295971121767635,
+    "ceil_mae": 4.610722704627017,
+    "ceil_mae_fold_sd": 0.45459390077409223,
+    "loso_r2": 0.3582583998300276,
+    "loso_mae": 7.915480777475489
+   },
+   "ci": {
+    "pooled_r2": [
+     0.6510217923294983,
+     0.7132034594503387
+    ],
+    "floor_r2": [
+     0.38545434753334656,
+     0.47280244100533614
+    ],
+    "share": [
+     0.40220907524947586,
+     0.48735817651289653
+    ],
+    "within_A": [
+     0.3517066167496972,
+     0.49375833388859175
+    ],
+    "within_B": [
+     -5.588669545414291,
+     -3.1402802536324934
+    ],
+    "ceil_r2": [
+     0.6248667041352194,
+     0.7819471416877865
+    ],
+    "pooled_mae": [
+     8.181110635336559,
+     9.007715269657474
+    ],
+    "ceil_mae": [
+     3.9726270766717575,
+     5.539089967682185
+    ],
+    "pooled_minus_ceil_r2": [
+     -0.10216912650785247,
+     0.06914399312291815
+    ],
+    "pooled_minus_ceil_mae": [
+     3.0568861410912915,
+     4.724691455770116
+    ],
+    "floor_over_pooled": [
+     0.5631706107744329,
+     0.6895057494946505
+    ]
+   },
+   "within_formula": "A",
+   "flagged": false,
+   "fold_sd_used": 0.4819155985929606,
+   "size_matched": {
+    "r2_median": 0.6487801882828566,
+    "r2_p05": 0.5948414319763697,
+    "r2_p95": 0.6916432350283853,
+    "mae_median": 8.981816639676236
+   },
+   "per_site": [
+    {
+     "site": "Bern",
+     "n": 46,
+     "age_mean": 12.6163,
+     "age_sd": 1.5174,
+     "R2_within_site": -41.2581,
+     "MAE_pooled_model": 7.6828,
+     "MAE_site_mean_constant": 1.365,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Barbados",
+     "n": 70,
+     "age_mean": 13.1767,
+     "age_sd": 13.0775,
+     "R2_within_site": 0.5584,
+     "MAE_pooled_model": 7.1252,
+     "MAE_site_mean_constant": 8.2736,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "NewYork",
+     "n": 376,
+     "age_mean": 16.3691,
+     "age_sd": 12.4073,
+     "R2_within_site": 0.4376,
+     "MAE_pooled_model": 7.4312,
+     "MAE_site_mean_constant": 8.1691,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Chongqing",
+     "n": 256,
+     "age_mean": 20.0469,
+     "age_sd": 1.6443,
+     "R2_within_site": -19.3576,
+     "MAE_pooled_model": 5.7931,
+     "MAE_site_mean_constant": 1.2059,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Chengdu",
+     "n": 40,
+     "age_mean": 23.95,
+     "age_sd": 1.6478,
+     "R2_within_site": -16.9597,
+     "MAE_pooled_model": 5.379,
+     "MAE_site_mean_constant": 1.289,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Russia",
+     "n": 299,
+     "age_mean": 25.4983,
+     "age_sd": 10.5313,
+     "R2_within_site": 0.0318,
+     "MAE_pooled_model": 7.7301,
+     "MAE_site_mean_constant": 7.7629,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Cuba2003",
+     "n": 55,
+     "age_mean": 28.1529,
+     "age_sd": 11.2826,
+     "R2_within_site": 0.1145,
+     "MAE_pooled_model": 8.1945,
+     "MAE_site_mean_constant": 8.1653,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Cuba2004",
+     "n": 14,
+     "age_mean": 28.5079,
+     "age_sd": 4.5231,
+     "R2_within_site": null,
+     "MAE_pooled_model": 6.9323,
+     "MAE_site_mean_constant": 3.7702,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Cuba90",
+     "n": 198,
+     "age_mean": 30.8662,
+     "age_sd": 23.2181,
+     "R2_within_site": 0.796,
+     "MAE_pooled_model": 8.1605,
+     "MAE_site_mean_constant": 20.2349,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "CHBMP",
+     "n": 133,
+     "age_mean": 31.3569,
+     "age_sd": 9.267,
+     "R2_within_site": -0.2103,
+     "MAE_pooled_model": 8.0645,
+     "MAE_site_mean_constant": 7.5206,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Malaysia",
+     "n": 28,
+     "age_mean": 32.2143,
+     "age_sd": 12.9511,
+     "R2_within_site": null,
+     "MAE_pooled_model": 6.6882,
+     "MAE_site_mean_constant": 11.4086,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Colombia",
+     "n": 21,
+     "age_mean": 33.1429,
+     "age_sd": 6.9877,
+     "R2_within_site": null,
+     "MAE_pooled_model": 8.4932,
+     "MAE_site_mean_constant": 6.0209,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Germany",
+     "n": 203,
+     "age_mean": 38.9532,
+     "age_sd": 20.1291,
+     "R2_within_site": 0.6424,
+     "MAE_pooled_model": 9.5727,
+     "MAE_site_mean_constant": 18.4164,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Switzerland",
+     "n": 210,
+     "age_mean": 59.7588,
+     "age_sd": 22.9533,
+     "R2_within_site": 0.4668,
+     "MAE_pooled_model": 13.9469,
+     "MAE_site_mean_constant": 20.0669,
+     "worse_than_site_mean": false
+    }
+   ]
+  },
+  "S2: average reference, four bands (delta, theta, alpha, beta), 76 features": {
+   "label": "S2: average reference, four bands (delta, theta, alpha, beta), 76 features",
+   "n": 1949,
+   "n_features": 76,
+   "channels": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4",
+    "O1",
+    "O2",
+    "F7",
+    "F8",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "Fz",
+    "Cz",
+    "Pz"
+   ],
+   "dropped_channels": [],
+   "largest_site": "NewYork",
+   "n_largest": 376,
+   "point": {
+    "pooled_r2": 0.614328369011776,
+    "pooled_mae": 9.296779997332786,
+    "pooled_mae_fold_sd": 0.4311458727386552,
+    "floor_r2": 0.43141026227379975,
+    "floor_mae": 10.416613062372827,
+    "share": 0.4408713232321466,
+    "within_A": 0.3102274181004808,
+    "within_B": -5.112561429174401,
+    "ceil_r2": 0.7611838317395052,
+    "ceil_mae": 3.7563928629580885,
+    "ceil_mae_fold_sd": 0.30833788552106334,
+    "loso_r2": 0.4438968688998264,
+    "loso_mae": 7.2424716137915155
+   },
+   "ci": {
+    "pooled_r2": [
+     0.586540053386744,
+     0.6402141692287493
+    ],
+    "floor_r2": [
+     0.3961515165791765,
+     0.4830868115512553
+    ],
+    "share": [
+     0.40920636750234224,
+     0.4955188531846415
+    ],
+    "within_A": [
+     0.22661462694749696,
+     0.35923614648533847
+    ],
+    "within_B": [
+     -7.081201801084174,
+     -4.196508825312986
+    ],
+    "ceil_r2": [
+     0.6687161682743827,
+     0.790925783902229
+    ],
+    "pooled_mae": [
+     9.015511779645918,
+     9.62726010536958
+    ],
+    "ceil_mae": [
+     3.3369684717529613,
+     4.553647744772373
+    ],
+    "pooled_minus_ceil_r2": [
+     -0.18608873407889992,
+     -0.05563501303411319
+    ],
+    "pooled_minus_ceil_mae": [
+     4.735594592481261,
+     6.068620385813092
+    ],
+    "floor_over_pooled": [
+     0.6309346023866365,
+     0.7901119813418654
+    ]
+   },
+   "within_formula": "A",
+   "flagged": false,
+   "fold_sd_used": 0.4311458727386552,
+   "size_matched": {
+    "r2_median": 0.5470753557195269,
+    "r2_p05": 0.5003595398393271,
+    "r2_p95": 0.5876247965337958,
+    "mae_median": 9.99420093422653
+   },
+   "per_site": [
+    {
+     "site": "Bern",
+     "n": 46,
+     "age_mean": 12.6163,
+     "age_sd": 1.5174,
+     "R2_within_site": -52.8871,
+     "MAE_pooled_model": 8.813,
+     "MAE_site_mean_constant": 1.365,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Barbados",
+     "n": 70,
+     "age_mean": 13.1767,
+     "age_sd": 13.0775,
+     "R2_within_site": 0.6078,
+     "MAE_pooled_model": 6.1072,
+     "MAE_site_mean_constant": 8.2736,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "NewYork",
+     "n": 376,
+     "age_mean": 16.3691,
+     "age_sd": 12.4073,
+     "R2_within_site": 0.5051,
+     "MAE_pooled_model": 6.8311,
+     "MAE_site_mean_constant": 8.1691,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Chongqing",
+     "n": 256,
+     "age_mean": 20.0469,
+     "age_sd": 1.6443,
+     "R2_within_site": -27.6267,
+     "MAE_pooled_model": 7.3866,
+     "MAE_site_mean_constant": 1.2059,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Chengdu",
+     "n": 40,
+     "age_mean": 23.95,
+     "age_sd": 1.6478,
+     "R2_within_site": -22.6932,
+     "MAE_pooled_model": 6.3586,
+     "MAE_site_mean_constant": 1.289,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Russia",
+     "n": 299,
+     "age_mean": 25.4983,
+     "age_sd": 10.5313,
+     "R2_within_site": 0.1158,
+     "MAE_pooled_model": 7.3968,
+     "MAE_site_mean_constant": 7.7629,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Cuba2003",
+     "n": 55,
+     "age_mean": 28.1529,
+     "age_sd": 11.2826,
+     "R2_within_site": 0.0683,
+     "MAE_pooled_model": 8.0836,
+     "MAE_site_mean_constant": 8.1653,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Cuba2004",
+     "n": 14,
+     "age_mean": 28.5079,
+     "age_sd": 4.5231,
+     "R2_within_site": null,
+     "MAE_pooled_model": 7.2468,
+     "MAE_site_mean_constant": 3.7702,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Cuba90",
+     "n": 198,
+     "age_mean": 30.8662,
+     "age_sd": 23.2181,
+     "R2_within_site": 0.7757,
+     "MAE_pooled_model": 8.6245,
+     "MAE_site_mean_constant": 20.2349,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "CHBMP",
+     "n": 133,
+     "age_mean": 31.3569,
+     "age_sd": 9.267,
+     "R2_within_site": -0.0209,
+     "MAE_pooled_model": 7.6349,
+     "MAE_site_mean_constant": 7.5206,
+     "worse_than_site_mean": true
+    },
+    {
+     "site": "Malaysia",
+     "n": 28,
+     "age_mean": 32.2143,
+     "age_sd": 12.9511,
+     "R2_within_site": null,
+     "MAE_pooled_model": 9.7917,
+     "MAE_site_mean_constant": 11.4086,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Colombia",
+     "n": 21,
+     "age_mean": 33.1429,
+     "age_sd": 6.9877,
+     "R2_within_site": null,
+     "MAE_pooled_model": 9.627,
+     "MAE_site_mean_constant": 6.0209,
+     "worse_than_site_mean": null
+    },
+    {
+     "site": "Germany",
+     "n": 203,
+     "age_mean": 38.9532,
+     "age_sd": 20.1291,
+     "R2_within_site": 0.5167,
+     "MAE_pooled_model": 11.186,
+     "MAE_site_mean_constant": 18.4164,
+     "worse_than_site_mean": false
+    },
+    {
+     "site": "Switzerland",
+     "n": 210,
+     "age_mean": 59.7588,
+     "age_sd": 22.9533,
+     "R2_within_site": -0.0422,
+     "MAE_pooled_model": 20.6896,
+     "MAE_site_mean_constant": 20.0669,
+     "worse_than_site_mean": true
+    }
+   ]
+  }
+ },
+ "printed_output": "\n================================================================================================================\n1  reading the deposit\n================================================================================================================\n  400 of 1966 files read (2.8 min)\n  800 of 1966 files read (5.3 min)\n  1200 of 1966 files read (7.5 min)\n  1600 of 1966 files read (10.0 min)\n1966 files parsed, 0 unreadable\n1966 subject files in 14 study folders; duplicate names: 0; without a finite positive age: 17 ({'Chongqing': 17})\n\n================================================================================================================\n2  design: who is in, and how age is distributed over sites\n================================================================================================================\nchannels dropped by the rule of Addendum 36 (channel, study, share of its subjects in which it is unusable): [('Cz', 'Russia', 1.0)]\nsubjects: 1966 files -> 1949 with an age -> 1949 with finite features on the 18 retained channels\ndata-quality description (native reference): per study, the channel with the lowest median log power and its distance from the study's median channel, in natural-log units\n  Barbados T4 -0.2; Bern C3 -0.2; CHBMP T3 -0.5; Chengdu Cz -0.6; Chongqing T3 -0.7; Colombia T4 -1.1; Cuba2003 C3 -0.3; Cuba2004 F8 -0.6; Cuba90 F7 -0.6; Germany Fz -0.9; Malaysia C3 -0.5; NewYork C3 -0.2; Russia Cz -inf; Switzerland C3 -0.3\n               n  excluded  age_min  age_median  age_max  age_mean  age_sd           reference                      device          labels\nstudy                                                                                                                                     \nBarbados      70         0     5.18        9.24    51.17     13.18   13.08  Average/LinkedEars            DEDAAS/MEDICID-4            Brb2\nBern          46         0    10.17       12.96    16.25     12.62    1.52              common                 NihonKohden              BE\nCHBMP        133         0    17.50       31.01    62.09     31.36    9.27          LinkedEars               Medicid-128Ch           CHBMP\nChengdu       40         0    21.00       24.00    28.00     23.95    1.65                REST                 BrainAmp DC         Chengdu\nChongqing    256        17    15.00       20.00    26.00     20.05    1.64              common  BrainAmp MR plus amplifier       Chongqing\nColombia      21         0    22.00       34.00    45.00     33.14    6.99                  M2         neuroscan synamps 2        Colombia\nCuba2003      55         0     5.17       25.84    69.64     28.15   11.28              common                   Medicid-4        Cuba2003\nCuba2004      14         0    22.76       27.66    38.28     28.51    4.52          LinkedEars                   MEDICID-4        Cuba2004\nCuba90       198         0     5.35       18.79    97.00     30.87   23.22                 AVR                  Medicid-3E            CU90\nGermany      203         0    22.50       27.50    77.50     38.95   20.13              common  BrainAmp MR plus amplifier         Germany\nMalaysia      28         0    19.00       26.00    60.00     32.21   12.95              averef                   ANT Neuro        Malaysia\nNewYork      376         0     5.98       12.22    80.40     16.37   12.41              common                      DEDAAS  NY_1/NY_2/NY_3\nRussia       299         0    16.00       21.00    82.00     25.50   10.53                  Cz            actiChamp/nvx136          Russia\nSwitzerland  210         0    18.00       71.65    89.42     59.76   22.95             average               EGI-256 HCGSN     Switzerland\n\nlargest site: NewYork (n = 376);  between-site share of age variance: 0.441;  overlap statistic: 0.000 (highest site minimum 22.8, lowest site maximum 16.2);  site age ranges form 1 connected group(s)\n\n================================================================================================================\n3  ABIDE-I with the same functions (published: share 0.50, floor 0.48, pooled 0.594, within-site skill 0.19, NYU reference 0.573)\n================================================================================================================\n1027 subjects, 20 site codes, largest NYU (n = 175)\n                              published  this cell, seed 0  this cell, mean of 20 fold seeds\nbetween-site share                0.500              0.500                             0.500\nsite-only floor R2                0.480              0.480                             0.479\npooled R2                         0.594              0.593                             0.597\nwithin-site skill, formula A      0.190              0.187                             0.195\nwithin-site skill, formula B      0.190             -1.287                            -1.258\nNYU within-site reference R2      0.573              0.606                             0.612\nwithin-site skill: formula A reproduces the published value and is used below (1 - sum SSE_s / sum SST_s); the other is printed beside it\nABIDE-I check passed: the definitions used below are those of the published analysis\n\n================================================================================================================\n4  PRIMARY (registered): native reference, bins 1-49 (0.39-19.14 Hz)\n================================================================================================================\n1949 subjects, 882 features (18 channels; dropped [('Cz', 'Russia', 1.0)]); largest site NewYork (n = 376); age 5.2-97.0, SD 19.8; within NewYork: SD 12.4\n\n  REGISTERED CRITERION  pooled MAE 8.59 y (fold SD 0.33);  NewYork within-site MAE 4.59 y (fold SD 0.49)\n                        pooled below the within-site reference by more than the fold SD (0.49)?  NO -> not flagged; H1 not supported\n  REGISTERED SECONDARY  trained on the other 13 sites, tested on NewYork: MAE 7.77 y, R2 0.372   (within-site reference: MAE 4.59 y, R2 0.731)\n      bootstrap 100/500  (14.1 min since start)\n      bootstrap 200/500  (15.2 min since start)\n      bootstrap 300/500  (16.4 min since start)\n      bootstrap 400/500  (17.5 min since start)\n      bootstrap 500/500  (18.6 min since start)\n\n  R2 with 95% intervals (500 site-stratified, subject-grouped bootstrap draws):\n    pooled                         0.686 [0.636, 0.700]   (bootstrap median 0.669)\n    NewYork within-site reference  0.731 [0.619, 0.780]   (bootstrap median 0.711)\n    pooled minus reference         -0.045 [-0.125, 0.058]   (pooled above the reference in 17% of draws)\n    pooled MAE minus reference MAE 3.994 [3.081, 5.034] y  (the registered criterion asks for a negative value beyond the fold SD)\n    note: resampling with replacement leaves fewer distinct subjects to train on, so with many features the bootstrap distribution can sit below the point estimate; medians are shown for that reason\n  EXPLORATORY DECOMPOSITION (definitions of the ABIDE-I analysis):\n    between-site share of age variance   0.441 [0.400, 0.488]\n    site-only floor R2                   0.431 [0.381, 0.476]   = 63% [57-72%] of pooled R2\n    pooled within-site skill (formula A) 0.438 [0.330, 0.470]   (bootstrap median 0.404; other formula: -4.273 [-6.242, -3.704])\n  SIZE-MATCHED CONTROL  50 random multi-site subsamples of n = 376, same within-sample protocol: R2 median 0.638 [5th-95th pct 0.581, 0.680]; MAE median 9.29 y   (NewYork alone: R2 0.731, MAE 4.59 y)\n\n  per site, pooled model (R2 inside the site, around the site's own mean; shown for n >= 30):\n               n  age_mean  age_sd  R2_within_site  MAE_pooled_model  MAE_site_mean_constant worse_than_site_mean\nBern          46    12.616   1.517         -60.374             8.859                   1.365                 True\nBarbados      70    13.177  13.078           0.576             6.828                   8.274                False\nNewYork      376    16.369  12.407           0.462             7.266                   8.169                False\nChongqing    256    20.047   1.644         -18.808             5.803                   1.206                 True\nChengdu       40    23.950   1.648         -30.416             7.133                   1.289                 True\nRussia       299    25.498  10.531          -0.045             8.347                   7.763                 True\nCuba2003      55    28.153  11.283           0.148             7.967                   8.165                False\nCuba2004      14    28.508   4.523             NaN             5.689                   3.770                 None\nCuba90       198    30.866  23.218           0.737             9.379                  20.235                False\nCHBMP        133    31.357   9.267          -0.359             8.258                   7.521                 True\nMalaysia      28    32.214  12.951             NaN             6.907                  11.409                 None\nColombia      21    33.143   6.988             NaN             8.984                   6.021                 None\nGermany      203    38.953  20.129           0.563            10.718                  18.416                False\nSwitzerland  210    59.759  22.953           0.503            13.427                  20.067                False\n  sites with n >= 30 where the pooled model predicts worse than a site-mean constant: 5 of 11 (Bern -60.37, Chongqing -18.81, Chengdu -30.42, Russia -0.04, CHBMP -0.36)\n\n================================================================================================================\n4  S1: average reference, bins 3-49 (1.17-19.14 Hz)\n================================================================================================================\n1949 subjects, 893 features (19 channels); largest site NewYork (n = 376); age 5.2-97.0, SD 19.8; within NewYork: SD 12.4\n\n  REGISTERED CRITERION  pooled MAE 8.28 y (fold SD 0.48);  NewYork within-site MAE 4.61 y (fold SD 0.45)\n                        pooled below the within-site reference by more than the fold SD (0.48)?  NO -> not flagged; H1 not supported\n  REGISTERED SECONDARY  trained on the other 13 sites, tested on NewYork: MAE 7.92 y, R2 0.358   (within-site reference: MAE 4.61 y, R2 0.730)\n      bootstrap 100/200  (19.8 min since start)\n      bootstrap 200/200  (20.9 min since start)\n\n  R2 with 95% intervals (200 site-stratified, subject-grouped bootstrap draws):\n    pooled                         0.705 [0.651, 0.713]   (bootstrap median 0.686)\n    NewYork within-site reference  0.730 [0.625, 0.782]   (bootstrap median 0.715)\n    pooled minus reference         -0.025 [-0.102, 0.069]   (pooled above the reference in 24% of draws)\n    pooled MAE minus reference MAE 3.665 [3.057, 4.725] y  (the registered criterion asks for a negative value beyond the fold SD)\n    note: resampling with replacement leaves fewer distinct subjects to train on, so with many features the bootstrap distribution can sit below the point estimate; medians are shown for that reason\n  EXPLORATORY DECOMPOSITION (definitions of the ABIDE-I analysis):\n    between-site share of age variance   0.441 [0.402, 0.487]\n    site-only floor R2                   0.431 [0.385, 0.473]   = 61% [56-69%] of pooled R2\n    pooled within-site skill (formula A) 0.472 [0.352, 0.494]   (bootstrap median 0.437; other formula: -3.594 [-5.589, -3.140])\n  SIZE-MATCHED CONTROL  50 random multi-site subsamples of n = 376, same within-sample protocol: R2 median 0.649 [5th-95th pct 0.595, 0.692]; MAE median 8.98 y   (NewYork alone: R2 0.730, MAE 4.61 y)\n\n  per site, pooled model (R2 inside the site, around the site's own mean; shown for n >= 30):\n               n  age_mean  age_sd  R2_within_site  MAE_pooled_model  MAE_site_mean_constant worse_than_site_mean\nBern          46    12.616   1.517         -41.258             7.683                   1.365                 True\nBarbados      70    13.177  13.078           0.558             7.125                   8.274                False\nNewYork      376    16.369  12.407           0.438             7.431                   8.169                False\nChongqing    256    20.047   1.644         -19.358             5.793                   1.206                 True\nChengdu       40    23.950   1.648         -16.960             5.379                   1.289                 True\nRussia       299    25.498  10.531           0.032             7.730                   7.763                False\nCuba2003      55    28.153  11.283           0.114             8.195                   8.165                False\nCuba2004      14    28.508   4.523             NaN             6.932                   3.770                 None\nCuba90       198    30.866  23.218           0.796             8.161                  20.235                False\nCHBMP        133    31.357   9.267          -0.210             8.064                   7.521                 True\nMalaysia      28    32.214  12.951             NaN             6.688                  11.409                 None\nColombia      21    33.143   6.988             NaN             8.493                   6.021                 None\nGermany      203    38.953  20.129           0.642             9.573                  18.416                False\nSwitzerland  210    59.759  22.953           0.467            13.947                  20.067                False\n  sites with n >= 30 where the pooled model predicts worse than a site-mean constant: 4 of 11 (Bern -41.26, Chongqing -19.36, Chengdu -16.96, CHBMP -0.21)\n\n================================================================================================================\n4  S2: average reference, four bands (delta, theta, alpha, beta), 76 features\n================================================================================================================\n1949 subjects, 76 features (19 channels); largest site NewYork (n = 376); age 5.2-97.0, SD 19.8; within NewYork: SD 12.4\n\n  REGISTERED CRITERION  pooled MAE 9.30 y (fold SD 0.43);  NewYork within-site MAE 3.76 y (fold SD 0.31)\n                        pooled below the within-site reference by more than the fold SD (0.43)?  NO -> not flagged; H1 not supported\n  REGISTERED SECONDARY  trained on the other 13 sites, tested on NewYork: MAE 7.24 y, R2 0.444   (within-site reference: MAE 3.76 y, R2 0.761)\n      bootstrap 100/200  (21.1 min since start)\n      bootstrap 200/200  (21.1 min since start)\n\n  R2 with 95% intervals (200 site-stratified, subject-grouped bootstrap draws):\n    pooled                         0.614 [0.587, 0.640]   (bootstrap median 0.614)\n    NewYork within-site reference  0.761 [0.669, 0.791]   (bootstrap median 0.743)\n    pooled minus reference         -0.147 [-0.186, -0.056]   (pooled above the reference in 0% of draws)\n    pooled MAE minus reference MAE 5.540 [4.736, 6.069] y  (the registered criterion asks for a negative value beyond the fold SD)\n    note: resampling with replacement leaves fewer distinct subjects to train on, so with many features the bootstrap distribution can sit below the point estimate; medians are shown for that reason\n  EXPLORATORY DECOMPOSITION (definitions of the ABIDE-I analysis):\n    between-site share of age variance   0.441 [0.409, 0.496]\n    site-only floor R2                   0.431 [0.396, 0.483]   = 70% [63-79%] of pooled R2\n    pooled within-site skill (formula A) 0.310 [0.227, 0.359]   (bootstrap median 0.303; other formula: -5.113 [-7.081, -4.197])\n  SIZE-MATCHED CONTROL  50 random multi-site subsamples of n = 376, same within-sample protocol: R2 median 0.547 [5th-95th pct 0.500, 0.588]; MAE median 9.99 y   (NewYork alone: R2 0.761, MAE 3.76 y)\n\n  per site, pooled model (R2 inside the site, around the site's own mean; shown for n >= 30):\n               n  age_mean  age_sd  R2_within_site  MAE_pooled_model  MAE_site_mean_constant worse_than_site_mean\nBern          46    12.616   1.517         -52.887             8.813                   1.365                 True\nBarbados      70    13.177  13.078           0.608             6.107                   8.274                False\nNewYork      376    16.369  12.407           0.505             6.831                   8.169                False\nChongqing    256    20.047   1.644         -27.627             7.387                   1.206                 True\nChengdu       40    23.950   1.648         -22.693             6.359                   1.289                 True\nRussia       299    25.498  10.531           0.116             7.397                   7.763                False\nCuba2003      55    28.153  11.283           0.068             8.084                   8.165                False\nCuba2004      14    28.508   4.523             NaN             7.247                   3.770                 None\nCuba90       198    30.866  23.218           0.776             8.625                  20.235                False\nCHBMP        133    31.357   9.267          -0.021             7.635                   7.521                 True\nMalaysia      28    32.214  12.951             NaN             9.792                  11.409                 None\nColombia      21    33.143   6.988             NaN             9.627                   6.021                 None\nGermany      203    38.953  20.129           0.517            11.186                  18.416                False\nSwitzerland  210    59.759  22.953          -0.042            20.690                  20.067                 True\n  sites with n >= 30 where the pooled model predicts worse than a site-mean constant: 5 of 11 (Bern -52.89, Chongqing -27.63, Chengdu -22.69, CHBMP -0.02, Switzerland -0.04)\n\n================================================================================================================\nSUMMARY (one line per analysis)\n================================================================================================================\nPRIMARY (registered)   n 1949, p 882 | criterion: not flagged (pooled MAE 8.59 vs 4.59) | pooled R2 0.686 [0.636, 0.700] | NewYork R2 0.731 [0.619, 0.780] | floor 0.431 [0.381, 0.476] | within-site 0.438 [0.330, 0.470] | size-matched R2 0.638\nS1                     n 1949, p 893 | criterion: not flagged (pooled MAE 8.28 vs 4.61) | pooled R2 0.705 [0.651, 0.713] | NewYork R2 0.730 [0.625, 0.782] | floor 0.431 [0.385, 0.473] | within-site 0.472 [0.352, 0.494] | size-matched R2 0.649\nS2                     n 1949, p 76 | criterion: not flagged (pooled MAE 9.30 vs 3.76) | pooled R2 0.614 [0.587, 0.640] | NewYork R2 0.761 [0.669, 0.791] | floor 0.431 [0.396, 0.483] | within-site 0.310 [0.227, 0.359] | size-matched R2 0.547"
+}

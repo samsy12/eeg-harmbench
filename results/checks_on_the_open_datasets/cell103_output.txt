@@ -1,0 +1,124 @@
+
+======================== A  the four files: one copy each from the Drive to the runtime's disk, with a time limit; neuroCombat ========================
+abide: copied /content/drive/MyDrive/eeg_harmbench/features/abide/abide_thickness.csv in 0 s
+    abide_thickness.csv: 0.54 MB, md5 674b39cc4dc29763b7a61ee2525cee26, 1035 rows x 75 columns
+adhd: copied /content/drive/MyDrive/eeg_harmbench/features/adhd200/adhd200_thickness.csv in 1 s
+    adhd200_thickness.csv: 0.28 MB, md5 c2dbdb205b05485b97e7c52dcafb4e89, 536 rows x 75 columns
+eeg_oof: copied /content/drive/MyDrive/eeg_harmbench/data/harmnqeeg/harmnqeeg_h1_oof_predictions.csv in 1 s
+    harmnqeeg_h1_oof_predictions.csv: 0.13 MB, md5 0abcc981f4de509aa7fc5d8eb7860c02, 1949 rows x 6 columns
+rsdc: copied /content/drive/MyDrive/eeg_harmbench/release/eeg-harmbench/results/rsdc_abide_K3.csv in 1 s
+    rsdc_abide_K3.csv: 0.22 MB, md5 056d139d4946edac3bc140466607600c, 500 rows x 27 columns
+neuroCombat: 0.2.12
+[2 s]
+
+======================== R10  the pooled model's error inside sites, split into the error of the site means and the rest (comment 57); R13 without the German study (comment 61) ========================
+
+----- ABIDE-I -----
+ABIDE-I: 1035 rows, 8 dropped for missing values -> 1027 subjects; 68 regional columns (first: thk_lh_bankssts); age column AGE_AT_SCAN; site column SITE_ID
+1027 participants, 20 sites; over 20 random fold assignments, mean (lowest to highest):
+   pooled R2                                                            0.597 (0.591 to 0.604)
+   within-site skill                                                    0.195 (0.183 to 0.209)
+   share of the squared error inside sites that the site means carry    0.133 (0.126 to 0.137)
+   within-site skill once every site's mean error is removed            0.302 (0.291 to 0.314)
+   within-site skill of Supplementary Note 10: 0.183 to 0.209 -> V10 True
+   by site (mean over the assignments; mean error = predicted minus true age, in years; R2 inside the site, and the same once the site's mean error is removed):
+            n  age_sd  mean_error_years  r2_inside  r2_centred
+site                                                          
+NYU       175   6.549            -0.560      0.574       0.581
+UM_1      100   2.923             1.391     -0.802      -0.575
+UCLA_1     72   2.385             0.582     -1.043      -0.983
+USM        71   8.286            -1.026      0.519       0.535
+YALE       56   2.851             3.284     -2.183      -0.853
+PITT       56   6.872             1.039      0.444       0.467
+MAX_MUN    52  11.769            -4.540      0.386       0.535
+KKI        48   1.259             1.616     -8.313      -6.664
+TRINITY    47   3.432             1.356     -0.069       0.087
+STANFORD   38   1.583            -2.360     -8.315      -6.084
+CALTECH    37  10.304            -3.507      0.084       0.200
+SDSU       36   1.813             2.451     -3.456      -1.626
+UM_2       34   3.307             0.809     -1.312      -1.251
+OLIN       34   3.414            -0.145     -0.155      -0.152
+LEUVEN_2   34   1.358             0.529     -4.981      -4.816
+SBL        30   8.456            -1.755      0.089       0.133
+LEUVEN_1   29   3.489            -0.166      0.090       0.094
+CMU        27   5.579            -1.893      0.416       0.532
+OHSU       26   1.757             2.078     -2.746      -1.344
+UCLA_2     25   1.501             0.096     -3.322      -3.309
+   sites where the pooled model is worse than the site-mean constant: 12 of 20; still worse once its mean error at the site is removed: 11
+
+----- ADHD-200 -----
+ADHD-200: 536 rows, 0 dropped for missing values -> 536 subjects; 68 regional columns (first: thk_lh_bankssts); age column age; site column site
+536 participants, 7 sites; over 20 random fold assignments, mean (lowest to highest):
+   pooled R2                                                            0.627 (0.614 to 0.642)
+   within-site skill                                                    0.324 (0.301 to 0.351)
+   share of the squared error inside sites that the site means carry    0.094 (0.087 to 0.101)
+   within-site skill once every site's mean error is removed            0.388 (0.362 to 0.411)
+   within-site skill of Supplementary Note 10: 0.301 to 0.351 -> V10 True
+   by site (mean over the assignments; mean error = predicted minus true age, in years; R2 inside the site, and the same once the site's mean error is removed):
+        n  age_sd  mean_error_years  r2_inside  r2_centred
+site                                                      
+5     259   2.927            -0.042      0.560       0.561
+3      83   1.338             0.556     -0.653      -0.479
+4      54   3.235            -1.243      0.133       0.280
+6      38   1.131             0.858     -2.250      -1.672
+1      38   1.672             1.229     -1.093      -0.552
+7      38   2.943            -0.503      0.494       0.523
+2      26   2.487            -0.915      0.012       0.148
+   sites where the pooled model is worse than the site-mean constant: 3 of 7; still worse once its mean error at the site is removed: 3
+
+----- HarMNqEEG, from the held-out predictions that Cell 82 saved -----
+studies and participants: {'NewYork': 376, 'Russia': 299, 'Chongqing': 256, 'Switzerland': 210, 'Germany': 203, 'Cuba90': 198, 'CHBMP': 133, 'Barbados': 70, 'Cuba2003': 55, 'Bern': 46, 'Chengdu': 40, 'Malaysia': 28, 'Colombia': 21, 'Cuba2004': 14}
+   n 1949; studies 14; pooled_r2 0.686; site_only_r2 0.431; site_only_over_pooled 0.629; between_study_share 0.441; within 0.438; share_of_error_in_site_means 0.082; within_once_site_means_are_removed 0.484
+   the paper: within-site skill 0.44, site-only predictor 63% of pooled R2, between-study share 0.44 -> V10 True
+   scored without Germany (203 participants; the model was trained with them, only the scoring leaves them out):
+   n 1746; studies 13; pooled_r2 0.689; site_only_r2 0.465; site_only_over_pooled 0.675; between_study_share 0.475; within 0.408; share_of_error_in_site_means 0.090; within_once_site_means_are_removed 0.461
+[1 s]
+
+======================== R12  designed confounding on ABIDE-I under four references (comments 20, 65) ========================
+   [Cell 75] 1035 subjects, 20 site codes in the file; using 68 regional thickness columns (first three: ['thk_lh_bankssts', 'thk_lh_caudalanteriorcingulate', 'thk_lh_caudalmiddlefrontal'])
+   [Cell 75] columns the v1 rule had used in addition (2): ['meanthk_lh', 'meanthk_rh'];  regional columns it had missed: []
+   [Cell 75] 8 subjects dropped for missing values -> 1027 analysed (the paper's ABIDE-I sample is 1,027)
+sites (young -> old) ['NYU', 'UCLA_1', 'UM_1']; common age window 8.9-17.8 y; in-band counts [36, 26, 26]; participants in the window 258; m per site = 20
+the offsets function typed here against reference() of Cell 75 on the whole window: largest difference 0.00e+00
+500 subsamples in 185 s; against the rows Cell 75 saved: 500 compared, largest difference 9.71e-17 -> V12 True; the selected method equals the saved one in 500 of 500
+
+   A  the paper: offsets fitted on every participant of the window
+   lambda    n site-age rho reference age r  regret  random worse than random share kept uncorrected better
+     0.00  100         0.07          -0.429   0.009   0.083              0.02       0.97               0.04
+     0.25  100         0.25          -0.423   0.019   0.084              0.03       0.91               0.43
+     0.50  100         0.43          -0.438   0.061   0.101              0.09       0.82               0.52
+     0.75  100         0.68          -0.458   0.143   0.137              0.54       0.59               0.64
+     1.00  100         0.94          -0.482   0.251   0.167              0.88       0.18               0.96
+
+   B  offsets fitted WITHOUT the participants of the subsample
+   lambda    n site-age rho reference age r  regret  random worse than random share kept uncorrected better
+     0.00  100         0.07          -0.421   0.006   0.082              0.02       0.98               0.06
+     0.25  100         0.25          -0.422   0.021   0.082              0.03       0.93               0.42
+     0.50  100         0.43          -0.436   0.060   0.103              0.11       0.83               0.48
+     0.75  100         0.68          -0.454   0.140   0.135              0.53       0.61               0.64
+     1.00  100         0.94          -0.491   0.270   0.187              0.86       0.18               0.92
+
+   C  linear age in place of the spline
+   lambda    n site-age rho reference age r  regret  random worse than random share kept uncorrected better
+     0.00  100         0.07          -0.428   0.009   0.083              0.02       0.97               0.04
+     0.25  100         0.25          -0.423   0.020   0.084              0.03       0.92               0.42
+     0.50  100         0.43          -0.439   0.058   0.101              0.10       0.82               0.50
+     0.75  100         0.68          -0.457   0.143   0.138              0.55       0.59               0.64
+     1.00  100         0.94          -0.485   0.253   0.169              0.88       0.18               0.96
+
+   D  three-knot spline of age
+   lambda    n site-age rho reference age r  regret  random worse than random share kept uncorrected better
+     0.00  100         0.07          -0.429   0.009   0.083              0.02       0.97               0.04
+     0.25  100         0.25          -0.424   0.021   0.085              0.03       0.92               0.43
+     0.50  100         0.43          -0.439   0.062   0.102              0.11       0.82               0.51
+     0.75  100         0.68          -0.458   0.142   0.138              0.54       0.59               0.64
+     1.00  100         0.94          -0.485   0.253   0.169              0.88       0.18               0.96
+
+RULE R12 (median regret at full confounding under B, C and D within 0.05 of A; the paper gives 0.25 for A): True; A 0.251, B 0.270, C 0.253, D 0.253
+[186 s]
+
+======================== Z  the rules, and the files ========================
+RULES, as fixed in the header:
+   V10 ABIDE-I: True, ADHD-200: True, HarMNqEEG: True
+   V12 True
+   R12 True

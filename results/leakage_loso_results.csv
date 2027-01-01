@@ -1,0 +1,33 @@
+lam,method,held_out_site,MAE,is_mean
+0.0,none,1,10.289186288624743,False
+0.0,none,2,8.85855356023992,False
+0.0,none,4,13.501712536346052,False
+0.0,none,mean,10.883150795070238,True
+0.0,ComBat (no covariates),1,9.024694392558922,False
+0.0,ComBat (no covariates),2,8.401914954594602,False
+0.0,ComBat (no covariates),4,10.157758632198934,False
+0.0,ComBat (no covariates),mean,9.194789326450818,True
+0.0,ComBat+cov (requires test-set ages),1,9.565035013107227,False
+0.0,ComBat+cov (requires test-set ages),2,8.091029289864586,False
+0.0,ComBat+cov (requires test-set ages),4,10.253788187780476,False
+0.0,ComBat+cov (requires test-set ages),mean,9.303284163584097,True
+0.0,single-site ceiling (protocol-matched),1,8.909066551165122,False
+0.0,single-site ceiling (protocol-matched),2,9.018722640033046,False
+0.0,single-site ceiling (protocol-matched),4,9.371412568371262,False
+0.0,single-site ceiling (protocol-matched),mean,9.099733919856476,True
+1.0,none,1,7.419143997824286,False
+1.0,none,2,6.785019225078494,False
+1.0,none,4,38.59238782256317,False
+1.0,none,mean,17.59885034848865,True
+1.0,ComBat (no covariates),1,24.86613770060504,False
+1.0,ComBat (no covariates),2,16.203791557278432,False
+1.0,ComBat (no covariates),4,41.43076462316454,False
+1.0,ComBat (no covariates),mean,27.500231293682674,True
+1.0,ComBat+cov (requires test-set ages),1,6.070349719305234,False
+1.0,ComBat+cov (requires test-set ages),2,6.013490978467868,False
+1.0,ComBat+cov (requires test-set ages),4,34.26659783673875,False
+1.0,ComBat+cov (requires test-set ages),mean,15.450146178170618,True
+1.0,single-site ceiling (protocol-matched),1,10.017509401094822,False
+1.0,single-site ceiling (protocol-matched),2,9.47145115351897,False
+1.0,single-site ceiling (protocol-matched),4,38.88724603128794,False
+1.0,single-site ceiling (protocol-matched),mean,19.45873552863391,True

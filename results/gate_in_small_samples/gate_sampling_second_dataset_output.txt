@@ -1,0 +1,8 @@
+(run of 22 Dec 2026, about 01:20 PT, in the analysis tool; 143.7 s)
+table: (57, 50) | systems: {'BA': 19, 'EM': 19, 'LA': 19}
+recordings in the gate: 38 | participants with both systems: 19
+gate (signed Spearman, within system): {'nc_line50': -0.3531, 'nc_hf_floor': 0.18} | Cell 99 printed |0.353| and |0.18|
+nc_line50: |rho| = 0.353; exchange test (control exchanged among the participants of a system, 20000 exchanges): p = 0.037; share of exchanges with |rho| at or above the limit 0.10: 0.56; SD of rho under exchange 0.170
+nc_hf_floor: |rho| = 0.180; exchange test (control exchanged among the participants of a system, 20000 exchanges): p = 0.280; share of exchanges with |rho| at or above the limit 0.10: 0.54; SD of rho under exchange 0.165
+nc_line50: participants resampled 5000 times: rho -0.353, 95% interval [-0.653, +0.077]
+nc_hf_floor: participants resampled 5000 times: rho +0.180, 95% interval [-0.218, +0.521]

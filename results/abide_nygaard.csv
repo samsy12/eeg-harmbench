@@ -1,0 +1,9 @@
+condition,method,FPR
+balanced,none+t,0.047867647058823536
+balanced,ComBat+t,0.053088235294117644
+balanced,ComBat[grp]+t,0.050514705882352934
+balanced,none+LM(site),0.05110294117647058
+imbalanced,none+t,0.5458823529411765
+imbalanced,ComBat+t,0.044264705882352935
+imbalanced,ComBat[grp]+t,0.06830882352941176
+imbalanced,none+LM(site),0.054411764705882354

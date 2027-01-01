@@ -1,0 +1,8 @@
+control,sites_1_2_4,sites_1_2_4_log,sites_1_to_4,hard_partition,hard_partition_log
+nc_line50 *,0.83,,16.22,0.7,
+nc_line60 *,1.57,,6.86,1.93,
+nc_hf_floor *,3.34,,3.17,3.25,
+nc_rolloff,3.7,,4.26,4.2,
+nc_ap_resid_hf,1.54,,2.13,1.25,
+nc_lf_slope,0.29,,4.12,0.48,
+nc_max_chcorr,0.89,0.88,1.0,1.16,1.14

@@ -1,0 +1,11 @@
+(run of 22 Dec 2026, about 01:25 PT, in the analysis tool; 182.0 s)
+A. A control independent of state, alpha power and age: how often the gate statistic reaches the limit
+   1,620 recordings (the paper's gate: four sites of 405); alpha related to the state at 0.0: SD of one correlation 0.0150; gate at or above 0.10 in 0.03% of samples; at or above 0.107 in 0.01%; the state part alone at or above 0.107 in 0.00%
+   1,620 recordings (the paper's gate: four sites of 405); alpha related to the state at 0.6: SD of one correlation 0.0149; gate at or above 0.10 in 0.01% of samples; at or above 0.107 in 0.00%; the state part alone at or above 0.107 in 0.00%
+   1,215 recordings (sites 1, 2 and 4, all rows); alpha related to the state at 0.0: SD of one correlation 0.0174; gate at or above 0.10 in 0.18% of samples; at or above 0.107 in 0.08%; the state part alone at or above 0.107 in 0.03%
+   1,215 recordings (sites 1, 2 and 4, all rows); alpha related to the state at 0.6: SD of one correlation 0.0175; gate at or above 0.10 in 0.15% of samples; at or above 0.107 in 0.07%; the state part alone at or above 0.107 in 0.03%
+   570 recordings (a setting of the sweep: 142, 273, 155); alpha related to the state at 0.0: SD of one correlation 0.0250; gate at or above 0.10 in 5.05% of samples; at or above 0.107 in 3.08%; the state part alone at or above 0.107 in 0.83%
+   570 recordings (a setting of the sweep: 142, 273, 155); alpha related to the state at 0.6: SD of one correlation 0.0254; gate at or above 0.10 in 4.96% of samples; at or above 0.107 in 3.19%; the state part alone at or above 0.107 in 1.18%
+B. One correlation of two unrelated variables after the device means are removed
+   36 recordings, three devices of 12 (first three-system dataset): SD 0.104 (of the signed value 0.174); at or above 0.10 in 57.1% of samples; at or above 0.034 in 84.7%; at or above 0.293 in 9.2%
+   38 recordings, two systems of 19 (second dataset): SD 0.100 (of the signed value 0.167); at or above 0.10 in 55.4% of samples; at or above 0.18 in 28.5%; at or above 0.353 in 3.3%

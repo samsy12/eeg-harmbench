@@ -1,0 +1,65 @@
+{
+ "run_at": "2026-11-21 02:01:28",
+ "n_seeds": 30,
+ "n_placebo": 10,
+ "tau": 0.15,
+ "verdicts": {
+  "P1": {
+   "text": "FM above a random choice in each of the two highest bins (the cost survives fitting inside the folds)",
+   "values": {
+    ".6-.8": {
+     "WM": 0.33,
+     "FM": 0.351,
+     "FM_tied": 0.351,
+     "random": 0.213
+    },
+    ".8-1": {
+     "WM": 0.388,
+     "FM": 0.387,
+     "FM_tied": 0.386,
+     "random": 0.234
+    }
+   },
+   "held": true
+  },
+  "P2a": {
+   "text": "FC median regret at most 0.10 in every bin (five age generators)",
+   "values": {
+    "0-.2": 0.001,
+    ".2-.4": 0.013,
+    ".4-.6": 0.008,
+    ".6-.8": 0.031,
+    ".8-1": 0.038
+   },
+   "held": true
+  },
+  "P4": {
+   "text": "rank_tails at lambda = 1: mean range overlap at least 0.75, median WM regret above 0.20 and above random",
+   "values": {
+    "overlap": 0.89,
+    "regret_WM": 0.366,
+    "regret_random": 0.234,
+    "share": 0.7
+   },
+   "held": true
+  },
+  "P2b": {
+   "text": "alpha-trait generator: FC not repaired (top-bin median regret within 0.05 of WM)",
+   "values": {
+    "WM": 0.22,
+    "FC": 0.205
+   },
+   "held": true
+  },
+  "P3": {
+   "text": "placebo: WM picks 'none' in < 5% at correlation >= 0.6 and its pick is > 0.30 from the truth in the top bin; FC's pick within 0.05",
+   "values": {
+    "WM_share_none": 0.0,
+    "WM_err_top": 0.41,
+    "FC_err_top": 0.057,
+    "FM_err_top": 0.388
+   },
+   "held": false
+  }
+ }
+}

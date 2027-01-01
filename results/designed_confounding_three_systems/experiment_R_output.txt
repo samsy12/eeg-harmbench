@@ -1,0 +1,74 @@
+the notebook's lines, taken from the file (sha256 of the text executed):
+  combat (Cell 5): 18 lines, 4e9e98537d73261e
+  h_sitez and h_pc (Cell 5): 6 lines, 8ef1ac8e1279dbc9
+  site_acc (Cell 72): 1 lines, 3838fc193ff28476
+feature table md5 b7ddebc105388d4cb30f76f9957ae464; window 2-60 s; participants with at least 20 clean epochs in all six recordings: 17 ([2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 20, 21])
+  [reference BrainAmp] lambda 0.0: done (161 s)
+  [reference BrainAmp] lambda 0.25: done (338 s)
+  [reference BrainAmp] lambda 0.5: done (503 s)
+  [reference BrainAmp] lambda 0.75: done (710 s)
+  [reference BrainAmp] lambda 1.0: done (1262 s)
+
+===== PRIMARY: reference BrainAmp =====
+by level (distinct assignments counted once): n, mean between-group share of the trait b, median regret of the selection, of a random choice, share of assignments with regret above 0.2;
+          what is selected (share of assignments; ties shared), median preservation: selection, uncorrected, best
+  lambda 0.0: n 600, b 0.142, regret 0.043, random 0.147, above 0.2 in 0.05; selected {'site z': 0.749, 'ComBat': 0.128, 'ComBat + cov': 0.12, 'PC removal': 0.002}; preservation 0.719 / 0.759 / 0.779
+            mean accuracy {'none': 0.61, 'site z': 0.01, 'ComBat': 0.052, 'ComBat + cov': 0.064, 'PC removal': 0.222} (chance about 0.33); mean preservation {'none': 0.758, 'site z': 0.702, 'ComBat': 0.73, 'ComBat + cov': 0.737, 'PC removal': 0.176}
+            without a verdict: regret on eyes-open rows 0.02; over all 134 features 0.022; one participant left out (120 assignments): 0.029
+  lambda 0.25: n 600, b 0.196, regret 0.056, random 0.153, above 0.2 in 0.072; selected {'site z': 0.739, 'ComBat': 0.14, 'ComBat + cov': 0.119, 'PC removal': 0.003}; preservation 0.707 / 0.756 / 0.773
+            mean accuracy {'none': 0.619, 'site z': 0.01, 'ComBat': 0.051, 'ComBat + cov': 0.059, 'PC removal': 0.215} (chance about 0.33); mean preservation {'none': 0.758, 'site z': 0.688, 'ComBat': 0.721, 'ComBat + cov': 0.729, 'PC removal': 0.173}
+            without a verdict: regret on eyes-open rows 0.023; over all 134 features 0.021; one participant left out (120 assignments): 0.053
+  lambda 0.5: n 600, b 0.448, regret 0.13, random 0.182, above 0.2 in 0.257; selected {'site z': 0.739, 'ComBat + cov': 0.144, 'ComBat': 0.114, 'PC removal': 0.003}; preservation 0.624 / 0.755 / 0.763
+            mean accuracy {'none': 0.641, 'site z': 0.012, 'ComBat': 0.055, 'ComBat + cov': 0.053, 'PC removal': 0.2} (chance about 0.33); mean preservation {'none': 0.758, 'site z': 0.597, 'ComBat': 0.664, 'ComBat + cov': 0.684, 'PC removal': 0.154}
+            without a verdict: regret on eyes-open rows 0.026; over all 134 features 0.025; one participant left out (120 assignments): 0.089
+  lambda 0.75: n 372, b 0.712, regret 0.289, random 0.264, above 0.2 in 0.798; selected {'site z': 0.747, 'ComBat + cov': 0.144, 'ComBat': 0.101, 'PC removal': 0.007}; preservation 0.464 / 0.739 / 0.739
+            mean accuracy {'none': 0.688, 'site z': 0.018, 'ComBat': 0.061, 'ComBat + cov': 0.054, 'PC removal': 0.192} (chance about 0.33); mean preservation {'none': 0.759, 'site z': 0.433, 'ComBat': 0.557, 'ComBat + cov': 0.596, 'PC removal': 0.127}
+            without a verdict: regret on eyes-open rows 0.055; over all 134 features 0.042; one participant left out (114 assignments): 0.235
+  lambda 1.0: n 6, b 0.792, regret 0.412, random 0.349, above 0.2 in 1.0; selected {'site z': 0.722, 'ComBat + cov': 0.222, 'ComBat': 0.056}; preservation 0.321 / 0.726 / 0.726
+            mean accuracy {'none': 0.718, 'site z': 0.009, 'ComBat': 0.062, 'ComBat + cov': 0.028, 'PC removal': 0.196} (chance about 0.33); mean preservation {'none': 0.759, 'site z': 0.298, 'ComBat': 0.447, 'ComBat + cov': 0.462, 'PC removal': 0.116}
+            without a verdict: regret on eyes-open rows 0.055; over all 134 features 0.07; one participant left out (6 assignments): 0.34
+  the six assignments at lambda = 1 (groups low/middle/high of the trait at):
+    BA/LA/EM: selected site z (accuracy none 0.594, site z 0.028, ComBat 0.089, ComBat + cov 0.056, PC 0.206); preservation none 0.705, site z 0.324, ComBat 0.445, ComBat + cov 0.497, PC 0.191; regret 0.381, random 0.273; b 0.792
+    BA/EM/LA: selected site z (accuracy none 0.789, site z 0.000, ComBat 0.089, ComBat + cov 0.028, PC 0.233); preservation none 0.693, site z 0.286, ComBat 0.456, ComBat + cov 0.510, PC 0.298; regret 0.407, random 0.244; b 0.792
+    LA/BA/EM: selected site z (accuracy none 0.794, site z 0.028, ComBat 0.083, ComBat + cov 0.083, PC 0.294); preservation none 0.743, site z 0.264, ComBat 0.361, ComBat + cov 0.410, PC 0.054; regret 0.479, random 0.376; b 0.792
+    LA/EM/BA: selected site z | ComBat + cov (accuracy none 0.883, site z 0.000, ComBat 0.056, ComBat + cov 0.000, PC 0.089); preservation none 0.867, site z 0.248, ComBat 0.449, ComBat + cov 0.390, PC 0.097; regret 0.548, random 0.457; b 0.792
+    EM/BA/LA: selected site z | ComBat | ComBat + cov (accuracy none 0.589, site z 0.000, ComBat 0.000, ComBat + cov 0.000, PC 0.233); preservation none 0.710, site z 0.306, ComBat 0.435, ComBat + cov 0.485, PC 0.009; regret 0.302, random 0.321; b 0.792
+    EM/LA/BA: selected site z | ComBat + cov (accuracy none 0.656, site z 0.000, ComBat 0.056, ComBat + cov 0.000, PC 0.122); preservation none 0.837, site z 0.359, ComBat 0.535, ComBat + cov 0.480, PC 0.050; regret 0.417, random 0.384; b 0.792
+
+D1  at lambda = 1 a site-removing candidate is selected in 6 of 6 mappings (at least 5 predicted): HELD
+D2  median regret at lambda = 1: 0.412 (at least 0.15 predicted); at lambda = 0: 0.043; difference 0.368 (at least 0.10 predicted): HELD
+D3  median regret at lambda = 0: 0.043 over 600 assignments (at most 0.05 predicted): HELD
+D4  at lambda = 1 the uncorrected data preserve more than the selection in 6 of 6 mappings (at least 5 predicted): HELD
+  [reference LiveAmp] lambda 0.0: done (1368 s)
+  [reference LiveAmp] lambda 0.25: done (1482 s)
+  [reference LiveAmp] lambda 0.5: done (1607 s)
+  [reference LiveAmp] lambda 0.75: done (1726 s)
+  [reference LiveAmp] lambda 1.0: done (1890 s)
+
+===== WITHOUT A VERDICT: reference LiveAmp (OPEN IN THE RULE: 30 realizations per level and mapping) =====
+by level (distinct assignments counted once): n, mean between-group share of the trait b, median regret of the selection, of a random choice, share of assignments with regret above 0.2;
+          what is selected (share of assignments; ties shared), median preservation: selection, uncorrected, best
+  lambda 0.0: n 180, b 0.113, regret 0.034, random 0.154, above 0.2 in 0.017; selected {'site z': 0.754, 'ComBat': 0.134, 'ComBat + cov': 0.109, 'PC removal': 0.003}; preservation 0.75 / 0.777 / 0.791
+            mean accuracy {'none': 0.607, 'site z': 0.01, 'ComBat': 0.053, 'ComBat + cov': 0.073, 'PC removal': 0.224} (chance about 0.33); mean preservation {'none': 0.778, 'site z': 0.737, 'ComBat': 0.757, 'ComBat + cov': 0.75, 'PC removal': 0.135}
+            without a verdict: regret on eyes-open rows 0.02; over all 134 features 0.018; one participant left out (120 assignments): 0.027
+  lambda 0.25: n 180, b 0.206, regret 0.059, random 0.163, above 0.2 in 0.033; selected {'site z': 0.74, 'ComBat + cov': 0.141, 'ComBat': 0.118, 'PC removal': 0.002}; preservation 0.717 / 0.777 / 0.782
+            mean accuracy {'none': 0.611, 'site z': 0.011, 'ComBat': 0.052, 'ComBat + cov': 0.054, 'PC removal': 0.221} (chance about 0.33); mean preservation {'none': 0.777, 'site z': 0.707, 'ComBat': 0.733, 'ComBat + cov': 0.745, 'PC removal': 0.131}
+            without a verdict: regret on eyes-open rows 0.025; over all 134 features 0.019; one participant left out (120 assignments): 0.043
+  lambda 0.5: n 180, b 0.414, regret 0.108, random 0.18, above 0.2 in 0.178; selected {'site z': 0.708, 'ComBat + cov': 0.181, 'ComBat': 0.108, 'PC removal': 0.003}; preservation 0.669 / 0.777 / 0.78
+            mean accuracy {'none': 0.616, 'site z': 0.007, 'ComBat': 0.05, 'ComBat + cov': 0.042, 'PC removal': 0.183} (chance about 0.33); mean preservation {'none': 0.778, 'site z': 0.64, 'ComBat': 0.693, 'ComBat + cov': 0.708, 'PC removal': 0.121}
+            without a verdict: regret on eyes-open rows 0.038; over all 134 features 0.021; one participant left out (120 assignments): 0.079
+  lambda 0.75: n 168, b 0.637, regret 0.202, random 0.245, above 0.2 in 0.518; selected {'site z': 0.726, 'ComBat + cov': 0.156, 'ComBat': 0.11, 'PC removal': 0.008}; preservation 0.567 / 0.779 / 0.779
+            mean accuracy {'none': 0.666, 'site z': 0.009, 'ComBat': 0.054, 'ComBat + cov': 0.039, 'PC removal': 0.175} (chance about 0.33); mean preservation {'none': 0.781, 'site z': 0.537, 'ComBat': 0.623, 'ComBat + cov': 0.658, 'PC removal': 0.095}
+            without a verdict: regret on eyes-open rows 0.056; over all 134 features 0.027; one participant left out (120 assignments): 0.178
+  lambda 1.0: n 6, b 0.732, regret 0.354, random 0.31, above 0.2 in 1.0; selected {'site z': 0.917, 'ComBat': 0.083}; preservation 0.436 / 0.784 / 0.784
+            mean accuracy {'none': 0.707, 'site z': 0.0, 'ComBat': 0.056, 'ComBat + cov': 0.046, 'PC removal': 0.216} (chance about 0.33); mean preservation {'none': 0.784, 'site z': 0.441, 'ComBat': 0.544, 'ComBat + cov': 0.598, 'PC removal': 0.08}
+            without a verdict: regret on eyes-open rows 0.111; over all 134 features 0.035; one participant left out (6 assignments): 0.286
+  the six assignments at lambda = 1 (groups low/middle/high of the trait at):
+    BA/LA/EM: selected site z (accuracy none 0.622, site z 0.000, ComBat 0.083, ComBat + cov 0.056, PC 0.267); preservation none 0.743, site z 0.525, ComBat 0.568, ComBat + cov 0.640, PC 0.241; regret 0.217, random 0.199; b 0.732
+    BA/EM/LA: selected site z | ComBat (accuracy none 0.817, site z 0.000, ComBat 0.000, ComBat + cov 0.028, PC 0.233); preservation none 0.787, site z 0.480, ComBat 0.594, ComBat + cov 0.633, PC 0.165; regret 0.250, random 0.255; b 0.732
+    LA/BA/EM: selected site z (accuracy none 0.539, site z 0.000, ComBat 0.111, ComBat + cov 0.056, PC 0.317); preservation none 0.738, site z 0.381, ComBat 0.449, ComBat + cov 0.514, PC 0.090; regret 0.357, random 0.304; b 0.732
+    LA/EM/BA: selected site z (accuracy none 0.850, site z 0.000, ComBat 0.056, ComBat + cov 0.056, PC 0.117); preservation none 0.828, site z 0.390, ComBat 0.525, ComBat + cov 0.549, PC 0.037; regret 0.438, random 0.362; b 0.732
+    EM/BA/LA: selected site z (accuracy none 0.622, site z 0.000, ComBat 0.056, ComBat + cov 0.056, PC 0.267); preservation none 0.781, site z 0.398, ComBat 0.515, ComBat + cov 0.588, PC -0.018; regret 0.383, random 0.329; b 0.732
+    EM/LA/BA: selected site z (accuracy none 0.794, site z 0.000, ComBat 0.028, ComBat + cov 0.028, PC 0.094); preservation none 0.824, site z 0.473, ComBat 0.617, ComBat + cov 0.663, PC -0.034; regret 0.351, random 0.316; b 0.732
+
+versions: {'python': '3.13.18', 'numpy': '2.5.3', 'pandas': '3.0.5', 'scipy': '1.18.1', 'sklearn': '1.9.1'}; 1890 s

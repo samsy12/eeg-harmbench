@@ -1,0 +1,39 @@
+panel,what,computed,text,tolerance,where,ok
+a,"median regret, correlation 0-.2",0.0022195256315897804,0.002,0.0015,"Supplementary Table S1(a); Section 2 (0.002, 0.14, 0.30, 0.37)",True
+a,"median regret, correlation .2-.4",0.026493044345365924,0.026,0.0015,"Supplementary Table S1(a); Section 2 (0.002, 0.14, 0.30, 0.37)",True
+a,"median regret, correlation .4-.6",0.1412307129264459,0.141,0.0015,"Supplementary Table S1(a); Section 2 (0.002, 0.14, 0.30, 0.37)",True
+a,"median regret, correlation .6-.8",0.30277176684075013,0.303,0.0015,"Supplementary Table S1(a); Section 2 (0.002, 0.14, 0.30, 0.37)",True
+a,"median regret, correlation .8-1",0.3647034653196287,0.365,0.0015,"Supplementary Table S1(a); Section 2 (0.002, 0.14, 0.30, 0.37)",True
+a,"random choice, correlation 0-.2",0.13238254448607142,0.132,0.0015,"Supplementary Table S1(a); Section 2 (0.19-0.22, 0.132)",True
+a,"random choice, correlation .2-.4",0.1200607623836318,0.12,0.0015,"Supplementary Table S1(a); Section 2 (0.19-0.22, 0.132)",True
+a,"random choice, correlation .4-.6",0.14863715755042564,0.149,0.0015,"Supplementary Table S1(a); Section 2 (0.19-0.22, 0.132)",True
+a,"random choice, correlation .6-.8",0.19408634479308096,0.194,0.0015,"Supplementary Table S1(a); Section 2 (0.19-0.22, 0.132)",True
+a,"random choice, correlation .8-1",0.22011879052759548,0.22,0.0015,"Supplementary Table S1(a); Section 2 (0.19-0.22, 0.132)",True
+a,"distinct assignments, correlation 0-.2",702.0,702.0,0.0,Supplementary Table S1(a),True
+a,"distinct assignments, correlation .2-.4",323.0,323.0,0.0,Supplementary Table S1(a),True
+a,"distinct assignments, correlation .4-.6",430.0,430.0,0.0,Supplementary Table S1(a),True
+a,"distinct assignments, correlation .6-.8",611.0,611.0,0.0,Supplementary Table S1(a),True
+a,"distinct assignments, correlation .8-1",137.0,137.0,0.0,Supplementary Table S1(a),True
+b,true age effect on the version-3 features (uncorrected placebo rows),-0.569,-0.569,0.0,Section 5 (a truth of −0.569),True
+b,spread of that value over the placebo rows,0.0,0.0,1e-09,constant by construction,True
+b,generator x level blocks,30.0,30.0,0.0,Section 2 (30 blocks),True
+b,distinct assignments,813.0,813.0,0.0,Supplementary Note 11 (813),True
+b,Spearman over blocks: regret and between-site share,0.98,0.98,0.0,Section 2 (+0.98),True
+b,Spearman over blocks: regret and site-age correlation,0.98,0.98,0.0,Section 2 (+0.98),True
+b,Spearman over blocks: regret and overlap,-0.9,-0.9,0.0,Section 2 (−0.90),True
+b,"reassigned generator, lambda 0: median regret",0.007,0.007,0.0,Section 2 (0.007),True
+b,"reassigned generator, lambda 1: median regret",0.37,0.37,0.0,Section 2 (0.37),True
+b,"reassigned generator, lambda 1: random choice",0.23,0.23,0.0,Section 2 (0.23),True
+b,"hard partition, lambda 1: one distinct assignment",1.0,1.0,0.0,Supplementary Note 11 (a single assignment),True
+b,"hard partition, lambda 1: regret",0.441,0.441,0.0,Supplementary Note 11 (0.441),True
+c,lambda 0: median regret,0.01,0.01,0.0,Section 2 (0.01),True
+c,lambda 1: median regret,0.25,0.25,0.0,Section 2 (0.25),True
+c,lambda 1: random choice,0.17,0.17,0.0,Section 2 (0.17),True
+c,lambda 1: mean reference correlation,-0.481,-0.481,0.001,Supplementary Note 8 (−0.481; −0.48 in Section 2),True
+c,subsamples per level,100.0,100.0,0.0,Section 2 (100 per level),True
+d,"NYU, lambda 1: true correlation (median)",-0.79,-0.79,0.0,Section 2,True
+d,"NYU, lambda 1: correlation in the selected data (median)",-0.14,-0.14,0.0,Section 2,True
+d,"NYU, lambda 0.75 and 1: share of subsamples in which the uncorrected data are selected",0.0,0.0,0.0,Section 2 (never),True
+d,"Cuba90, lambda 1: true correlation (median)",-0.73,-0.73,0.0,Section 2,True
+d,"Cuba90, lambda 1: correlation in the selected data (median)",-0.13,-0.13,0.0,Section 2,True
+d,"Cuba90, lambda 0.75 and 1: share of subsamples in which the uncorrected data are selected",0.0,0.0,0.0,Section 2 (never),True

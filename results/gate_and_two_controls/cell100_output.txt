@@ -1,0 +1,115 @@
+
+======================== A  the two tables: one copy each from the Drive to the runtime's disk, with a time limit ========================
+v3: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim_v3/features_sim_v3.csv in 4 s
+    features_sim_v3.csv: 5.79 MB, md5 aa27b94a8dcb4d1ae84816addf212898, 2025 rows x 153 columns; sites [0, 1, 2, 3, 4]; subjects 203
+v1: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim/features_sim.csv in 9 s
+    features_sim.csv: 5.36 MB, md5 13b5a9b8b6ad1318bbfef36d2350b1e5, 2025 rows x 140 columns; sites [0, 1, 2, 3, 4]; subjects 203
+[41 s]
+
+======================== B  the gate: the first step on version 3 (Cell 46's lines); the within-site test (Cells 49 and 55); sex and the true exponent ========================
+missing values of each control, by site (the table as saved):
+                0  1  2  3  4
+nc_line50       0  0  0  0  0
+nc_line60       0  0  0  0  0
+nc_hf_floor     4  4  4  4  4
+nc_rolloff      0  0  0  0  0
+nc_ap_resid_hf  0  0  0  0  0
+nc_lf_slope     0  0  0  0  0
+nc_max_chcorr   0  0  0  0  0
+
+-- the first step, by Cell 46's own lines, on the table as saved (a missing value gives nan there) --
+
+===== NEGATIVE-CONTROL VALIDITY (clean site 0, n=203 subjects) =====
+control             |r_age|     p_age  |r_sex|
+nc_line50             0.110  2.63e-02    0.200 <-- EXCLUDE
+nc_line60             0.088  7.82e-02    0.038
+nc_hf_floor             nan       nan      nan
+nc_rolloff            0.148  2.92e-03    0.036
+nc_ap_resid_hf        0.005  9.28e-01    0.179 <-- EXCLUDE
+nc_lf_slope           0.095  5.72e-02    0.142
+nc_max_chcorr         0.040  4.27e-01    0.066
+
+-- the same on the values that are there (Spearman with age, point-biserial with sex; limit 0.15 for both) --
+                finite   of  distinct  r_age  r_sex first_step
+control                                                       
+nc_line50          405  405       402  0.110  0.200      fails
+nc_line60          405  405       402  0.088  0.038     passes
+nc_hf_floor        401  405       401  0.318  0.243      fails
+nc_rolloff         405  405       405  0.148  0.036     passes
+nc_ap_resid_hf     405  405       405  0.005  0.179      fails
+nc_lf_slope        405  405       405  0.095  0.142     passes
+nc_max_chcorr      405  405       405  0.040  0.066     passes
+
+-- the within-site test, by Cell 49's own lines (four correlates, the measured exponent among them; four corrupted sites) --
+===== control entanglement with biology, within site (|Spearman|) =====
+control            EC/EO  alpha_O1   apexp    age   verdict
+nc_line50          0.043     0.026   0.138  0.036   entangled
+nc_line60          0.026     0.009   0.180  0.005   entangled
+nc_hf_floor        0.049     0.004   0.434  0.002   entangled
+nc_rolloff         0.022     0.014   0.050  0.109   entangled
+nc_ap_resid_hf     0.194     0.403   0.391  0.084   entangled
+nc_lf_slope        0.077     0.286   0.553  0.214   entangled
+nc_max_chcorr      0.296     0.556   0.425  0.132   entangled
+
+-- the gate of Fig. 5A, by Cell 55's own lines (the largest of three: condition, alpha power, age; limit 0.10) --
+{'nc_line50': 0.043, 'nc_line60': 0.026, 'nc_hf_floor': 0.049, 'nc_rolloff': 0.109, 'nc_ap_resid_hf': 0.403, 'nc_lf_slope': 0.286, 'nc_max_chcorr': 0.556}
+   below 0.10: ['nc_line50', 'nc_line60', 'nc_hf_floor']
+
+-- added here: within corrupted sites, |Spearman| of each control (site mean taken off) with the TRUE exponent (the mean exponent of the same recording at site 0), with sex, and with the measured exponent --
+                true exponent | four corrupted sites  sex | four corrupted sites  measured exponent | four corrupted sites  true exponent | sites 1, 2, 4  sex | sites 1, 2, 4  measured exponent | sites 1, 2, 4
+control                                                                                                                                                                                                          
+nc_line50                                      0.083                       0.072                                     0.138                          0.108                0.091                              0.050
+nc_line60                                      0.011                       0.002                                     0.180                          0.007                0.001                              0.225
+nc_hf_floor                                    0.015                       0.015                                     0.434                          0.007                0.025                              0.329
+nc_rolloff                                     0.224                       0.130                                     0.050                          0.299                0.174                              0.073
+nc_ap_resid_hf                                 0.007                       0.273                                     0.391                          0.006                0.298                              0.294
+nc_lf_slope                                    0.327                       0.114                                     0.553                          0.301                0.122                              0.450
+nc_max_chcorr                                  0.306                       0.097                                     0.425                          0.297                0.103                              0.427
+
+RULE G1, the first step on version 3, the paper's three controls: {'nc_line50': 'fails', 'nc_line60': 'passes', 'nc_hf_floor': 'fails'}
+RULE G2, |rho| with the true exponent below 0.1 (four corrupted sites): {'nc_line50': True, 'nc_line60': True, 'nc_hf_floor': True}
+RULE G3, |rho| with sex below 0.1 (four corrupted sites): {'nc_line50': True, 'nc_line60': True, 'nc_hf_floor': True}
+[0 s]
+
+======================== C  rule V (Cell 50 again) and rule N: NCH with two controls beside three ========================
+  lambda 0.0: 5 designs done
+  lambda 0.5: 5 designs done
+  lambda 1.0: 5 designs done
+
+truth of the age effect on this table: -0.569
+
+                               resid  structure_r   ECEO  age_r  apexp_site_gap  site_acc
+lam method                                                                               
+0.0 NCH, floor alone           0.552        0.826  1.637 -0.528           0.070     0.631
+    NCH, line 50 Hz alone      0.666        0.778  1.635 -0.437           0.303     0.675
+    NCH, line 60 Hz alone      0.593        0.803  1.632 -0.463           0.211     0.671
+    NCH, line 60 Hz and floor  0.551        0.824  1.630 -0.522           0.070     0.648
+    NCH-pure3                  0.568        0.814  1.624 -0.521           0.070     0.649
+    none                       0.660        0.784  1.645 -0.431           0.315     0.691
+0.5 NCH, floor alone           0.558        0.828  1.580 -0.551           0.217     0.675
+    NCH, line 50 Hz alone      0.637        0.806  1.604 -0.637           0.455     0.728
+    NCH, line 60 Hz alone      0.579        0.820  1.581 -0.620           0.363     0.708
+    NCH, line 60 Hz and floor  0.557        0.826  1.574 -0.553           0.223     0.686
+    NCH-pure3                  0.573        0.817  1.579 -0.548           0.219     0.696
+    none                       0.632        0.811  1.609 -0.638           0.461     0.730
+1.0 NCH, floor alone           0.549        0.834  1.582 -0.571           0.300     0.726
+    NCH, line 50 Hz alone      0.623        0.816  1.629 -0.681           0.509     0.771
+    NCH, line 60 Hz alone      0.572        0.827  1.615 -0.663           0.430     0.766
+    NCH, line 60 Hz and floor  0.547        0.833  1.583 -0.576           0.302     0.726
+    NCH-pure3                  0.558        0.826  1.596 -0.570           0.295     0.724
+    none                       0.623        0.819  1.634 -0.683           0.516     0.763
+
+RULE V, Cell 50's kept table found again within 0.002 (uncorrected and the three controls, lambda 0, 0.5, 1; five measures): True   (largest difference 0.0005; site_acc, not judged: 0.0003)
+
+at lambda 1, two controls minus three: age_r -0.0059 (limit 0.005), structure_r +0.0064 (limit 0.005), ECEO -0.0128 (limit 0.02); site_acc +0.0026
+RULE N, NCH with two controls gives what NCH with three gives: False
+[25 s]
+
+======================== D  site 0: the number of epochs kept, version 3 against version 1 ========================
+recordings at site 0 in both tables: 405; with another number of kept epochs in version 3: 3; the differences: {-2: 1, -1: 1, 1: 1}
+[0 s]
+
+======================== E  the environment of this runtime, and what was decided ========================
+versions: {'python': '3.13.18', 'numpy': '2.4.6', 'scipy': '1.16.3', 'pandas': '2.2.3', 'sklearn': '1.6.1'}
+V True | N False | G1 {'nc_line50': 'fails', 'nc_line60': 'passes', 'nc_hf_floor': 'fails'} | G2 {'nc_line50': True, 'nc_line60': True, 'nc_hf_floor': True} | G3 {'nc_line50': True, 'nc_line60': True, 'nc_hf_floor': True}
+[0 s]
