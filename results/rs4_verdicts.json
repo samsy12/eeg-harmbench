@@ -1,0 +1,71 @@
+{
+ "run_at": "2026-11-21 23:44:25",
+ "n_seeds": 100,
+ "n_placebo": 100,
+ "parts": [
+  "A",
+  "B"
+ ],
+ "verdicts": {
+  "R2_abide": {
+   "text": "ABIDE-I, K=3: FM regret at lambda 1 above lambda 0 and above random",
+   "values": {
+    "lam0": 0.009,
+    "lam1": 0.251,
+    "random_lam1": 0.167
+   },
+   "held": true
+  },
+  "R3_abide": {
+   "text": "placebo in NYU: WM picks 'none' in < 5% at lambda 1 and its pick keeps less than half of the true age correlation",
+   "values": {
+    "share_none": 0.0,
+    "median_true_correlation": -0.7900286913339177,
+    "median_correlation_of_WM_pick": -0.13751181760949177,
+    "median_fraction_kept": 0.17384518856089515,
+    "median_correlation_of_FC_pick": -0.6729854680241802,
+    "median_correlation_of_FM_pick": -0.12656219084819187
+   },
+   "held": true
+  },
+  "R1": {
+   "text": "EEG, K=3, primary outcome: WM regret at lambda 1 above lambda 0 and above random",
+   "values": {
+    "lam0": 0.007,
+    "lam1": 0.025,
+    "random_lam1": 0.179
+   },
+   "held": false
+  },
+  "R1_secondary": {
+   "text": "the same on the secondary outcome (fixed age score)",
+   "values": {
+    "lam0": 0.038,
+    "lam1": 0.599,
+    "random_lam1": 0.241
+   },
+   "held": true
+  },
+  "R2_eeg": {
+   "text": "EEG, K=3: FM regret at lambda 1 above lambda 0 and above random",
+   "values": {
+    "lam0": 0.007,
+    "lam1": 0.026,
+    "random_lam1": 0.179
+   },
+   "held": false
+  },
+  "R3_eeg": {
+   "text": "placebo in Cuba90: WM picks 'none' in < 5% at lambda 1 and its pick keeps less than half of the true age correlation",
+   "values": {
+    "share_none": 0.0,
+    "median_true_correlation": -0.7273896856446398,
+    "median_correlation_of_WM_pick": -0.13141386830627932,
+    "median_fraction_kept": 0.17889670874721167,
+    "median_correlation_of_FC_pick": -0.7315444929660793,
+    "median_correlation_of_FM_pick": -0.12548288921783718
+   },
+   "held": true
+  }
+ }
+}

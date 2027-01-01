@@ -1,0 +1,104 @@
+{
+ "abide_K3": {
+  "K": 3,
+  "sites": [
+   "NYU",
+   "UCLA_1",
+   "UM_1"
+  ],
+  "window": [
+   8.892,
+   17.7858
+  ],
+  "m": 20,
+  "pool": [
+   36,
+   26,
+   26
+  ],
+  "n_score_train": 680
+ },
+ "abide_K2": {
+  "K": 2,
+  "sites": [
+   "NYU",
+   "UM_1"
+  ],
+  "window": [
+   8.892,
+   18.9
+  ],
+  "m": 40,
+  "pool": [
+   53,
+   51
+  ],
+  "n_score_train": 752
+ },
+ "abide_placebo": {
+  "K": 3,
+  "site": "NYU",
+  "window": [
+   7.1692,
+   30.444000000000006
+  ],
+  "m": 40,
+  "pool": [
+   56,
+   55,
+   56
+  ],
+  "n_score_train": 852
+ },
+ "eeg_K3": {
+  "K": 3,
+  "sites": [
+   "Germany",
+   "Cuba90",
+   "Switzerland"
+  ],
+  "window": [
+   22.5,
+   72.5
+  ],
+  "m": 40,
+  "pool": [
+   71,
+   55,
+   61
+  ],
+  "n_score_train": 1202
+ },
+ "eeg_K2": {
+  "K": 2,
+  "sites": [
+   "NewYork",
+   "Cuba90"
+  ],
+  "window": [
+   6.550999999999999,
+   67.27340000000001
+  ],
+  "m": 40,
+  "pool": [
+   148,
+   117
+  ],
+  "n_score_train": 1373
+ },
+ "eeg_placebo": {
+  "K": 3,
+  "site": "Cuba90",
+  "window": [
+   5.977978324890136,
+   78.94311706542969
+  ],
+  "m": 40,
+  "pool": [
+   63,
+   63,
+   64
+  ],
+  "n_score_train": 1615
+ }
+}

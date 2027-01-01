@@ -1,0 +1,231 @@
+{
+ "run_at": "2026-11-19 19:31:13",
+ "alpha": 10.0,
+ "kfold": 5,
+ "seed": 0,
+ "n_boot": 500,
+ "n_fold_seeds": 20,
+ "results": {
+  "ABIDE-I": {
+   "registered": true,
+   "n": 1027,
+   "n_sites": 20,
+   "largest": "NYU",
+   "n_largest": 175,
+   "age_sd": 8.017558749715178,
+   "age_sd_largest": 6.549007112023836,
+   "overlap": 0.0,
+   "point_seed0": {
+    "pooled_r2": 0.5931596006240603,
+    "pooled_mae": 3.6759152082755393,
+    "pooled_mae_fold_sd": 0.3438194601852196,
+    "floor_r2": 0.48018315576518433,
+    "floor_mae": 3.9570675296642395,
+    "share": 0.499763885915943,
+    "within_A": 0.18670326287642536,
+    "within_B": -1.2870302457990381,
+    "ceil_r2": 0.6062754476565568,
+    "ceil_mae": 3.029012318570726,
+    "ceil_mae_fold_sd": 0.3966897504848074,
+    "loso_r2": 0.43851866153179353,
+    "loso_mae": 3.750045708148046
+   },
+   "mean_over_fold_seeds": {
+    "pooled_r2": 0.5974791415313951,
+    "pooled_mae": 3.6429771246688576,
+    "pooled_mae_fold_sd": 0.23231847241851628,
+    "floor_r2": 0.47932654880821046,
+    "floor_mae": 3.9464236939957034,
+    "share": 0.499763885915943,
+    "within_A": 0.19533826699891693,
+    "within_B": -1.2580749189352276,
+    "ceil_r2": 0.6122886037191655,
+    "ceil_mae": 2.999131425195271,
+    "ceil_mae_fold_sd": 0.4175622974937154,
+    "loso_r2": 0.4385186615317934,
+    "loso_mae": 3.750045708148046
+   },
+   "criterion_met_seed0": false,
+   "criterion_met_in_seeds": 0,
+   "n_fold_seeds": 20,
+   "ci95": {
+    "pooled_r2": [
+     0.5136032709167526,
+     0.6138072053966077
+    ],
+    "floor_r2": [
+     0.41962269447718825,
+     0.5160196917339381
+    ],
+    "share": [
+     0.47030605604123393,
+     0.5520120142704347
+    ],
+    "within_A": [
+     0.001788012111475861,
+     0.21097576299030624
+    ],
+    "ceil_r2": [
+     0.3063225147661462,
+     0.6961359388171023
+    ],
+    "pooled_mae": [
+     3.5033345054996823,
+     4.162638999883925
+    ],
+    "ceil_mae": [
+     2.6535578537690716,
+     4.155279274342154
+    ],
+    "loso_r2": [
+     0.1608641297063472,
+     0.5569731976785919
+    ],
+    "loso_mae": [
+     3.260318442726715,
+     4.554913021858221
+    ],
+    "pooled_minus_ceil_r2": [
+     -0.1243279171541928,
+     0.2622334926835634
+    ],
+    "pooled_minus_ceil_mae": [
+     -0.30325678792056104,
+     1.2502117904294547
+    ],
+    "loso_minus_ceil_r2": [
+     -0.38941971438572,
+     0.07298214986816984
+    ],
+    "loso_minus_ceil_mae": [
+     -0.2648387770736013,
+     1.3637379174910678
+    ],
+    "floor_over_pooled": [
+     0.7298300230195232,
+     0.9207540544232298
+    ]
+   },
+   "published": {
+    "n": 1027,
+    "share": 0.5,
+    "floor": 0.48,
+    "pooled": 0.594,
+    "within": 0.19,
+    "ref": 0.573,
+    "loso_first_run": 0.439,
+    "ref_first_run": 0.612
+   }
+  },
+  "ADHD-200": {
+   "registered": false,
+   "n": 536,
+   "n_sites": 7,
+   "largest": "5",
+   "n_largest": 259,
+   "age_sd": 3.4764547486468254,
+   "age_sd_largest": 2.9270101024273374,
+   "overlap": 0.16791044776119404,
+   "point_seed0": {
+    "pooled_r2": 0.6328544311603386,
+    "pooled_mae": 1.6533673848415775,
+    "pooled_mae_fold_sd": 0.047126652393327105,
+    "floor_r2": 0.43512741457084314,
+    "floor_mae": 2.0776430298048534,
+    "share": 0.4477377351236145,
+    "within_A": 0.33519707539344434,
+    "within_B": -0.013456055562143817,
+    "ceil_r2": 0.6167559057821068,
+    "ceil_mae": 1.42671941251983,
+    "ceil_mae_fold_sd": 0.0951059103450678,
+    "loso_r2": 0.2222953551528225,
+    "loso_mae": 2.120076788142783
+   },
+   "mean_over_fold_seeds": {
+    "pooled_r2": 0.6268188309662749,
+    "pooled_mae": 1.6712178252481948,
+    "pooled_mae_fold_sd": 0.10081329217453416,
+    "floor_r2": 0.4326532653090339,
+    "floor_mae": 2.081892324578316,
+    "share": 0.4477377351236145,
+    "within_A": 0.3242682095665991,
+    "within_B": -0.018412615675029942,
+    "ceil_r2": 0.6376994126994814,
+    "ceil_mae": 1.384914759983482,
+    "ceil_mae_fold_sd": 0.13364084863981424,
+    "loso_r2": 0.22229535515282253,
+    "loso_mae": 2.120076788142783
+   },
+   "criterion_met_seed0": false,
+   "criterion_met_in_seeds": 0,
+   "n_fold_seeds": 20,
+   "ci95": {
+    "pooled_r2": [
+     0.5011951228693695,
+     0.6361596819029346
+    ],
+    "floor_r2": [
+     0.3598948289068483,
+     0.4870114663440762
+    ],
+    "share": [
+     0.39479860605491707,
+     0.5123568481090678
+    ],
+    "within_A": [
+     0.05828172894018329,
+     0.3503050093528341
+    ],
+    "ceil_r2": [
+     0.40275615961036504,
+     0.6862424231535982
+    ],
+    "pooled_mae": [
+     1.6216144835511286,
+     1.945206539055758
+    ],
+    "ceil_mae": [
+     1.2939382051117831,
+     1.7808043946662593
+    ],
+    "loso_r2": [
+     -0.38136999024273605,
+     0.2943546092861314
+    ],
+    "loso_mae": [
+     1.9820821088588767,
+     2.7519864453439666
+    ],
+    "pooled_minus_ceil_r2": [
+     -0.1112375883790891,
+     0.17133606581589972
+    ],
+    "pooled_minus_ceil_mae": [
+     -0.005217378450076171,
+     0.5078283156095997
+    ],
+    "loso_minus_ceil_r2": [
+     -0.9581712266068617,
+     -0.2343353557540036
+    ],
+    "loso_minus_ceil_mae": [
+     0.36364310956799184,
+     1.2937475223612747
+    ],
+    "floor_over_pooled": [
+     0.6163096097826332,
+     0.8930789215122448
+    ]
+   },
+   "published": {
+    "n": 536,
+    "share": 0.448,
+    "floor": 0.435,
+    "pooled": 0.618,
+    "within": 0.308,
+    "ref": 0.631
+   }
+  }
+ },
+ "printed_output": "\n================================================================================================================\nABIDE-I  (pre-registered on 5 September 2026: hypothesis H2)\n================================================================================================================\nABIDE-I: 1035 rows, 8 dropped for missing values -> 1027 subjects; 68 regional columns (first: thk_lh_bankssts); age column AGE_AT_SCAN; site column SITE_ID\n1027 subjects, 20 site codes, largest NYU (n = 175); age 6.5-64.0, SD 8.0; within NYU: SD 6.5; overlap statistic 0.000; age ranges form 1 connected group(s)\npublished for comparison: n 1027, between-site share 0.5, floor 0.48, pooled R2 0.594, within-site skill 0.19, NYU reference 0.573; first run of 5 September: secondary test R2 0.439 against a reference of 0.612\nthis cell: fold seed 0 -> share 0.500, floor 0.480, pooled R2 0.593, within-site skill 0.187, NYU reference 0.606;  mean of 20 fold seeds -> floor 0.479, pooled R2 0.597, within-site skill 0.195, NYU reference 0.612 (range 0.589 to 0.637)\n\n  REGISTERED CRITERION  pooled MAE 3.68 y (fold SD 0.34);  NYU within-site MAE 3.03 y (fold SD 0.40)\n                        pooled below the within-site reference by more than the fold SD (0.40)?  NO -> not flagged; the registered prediction is not supported\n                        over 20 fold assignments: pooled MAE 3.64 (3.59 to 3.68); reference MAE 3.00 (2.88 to 3.09); criterion met in 0 of 20\n  REGISTERED SECONDARY  trained on the other 19 site codes, tested on NYU: MAE 3.75 y, R2 0.439   (within-site reference: MAE 3.03 y, R2 0.606; mean of 20 fold assignments: MAE 3.00 y, R2 0.612)\n\n  with 95% intervals (500 site-stratified, subject-grouped bootstrap draws; point estimates are those of fold seed 0):\n    pooled R2                         0.593 [0.514, 0.614]\n    NYU within-site reference R2    0.606 [0.306, 0.696]\n    pooled minus reference, R2        -0.013 [-0.124, 0.262]   (pooled above the reference in 59% of draws)\n    pooled minus reference, MAE       0.65 [-0.30, 1.25] y   (the criterion asks for a negative value beyond the fold SD)\n    secondary test, R2                0.439 [0.161, 0.557];  MAE 3.75 [3.26, 4.55] y\n    secondary minus reference, R2     -0.168 [-0.389, 0.073];  MAE 0.72 [-0.26, 1.36] y   (below the reference in 91% of draws)\n    between-site share                0.500 [0.470, 0.552];  floor R2 0.480 [0.420, 0.516] = 81% [73-92%] of pooled R2;  within-site skill 0.187 [0.002, 0.211]\n\n================================================================================================================\nADHD-200  (NOT pre-registered; same protocol, for the table only)\n================================================================================================================\nADHD-200: 536 rows, 0 dropped for missing values -> 536 subjects; 68 regional columns (first: thk_lh_bankssts); age column age; site column site\n536 subjects, 7 site codes, largest 5 (n = 259); age 7.2-26.3, SD 3.5; within 5: SD 2.9; overlap statistic 0.168; age ranges form 1 connected group(s)\npublished for comparison: n 536, between-site share 0.448, floor 0.435, pooled R2 0.618, within-site skill 0.308, 5 reference 0.631\nthis cell: fold seed 0 -> share 0.448, floor 0.435, pooled R2 0.633, within-site skill 0.335, 5 reference 0.617;  mean of 20 fold seeds -> floor 0.433, pooled R2 0.627, within-site skill 0.324, 5 reference 0.638 (range 0.601 to 0.661)\n\n  the same criterion (not registered for this dataset)  pooled MAE 1.65 y (fold SD 0.05);  5 within-site MAE 1.43 y (fold SD 0.10)\n                        pooled below the within-site reference by more than the fold SD (0.10)?  NO -> not flagged\n                        over 20 fold assignments: pooled MAE 1.67 (1.62 to 1.71); reference MAE 1.38 (1.33 to 1.46); criterion met in 0 of 20\n  the same secondary test  trained on the other 6 site codes, tested on 5: MAE 2.12 y, R2 0.222   (within-site reference: MAE 1.43 y, R2 0.617; mean of 20 fold assignments: MAE 1.38 y, R2 0.638)\n\n  with 95% intervals (500 site-stratified, subject-grouped bootstrap draws; point estimates are those of fold seed 0):\n    pooled R2                         0.633 [0.501, 0.636]\n    5 within-site reference R2    0.617 [0.403, 0.686]\n    pooled minus reference, R2        0.016 [-0.111, 0.171]   (pooled above the reference in 55% of draws)\n    pooled minus reference, MAE       0.23 [-0.01, 0.51] y   (the criterion asks for a negative value beyond the fold SD)\n    secondary test, R2                0.222 [-0.381, 0.294];  MAE 2.12 [1.98, 2.75] y\n    secondary minus reference, R2     -0.394 [-0.958, -0.234];  MAE 0.69 [0.36, 1.29] y   (below the reference in 100% of draws)\n    between-site share                0.448 [0.395, 0.512];  floor R2 0.435 [0.360, 0.487] = 69% [62-89%] of pooled R2;  within-site skill 0.335 [0.058, 0.350]\n\n================================================================================================================\nSUMMARY\n================================================================================================================\nABIDE-I   n 1027, largest NYU (n 175) | criterion: not flagged (pooled MAE 3.68 vs 3.03; met in 0 of 20 fold assignments) | secondary: R2 0.439 0.161..0.557 vs reference 0.606 | pooled R2 0.593 | pre-registered\nADHD-200  n 536, largest 5 (n 259) | criterion: not flagged (pooled MAE 1.65 vs 1.43; met in 0 of 20 fold assignments) | secondary: R2 0.222 -0.381..0.294 vs reference 0.617 | pooled R2 0.633 | not pre-registered"
+}
