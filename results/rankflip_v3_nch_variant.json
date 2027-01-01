@@ -1,0 +1,10 @@
+{
+ "controls": [
+  "nc_line50",
+  "nc_line60",
+  "nc_hf_floor"
+ ],
+ "log": false,
+ "non_finite_values": "missing -> site mean",
+ "ridge": 0.01
+}
