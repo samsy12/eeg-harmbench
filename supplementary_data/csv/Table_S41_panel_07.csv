@@ -1,0 +1,12 @@
+"(g) two scanners, age score (reference 0.56): median regret",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.005,0.010,0.002,0.001,0.015
+,seven,0.004,0.008,0.003,0.003,0.021
+,ComBat-GAM unshrunk,0.005,0.010,0.002,0.002,0.079
+,none shrunk,0.005,0.006,0.005,0.007,0.093
+"whole-data fit, covariates removed",six,0.005,0.006,0.000,0.000,0.047
+,seven,0.004,0.004,0.004,0.006,0.047
+,ComBat-GAM unshrunk,0.004,0.004,0.004,0.006,0.055
+,none shrunk,0.005,0.004,0.004,0.008,0.046
+"inside the folds, covariates not removed",six,0.010,0.020,0.070,0.157,0.329
+criterion of Section 2,six,0.012,0.021,0.069,0.157,0.329
+random choice,none shrunk,0.084,0.087,0.104,0.134,0.208

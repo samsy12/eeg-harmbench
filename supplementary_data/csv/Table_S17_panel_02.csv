@@ -1,0 +1,11 @@
+(b) Placebo,λ,distance of the selected method from the truth,uncorrected data selected,random choice among eleven
+"Placebo, one site code (NYU)",0.00,0.005,0.0,0.084
+,0.25,0.017,0.0,0.091
+,0.50,0.088,0.0,0.118
+,0.75,0.254,0.0,0.180
+,1.00,0.656,0.0,0.410
+"Placebo, one EEG study (Cuba90)",0.00,0.006,0.0,0.067
+,0.25,0.021,0.0,0.071
+,0.50,0.096,0.0,0.104
+,0.75,0.253,0.0,0.167
+,1.00,0.601,0.0,0.375

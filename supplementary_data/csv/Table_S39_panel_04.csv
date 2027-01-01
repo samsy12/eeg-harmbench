@@ -1,0 +1,11 @@
+"(d) placebo: accuracy, inside the folds",0–0.2,0.2–0.4,0.4–0.6,0.6–0.8,0.8–1
+none,0.344,0.363,0.361,0.349,0.354
+site z-scoring,0.390,0.467,0.498,0.463,0.462
+ComBat,0.369,0.412,0.433,0.405,0.428
+ComBat + covariates,0.336,0.373,0.345,0.338,0.359
+PC removal,0.340,0.347,0.337,0.346,0.348
+ComBat-GAM,0.333,0.365,0.332,0.317,0.309
+"ComBat, no shrinkage",0.391,0.468,0.498,0.463,0.462
+"ComBat + covariates, no shrinkage",0.350,0.355,0.365,0.401,0.423
+"ComBat-GAM, no shrinkage",0.343,0.354,0.369,0.375,0.379
+largest training class (decoder weights of zero),0.336,0.337,0.346,0.366,0.360

@@ -1,0 +1,9 @@
+"(d) Site and outcome, λ = 1",truth,CovBat,CovBat + covariates,"ComBat, no shrinkage","ComBat + covariates, no shrinkage",site regression + covariates
+"ABIDE-I, site code UM_1: mean of features",−0.232,+0.047,−0.002,+0.044,0.000,+0.002
+"ABIDE-I, site code UM_1: age score",+0.544,+0.078,+0.479,+0.079,+0.485,+0.478
+"ADHD-200, site 5 (NYU): mean of features",−0.491,−0.081,−0.633,−0.082,−0.633,−0.634
+"ADHD-200, site 5 (NYU): age score",+0.487,+0.073,+0.627,+0.062,+0.620,+0.618
+"EEG, Switzerland: mean of features",−0.102,−0.002,+0.058,0.000,+0.058,+0.058
+"EEG, Switzerland: age score",+0.548,+0.128,+0.578,+0.084,+0.583,+0.582
+"EEG, Germany: mean of features",−0.181,+0.052,+0.186,+0.053,+0.185,+0.183
+"EEG, Germany: age score",+0.643,+0.084,+0.435,+0.022,+0.419,+0.406

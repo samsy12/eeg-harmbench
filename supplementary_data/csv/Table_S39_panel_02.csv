@@ -1,0 +1,10 @@
+"(b) simulated sites: accuracy, whole-data fit",0–0.2,0.2–0.4,0.4–0.6,0.6–0.8,0.8–1
+none,0.674,0.650,0.579,0.427,0.339
+site z-scoring,0.148,0.231,0.256,0.205,0.178
+ComBat,0.180,0.252,0.275,0.215,0.184
+ComBat + covariates,0.148,0.152,0.148,0.149,0.151
+PC removal,0.474,0.455,0.385,0.304,0.243
+ComBat-GAM,0.140,0.146,0.141,0.136,0.127
+"ComBat, no shrinkage",0.148,0.231,0.256,0.205,0.178
+"ComBat + covariates, no shrinkage",0.124,0.132,0.128,0.141,0.149
+"ComBat-GAM, no shrinkage",0.117,0.127,0.120,0.125,0.123

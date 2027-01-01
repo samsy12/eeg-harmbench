@@ -1,0 +1,5 @@
+(f) placebo: share of assignments in which two or more candidates share the lowest score,Candidate set,0–0.2,0.2–0.4,0.4–0.6,0.6–0.8,0.8–1
+"inside the folds, covariates removed",six,0.000,0.000,0.000,0.000,0.000
+,seven,0.000,0.000,0.000,0.000,0.000
+,ComBat-GAM unshrunk,0.000,0.000,0.000,0.000,0.000
+,none shrunk,0.024,0.000,0.000,0.000,0.000

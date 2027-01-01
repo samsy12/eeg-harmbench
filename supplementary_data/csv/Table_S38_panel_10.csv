@@ -1,0 +1,9 @@
+(j) placebo; correlation of 0.6 or more (97 assignments),Methods selected (share),More than 0.2 away,Of these
+inside the folds; six,"ComBat-GAM 0.63, PC removal 0.15, ComBat + covariates 0.12, none 0.08, ComBat 0.01",16 of 97,"PC removal 0.94, ComBat 0.06"
+inside the folds; seven,"ComBat-GAM 0.59, PC removal 0.14, ComBat + covariates 0.12, none 0.08, ComBat-GAM, no shrinkage 0.05, ComBat 0.01",15 of 97,"PC removal 0.93, ComBat 0.07"
+inside the folds; ComBat-GAM unshrunk,"ComBat + covariates 0.36, PC removal 0.28, none 0.19, ComBat-GAM, no shrinkage 0.14, ComBat 0.03",30 of 97,"PC removal 0.90, ComBat 0.10"
+inside the folds; none shrunk,"PC removal 0.38, none 0.29, ComBat-GAM, no shrinkage 0.28, ComBat + covariates, no shrinkage 0.05",37 of 97,PC removal 1.00
+whole-data fit; six,"ComBat-GAM 0.84, site z-scoring 0.09, ComBat 0.04, ComBat + covariates 0.02, PC removal 0.01",14 of 97,"site z-scoring 0.64, ComBat 0.29, PC removal 0.07"
+whole-data fit; seven,"ComBat-GAM, no shrinkage 0.91, ComBat-GAM 0.08, ComBat 0.01",1 of 97,ComBat 1.00
+whole-data fit; ComBat-GAM unshrunk,"ComBat-GAM, no shrinkage 0.98, ComBat + covariates 0.01, ComBat 0.01",1 of 97,ComBat 1.00
+whole-data fit; none shrunk,"ComBat-GAM, no shrinkage 0.92, ComBat + covariates, no shrinkage 0.08",0 of 97,–

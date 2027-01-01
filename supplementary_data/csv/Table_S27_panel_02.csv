@@ -1,0 +1,16 @@
+(b) Design and outcome,"whole-data fit, six candidates","inside folds, six","whole-data fit, covariates removed, six","inside folds, covariates removed, six","whole-data fit, eleven candidates"
+"Simulated sites, five age generators",0.000,0.000,0.000,0.000,0.000
+"Simulated sites, alpha-trait generator",0.000,0.000,0.001,0.000,0.000
+Placebo in the simulator,0.000,0.000,0.000,0.000,0.000
+"ABIDE-I, three sites: mean of features",0.008,0.002,0.012,0.000,0.006
+"ABIDE-I, three sites: age score",0.004,0.003,0.067,0.001,0.006
+"ABIDE-I, two sites: mean of features",0.001,0.000,0.001,0.001,0.006
+"ABIDE-I, two sites: age score",0.000,0.001,0.000,0.000,0.003
+"Placebo, one site code (NYU): mean of features",0.000,0.012,0.006,0.001,0.004
+"Placebo, one site code (NYU): age score",0.000,0.018,0.004,0.000,0.003
+"EEG, three studies: mean of features",0.001,0.000,0.076,0.002,0.003
+"EEG, three studies: age score",0.001,0.003,0.002,0.003,0.012
+"EEG, two studies: mean of features",0.002,0.002,0.000,0.000,0.002
+"EEG, two studies: age score",0.002,0.003,0.000,0.000,0.005
+"Placebo, one EEG study (Cuba90): mean of features",0.000,0.003,0.002,0.001,0.006
+"Placebo, one EEG study (Cuba90): age score",0.000,0.011,0.000,0.000,0.017

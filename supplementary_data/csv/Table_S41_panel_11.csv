@@ -1,0 +1,12 @@
+"(k) three EEG studies, mean of the features (reference 0.05; no age effect): median regret",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.003,0.008,0.026,0.043,0.415
+,seven,0.004,0.010,0.026,0.043,0.440
+,ComBat-GAM unshrunk,0.005,0.013,0.026,0.050,0.298
+,none shrunk,0.005,0.012,0.026,0.047,0.294
+"whole-data fit, covariates removed",six,0.005,0.008,0.026,0.041,0.152
+,seven,0.005,0.011,0.027,0.045,0.243
+,ComBat-GAM unshrunk,0.006,0.012,0.027,0.045,0.147
+,none shrunk,0.006,0.010,0.027,0.045,0.240
+"inside the folds, covariates not removed",six,0.007,0.010,0.008,0.020,0.026
+criterion of Section 2,six,0.007,0.010,0.009,0.020,0.025
+random choice,none shrunk,0.032,0.040,0.060,0.082,0.178

@@ -1,0 +1,9 @@
+"(c) three scanners, mean of the features: share of subsamples more than 0.2 from the best of the six",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.03,0.03,0.02,0.00,0.07
+,seven,0.03,0.02,0.01,0.00,0.05
+,ComBat-GAM unshrunk,0.04,0.02,0.01,0.00,0.13
+,none shrunk,0.04,0.03,0.01,0.02,0.15
+"whole-data fit, covariates removed",six,0.01,0.00,0.01,0.01,0.40
+,seven,0.00,0.00,0.00,0.00,0.36
+,ComBat-GAM unshrunk,0.00,0.00,0.00,0.00,0.40
+,none shrunk,0.00,0.00,0.00,0.00,0.40

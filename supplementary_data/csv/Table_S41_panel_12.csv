@@ -1,0 +1,12 @@
+"(l) three EEG studies, age score (reference 0.62): median regret",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.000,0.000,0.000,0.003,0.119
+,seven,0.001,0.000,0.003,0.003,0.119
+,ComBat-GAM unshrunk,0.004,0.004,0.004,0.008,0.122
+,none shrunk,0.004,0.004,0.005,0.008,0.105
+"whole-data fit, covariates removed",six,0.002,0.000,0.000,0.003,0.143
+,seven,0.003,0.003,0.003,0.005,0.133
+,ComBat-GAM unshrunk,0.004,0.004,0.004,0.007,0.139
+,none shrunk,0.004,0.003,0.004,0.007,0.124
+"inside the folds, covariates not removed",six,0.036,0.086,0.193,0.333,0.596
+criterion of Section 2,six,0.038,0.087,0.195,0.334,0.599
+random choice,none shrunk,0.052,0.069,0.108,0.150,0.254

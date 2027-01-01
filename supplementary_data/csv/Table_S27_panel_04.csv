@@ -1,0 +1,36 @@
+(d) Design,"eleven candidates, whole-data fit: methods that share the lowest accuracy to within 10⁻⁹",assignments or subsamples
+"Simulated sites, five age generators","site z-scoring = ComBat, no shrinkage",377
+,ComBat = CovBat,1
+"Simulated sites, alpha-trait generator","site z-scoring = ComBat, no shrinkage",79
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",1
+Placebo in the simulator,"site z-scoring = ComBat, no shrinkage",198
+"ABIDE-I, three sites","site z-scoring = ComBat, no shrinkage",191
+,"site z-scoring = CovBat = ComBat, no shrinkage",112
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",14
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage = site regression + covariates",7
+,"site z-scoring = CovBat = ComBat, no shrinkage = site regression + covariates",7
+"ABIDE-I, two sites","site z-scoring = ComBat, no shrinkage",313
+,"site z-scoring = CovBat = ComBat, no shrinkage",20
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",7
+,"ComBat + covariates, no shrinkage = site regression + covariates",5
+,CovBat + covariates = site regression + covariates,2
+"Placebo, one site code (NYU)","site z-scoring = ComBat, no shrinkage",362
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",18
+,"site z-scoring = CovBat = ComBat, no shrinkage",18
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage = site regression + covariates",12
+,"site z-scoring = ComBat, no shrinkage = site regression + covariates",11
+"EEG, three studies","site z-scoring = ComBat, no shrinkage",332
+,"site z-scoring = CovBat = ComBat, no shrinkage",43
+,"site z-scoring = ComBat, no shrinkage = site regression + covariates",10
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",4
+,"site z-scoring = ComBat = ComBat, no shrinkage",3
+"EEG, two studies","site z-scoring = ComBat, no shrinkage",91
+,"site z-scoring = CovBat = ComBat, no shrinkage",5
+,"site z-scoring = PC removal = ComBat, no shrinkage",3
+,"ComBat + covariates, no shrinkage = site regression + covariates",1
+,PC removal = CovBat,1
+"Placebo, one EEG study (Cuba90)","site z-scoring = ComBat, no shrinkage",401
+,"site z-scoring = ComBat, no shrinkage = ComBat + covariates, no shrinkage",13
+,"site z-scoring = CovBat = ComBat, no shrinkage",13
+,"site z-scoring = ComBat, no shrinkage = site regression + covariates",12
+,"ComBat + covariates, no shrinkage = site regression + covariates",9

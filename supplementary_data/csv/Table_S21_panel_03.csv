@@ -1,0 +1,9 @@
+"(c) Site and outcome, λ = 1",truth,site z-scoring,ComBat,ComBat + covariates,PC removal,ComBat-GAM
+"ABIDE-I, site code UM_1: mean of features",−0.232,+0.043,+0.066,+0.009,+0.207,−0.340
+"ABIDE-I, site code UM_1: age score",+0.544,+0.077,+0.231,+0.478,+0.189,+0.682
+"ADHD-200, site 5 (NYU): mean of features",−0.491,−0.084,−0.059,−0.630,+0.141,−0.536
+"ADHD-200, site 5 (NYU): age score",+0.487,+0.066,+0.078,+0.613,+0.132,+0.520
+"EEG, Switzerland: mean of features",−0.102,0.000,0.000,+0.053,−0.182,+0.169
+"EEG, Switzerland: age score",+0.548,+0.084,+0.270,+0.568,+0.169,+0.510
+"EEG, Germany: mean of features",−0.181,+0.053,+0.057,+0.188,−0.080,+0.157
+"EEG, Germany: age score",+0.643,+0.022,+0.329,+0.520,+0.397,+0.587

@@ -1,0 +1,9 @@
+"(f) Site, λ = 1",measure,none,site z-scoring,ComBat,ComBat + covariates,PC removal,ComBat-GAM
+"ABIDE-I, site code UM_1",support-vector decoder,0.493,0.179,0.224,0.512,0.369,0.860
+,between-site share of variance,0.069,0.000,0.009,0.072,0.033,0.245
+"ADHD-200, site 5 (NYU)",support-vector decoder,0.628,0.198,0.249,0.648,0.356,0.814
+,between-site share of variance,0.118,0.000,0.004,0.161,0.016,0.181
+"EEG, Switzerland",support-vector decoder,0.515,0.241,0.294,0.474,0.474,0.584
+,between-site share of variance,0.046,0.000,0.005,0.048,0.034,0.104
+"EEG, Germany",support-vector decoder,0.518,0.294,0.324,0.442,0.415,0.682
+,between-site share of variance,0.077,0.000,0.005,0.071,0.032,0.192

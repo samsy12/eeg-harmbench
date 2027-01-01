@@ -1,0 +1,5 @@
+(a) Site,subjects,ages in years (distinct values),the three age bands (years),subjects per pseudo-site,covariates,subjects that train the age score,median true correlation at λ = 0: mean of features,age score
+"ABIDE-I, site code UM_1",97,8.9–18.9 (51),"8.9–11.6, 11.6–14.8, 15.0–18.9",25,"age, sex, diagnosis",927,−0.226 (no age effect),+0.541
+"ADHD-200, site 5 (NYU)",247,7.3–17.4 (213),"7.3–9.6, 9.6–12.4, 12.4–17.4",40,"age, diagnosis",277,−0.479,+0.485
+"EEG, Switzerland",204,19.0–84.6 (117),"19.0–66.0, 66.0–73.4, 73.4–84.6",40,"age, sex",1603,−0.105 (no age effect),+0.551
+"EEG, Germany",200,22.5–72.5 (8),"22.5–22.5, 22.5–32.5, 32.5–72.5",40,"age, sex",1610,−0.181 (no age effect),+0.639

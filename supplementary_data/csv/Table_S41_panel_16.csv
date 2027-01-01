@@ -1,0 +1,12 @@
+"(p) two EEG studies, mean of the features (reference 0.76): median regret",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.594,0.631,0.625,0.012,0.150
+,seven,0.001,0.001,0.000,0.000,0.134
+,ComBat-GAM unshrunk,0.001,0.001,0.001,0.000,0.135
+,none shrunk,0.001,0.001,0.001,0.001,0.135
+"whole-data fit, covariates removed",six,0.593,0.634,0.629,0.609,0.166
+,seven,0.000,0.000,0.000,0.000,0.159
+,ComBat-GAM unshrunk,0.000,0.000,0.000,0.000,0.159
+,none shrunk,0.000,0.000,0.000,0.000,0.154
+"inside the folds, covariates not removed",six,0.028,0.026,0.079,0.301,0.671
+criterion of Section 2,six,0.572,0.606,0.615,0.685,0.690
+random choice,none shrunk,0.169,0.152,0.151,0.215,0.447

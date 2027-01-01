@@ -1,0 +1,9 @@
+(e) simulated sites; correlation of 0.6 or more (227 assignments),Methods selected (share),More than 0.2 away,Of these
+inside the folds; six,"ComBat-GAM 0.50, ComBat + covariates 0.33, PC removal 0.11, ComBat 0.04, site z-scoring 0.03",39 of 227,"PC removal 0.62, ComBat 0.21, site z-scoring 0.15, ComBat-GAM 0.03"
+inside the folds; seven,"ComBat-GAM, no shrinkage 0.40, ComBat-GAM 0.26, ComBat + covariates 0.24, PC removal 0.09, site z-scoring 0.01, ComBat 0.00",25 of 227,"PC removal 0.80, site z-scoring 0.12, ComBat-GAM, no shrinkage 0.04, ComBat 0.04"
+inside the folds; ComBat-GAM unshrunk,"ComBat-GAM, no shrinkage 0.58, ComBat + covariates 0.31, PC removal 0.09, site z-scoring 0.02, ComBat 0.00",27 of 227,"PC removal 0.78, site z-scoring 0.15, ComBat-GAM, no shrinkage 0.04, ComBat 0.04"
+inside the folds; none shrunk,"ComBat-GAM, no shrinkage 0.63, ComBat + covariates, no shrinkage 0.22, PC removal 0.13, site z-scoring 0.01",33 of 227,"PC removal 0.91, site z-scoring 0.06, ComBat-GAM, no shrinkage 0.03"
+whole-data fit; six,"ComBat-GAM 0.76, ComBat + covariates 0.15, site z-scoring 0.08, ComBat 0.01",22 of 227,"site z-scoring 0.82, ComBat 0.14, ComBat-GAM 0.05"
+whole-data fit; seven,"ComBat-GAM, no shrinkage 0.70, ComBat-GAM 0.22, ComBat + covariates 0.06, site z-scoring 0.02, ComBat 0.01",8 of 227,"site z-scoring 0.50, ComBat-GAM, no shrinkage 0.25, ComBat 0.25"
+whole-data fit; ComBat-GAM unshrunk,"ComBat-GAM, no shrinkage 0.89, ComBat + covariates 0.09, site z-scoring 0.02, ComBat 0.01",8 of 227,"site z-scoring 0.50, ComBat-GAM, no shrinkage 0.25, ComBat 0.25"
+whole-data fit; none shrunk,"ComBat-GAM, no shrinkage 0.84, ComBat + covariates, no shrinkage 0.13, site z-scoring 0.02, ComBat, no shrinkage 0.01",8 of 227,"site z-scoring 0.50, ComBat-GAM, no shrinkage 0.25, ComBat, no shrinkage 0.25"

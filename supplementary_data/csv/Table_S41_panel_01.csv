@@ -1,0 +1,12 @@
+"(a) three scanners, mean of the features (reference 0.43): median regret",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.009,0.013,0.008,0.009,0.043
+,seven,0.009,0.013,0.008,0.009,0.042
+,ComBat-GAM unshrunk,0.010,0.013,0.006,0.006,0.051
+,none shrunk,0.009,0.010,0.006,0.010,0.053
+"whole-data fit, covariates removed",six,0.008,0.013,0.010,0.008,0.142
+,seven,0.009,0.011,0.006,0.009,0.109
+,ComBat-GAM unshrunk,0.010,0.010,0.007,0.010,0.132
+,none shrunk,0.010,0.009,0.007,0.010,0.121
+"inside the folds, covariates not removed",six,0.009,0.019,0.062,0.144,0.251
+criterion of Section 2,six,0.009,0.019,0.061,0.143,0.251
+random choice,none shrunk,0.082,0.083,0.101,0.135,0.167

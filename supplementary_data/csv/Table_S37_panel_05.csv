@@ -1,0 +1,9 @@
+(e) placebo: share of assignments more than 0.2 from the truth,Candidate set,0–0.2,0.2–0.4,0.4–0.6,0.6–0.8,0.8–1
+"inside the folds, covariates removed",six,0.214,0.405,0.255,0.167,0.160
+,seven,0.107,0.243,0.200,0.153,0.160
+,ComBat-GAM unshrunk,0.131,0.270,0.273,0.292,0.360
+,none shrunk,0.262,0.324,0.345,0.347,0.480
+"whole-data fit, covariates removed",six,0.000,0.000,0.091,0.181,0.040
+,seven,0.000,0.000,0.000,0.014,0.000
+,ComBat-GAM unshrunk,0.000,0.000,0.000,0.014,0.000
+,none shrunk,0.000,0.000,0.000,0.000,0.000

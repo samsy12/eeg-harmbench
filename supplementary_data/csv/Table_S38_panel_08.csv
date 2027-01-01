@@ -1,0 +1,6 @@
+(h) placebo; inside the folds; none shrunk,none,site z-scoring,"ComBat, no shrinkage","ComBat + covariates, no shrinkage",PC removal,"ComBat-GAM, no shrinkage"
+0–0.2,0.11,0.04,0.01,0.14,0.26,0.44
+0.2–0.4,0.16,0.00,0.00,0.16,0.32,0.35
+0.4–0.6,0.29,0.00,0.00,0.18,0.35,0.18
+0.6–0.8,0.26,0.00,0.00,0.07,0.35,0.32
+0.8–1,0.36,0.00,0.00,0.00,0.48,0.16

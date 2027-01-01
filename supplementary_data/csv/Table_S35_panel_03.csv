@@ -1,0 +1,55 @@
+(c) Site,Method,λ = 0,0.25,0.5,0.75,1
+"ABIDE-I, site code NYU",none (the truth),0.783,0.784,0.784,0.787,0.784
+,site z-scoring,0.776,0.756,0.679,0.519,0.099
+,ComBat,0.779,0.764,0.701,0.555,0.135
+,ComBat + covariates,0.786,0.787,0.782,0.774,0.655
+,PC removal,0.040,0.049,0.049,0.045,0.046
+,ComBat-GAM,0.787,0.788,0.786,0.787,0.697
+,"ComBat, no shrinkage",0.776,0.756,0.677,0.514,0.099
+,"ComBat + covariates, no shrinkage",0.786,0.787,0.782,0.776,0.656
+,"ComBat-GAM, no shrinkage",0.787,0.788,0.785,0.787,0.693
+"HarMNqEEG, Cuba90",none (the truth),0.896,0.898,0.898,0.899,0.900
+,site z-scoring,0.887,0.867,0.795,0.633,0.150
+,ComBat,0.892,0.884,0.840,0.721,0.243
+,ComBat + covariates,0.897,0.897,0.891,0.882,0.832
+,PC removal,0.223,0.224,0.227,0.222,0.221
+,ComBat-GAM,0.897,0.898,0.897,0.896,0.875
+,"ComBat, no shrinkage",0.887,0.865,0.786,0.611,0.115
+,"ComBat + covariates, no shrinkage",0.897,0.895,0.887,0.873,0.811
+,"ComBat-GAM, no shrinkage",0.897,0.897,0.895,0.893,0.862
+"ABIDE-I, site code UM_1",none (the truth),0.546,0.541,0.548,0.551,0.544
+,site z-scoring,0.547,0.518,0.473,0.361,0.077
+,ComBat,0.549,0.531,0.505,0.436,0.231
+,ComBat + covariates,0.558,0.550,0.557,0.566,0.478
+,PC removal,0.216,0.214,0.213,0.220,0.189
+,ComBat-GAM,0.559,0.552,0.562,0.582,0.682
+,"ComBat, no shrinkage",0.548,0.517,0.472,0.360,0.079
+,"ComBat + covariates, no shrinkage",0.558,0.546,0.558,0.570,0.485
+,"ComBat-GAM, no shrinkage",0.560,0.548,0.564,0.588,0.687
+"ADHD-200, site 5 (NYU)",none (the truth),0.484,0.488,0.493,0.490,0.487
+,site z-scoring,0.476,0.464,0.414,0.292,0.066
+,ComBat,0.479,0.469,0.419,0.298,0.078
+,ComBat + covariates,0.487,0.495,0.503,0.510,0.613
+,PC removal,0.132,0.120,0.129,0.127,0.132
+,ComBat-GAM,0.486,0.493,0.497,0.493,0.520
+,"ComBat, no shrinkage",0.476,0.463,0.408,0.282,0.062
+,"ComBat + covariates, no shrinkage",0.486,0.494,0.505,0.514,0.620
+,"ComBat-GAM, no shrinkage",0.485,0.492,0.497,0.494,0.519
+"HarMNqEEG, Switzerland",none (the truth),0.547,0.553,0.547,0.543,0.548
+,site z-scoring,0.539,0.526,0.459,0.323,0.084
+,ComBat,0.546,0.546,0.515,0.438,0.270
+,ComBat + covariates,0.550,0.557,0.550,0.546,0.568
+,PC removal,0.161,0.169,0.166,0.161,0.169
+,ComBat-GAM,0.550,0.557,0.549,0.540,0.510
+,"ComBat, no shrinkage",0.538,0.526,0.458,0.322,0.084
+,"ComBat + covariates, no shrinkage",0.550,0.558,0.549,0.546,0.583
+,"ComBat-GAM, no shrinkage",0.549,0.557,0.545,0.531,0.489
+"HarMNqEEG, Germany",none (the truth),0.640,0.640,0.639,0.648,0.643
+,site z-scoring,0.636,0.615,0.534,0.392,0.022
+,ComBat,0.640,0.635,0.609,0.551,0.329
+,ComBat + covariates,0.644,0.643,0.643,0.648,0.520
+,PC removal,0.394,0.397,0.397,0.401,0.397
+,ComBat-GAM,0.644,0.643,0.644,0.652,0.587
+,"ComBat, no shrinkage",0.637,0.615,0.533,0.390,0.022
+,"ComBat + covariates, no shrinkage",0.648,0.647,0.645,0.643,0.419
+,"ComBat-GAM, no shrinkage",0.648,0.648,0.649,0.653,0.573

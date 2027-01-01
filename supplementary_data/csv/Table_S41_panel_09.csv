@@ -1,0 +1,9 @@
+"(i) two scanners, age score: share of subsamples more than 0.2 from the best of the six",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+"inside the folds, covariates removed",six,0.14,0.24,0.14,0.05,0.05
+,seven,0.10,0.20,0.09,0.02,0.05
+,ComBat-GAM unshrunk,0.14,0.24,0.10,0.03,0.16
+,none shrunk,0.09,0.16,0.07,0.06,0.16
+"whole-data fit, covariates removed",six,0.08,0.12,0.04,0.01,0.24
+,seven,0.01,0.00,0.00,0.00,0.18
+,ComBat-GAM unshrunk,0.01,0.00,0.00,0.00,0.24
+,none shrunk,0.01,0.00,0.00,0.00,0.18

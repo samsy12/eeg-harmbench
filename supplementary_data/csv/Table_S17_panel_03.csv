@@ -1,0 +1,12 @@
+(c) Method selected,"ABIDE-I, three sites","ABIDE-I, two sites","EEG, three studies","EEG, two studies","placebo, NYU","placebo, Cuba90"
+none,0.00,0.00,0.00,0.00,0.00,0.00
+site z-scoring,0.81,0.78,0.83,0.28,0.72,0.87
+ComBat,0.01,0.01,0.03,0.03,0.00,0.00
+ComBat + covariates,0.00,0.00,0.00,0.00,0.00,0.00
+PC removal,0.00,0.03,0.00,0.55,0.00,0.00
+ComBat-GAM,0.00,0.00,0.00,0.00,0.00,0.00
+CovBat,0.17,0.18,0.14,0.15,0.28,0.13
+CovBat + covariates,0.00,0.00,0.00,0.00,0.00,0.00
+"ComBat, no shrinkage",0.00,0.00,0.00,0.00,0.00,0.00
+"ComBat + covariates, no shrinkage",0.01,0.00,0.00,0.00,0.00,0.00
+site regression + covariates,0.01,0.00,0.00,0.00,0.00,0.00

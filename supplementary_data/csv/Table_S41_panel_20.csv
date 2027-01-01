@@ -1,0 +1,13 @@
+"(t) two EEG studies: ties at the lowest score inside the folds, covariates removed",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+share of subsamples with a tie,six,0.00,0.00,0.00,0.00,0.01
+,seven,0.01,0.01,0.00,0.01,0.02
+,ComBat-GAM unshrunk,0.01,0.01,0.00,0.01,0.01
+,none shrunk,0.04,0.04,0.00,0.01,0.00
+"median regret, tied candidates averaged, mean of the features",six,0.594,0.631,0.625,0.012,0.150
+,seven,0.001,0.001,0.000,0.000,0.134
+,ComBat-GAM unshrunk,0.001,0.001,0.001,0.000,0.135
+,none shrunk,0.001,0.001,0.001,0.001,0.135
+"median regret, tied candidates averaged, age score",six,0.690,0.690,0.672,0.025,0.007
+,seven,0.006,0.003,0.004,0.005,0.006
+,ComBat-GAM unshrunk,0.006,0.003,0.004,0.006,0.006
+,none shrunk,0.007,0.003,0.004,0.006,0.005

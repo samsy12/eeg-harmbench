@@ -1,0 +1,15 @@
+(d) Site and outcome,"largest difference, Pearson",Spearman,subjects,with a readout equal to another's,whose rank changes when the readout is rebuilt
+"ABIDE-I, site code NYU: mean of features",1.6 × 10⁻¹⁶,2.1 × 10⁻⁶,167,0,0
+"ABIDE-I, site code NYU: age score",3.3 × 10⁻¹⁷,4.2 × 10⁻¹⁷,167,0,0
+"EEG, Cuba90: mean of features",3.5 × 10⁻¹⁷,2.3 × 10⁻¹⁷,190,0,0
+"EEG, Cuba90: age score",6.3 × 10⁻¹⁷,2.8 × 10⁻¹⁷,190,0,0
+"ABIDE-I, site code UM_1: mean of features",2.1 × 10⁻¹⁶,1.4 × 10⁻¹⁷,97,0,0
+"ABIDE-I, site code UM_1: age score",3.8 × 10⁻¹⁷,5.2 × 10⁻¹⁸,97,0,0
+"ADHD-200, site 5 (NYU): mean of features",1.4 × 10⁻¹⁶,4.6 × 10⁻⁵,247,0,0
+"ADHD-200, site 5 (NYU): age score",2.4 × 10⁻¹⁷,1.0 × 10⁻¹⁷,247,0,0
+"EEG, Switzerland: mean of features",9.5 × 10⁻¹⁷,4.0 × 10⁻¹⁸,204,0,0
+"EEG, Switzerland: age score",4.8 × 10⁻¹⁷,1.0 × 10⁻¹⁷,204,0,0
+"EEG, Germany: mean of features",7.5 × 10⁻¹⁷,6.9 × 10⁻¹⁸,200,0,0
+"EEG, Germany: age score",6.4 × 10⁻¹⁷,6.1 × 10⁻¹⁸,200,0,0
+"ABIDE-I, NYU, ages to 18.9 years: mean of features",2.0 × 10⁻¹⁶,1.0 × 10⁻¹⁷,125,0,0
+"ABIDE-I, NYU, ages to 18.9 years: age score",5.1 × 10⁻¹⁷,1.6 × 10⁻¹⁷,125,0,0

@@ -1,0 +1,9 @@
+(c) Design and outcome,criterion,λ,median regret as coded,with tied methods averaged
+"ABIDE-I, three sites: mean of features","whole-data fit, covariates removed, six",1.00,0.142,0.154
+"ABIDE-I, three sites: age score","whole-data fit, covariates removed, six",1.00,0.287,0.220
+"Placebo, one site code (NYU): mean of features","inside folds, six",0.50,0.064,0.052
+"Placebo, one site code (NYU): age score","inside folds, six",0.50,0.058,0.040
+"EEG, three studies: mean of features","whole-data fit, covariates removed, six",1.00,0.152,0.228
+"EEG, three studies: age score","whole-data fit, eleven candidates",0.00,0.038,0.027
+"Placebo, one EEG study (Cuba90): age score","inside folds, six",1.00,0.735,0.724
+"Placebo, one EEG study (Cuba90): age score","whole-data fit, eleven candidates",1.00,0.749,0.766

@@ -1,0 +1,13 @@
+"(e) three scanners: ties at the lowest score inside the folds, covariates removed",Candidate set,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+share of subsamples with a tie,six,0.16,0.10,0.01,0.02,0.05
+,seven,0.19,0.09,0.10,0.07,0.05
+,ComBat-GAM unshrunk,0.19,0.14,0.09,0.07,0.14
+,none shrunk,0.30,0.29,0.09,0.08,0.15
+"median regret, tied candidates averaged, mean of the features",six,0.009,0.013,0.008,0.009,0.043
+,seven,0.009,0.013,0.007,0.009,0.042
+,ComBat-GAM unshrunk,0.011,0.012,0.006,0.006,0.051
+,none shrunk,0.010,0.010,0.006,0.010,0.057
+"median regret, tied candidates averaged, age score",six,0.009,0.008,0.004,0.003,0.067
+,seven,0.009,0.008,0.004,0.003,0.067
+,ComBat-GAM unshrunk,0.010,0.011,0.008,0.011,0.100
+,none shrunk,0.012,0.013,0.009,0.013,0.100

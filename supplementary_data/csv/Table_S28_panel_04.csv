@@ -1,0 +1,9 @@
+"(d) Site and outcome, λ = 1",true correlation,whole-data fit,inside folds,"whole-data fit, covariates removed","inside folds, covariates removed",support-vector decoder,between-site share of variance
+"ABIDE-I, site code UM_1: mean of features (no age effect)",−0.235,+0.044 (−0.190),+0.062 (−0.277),−0.037 (0.179),−0.249 (1.096),+0.048 (−0.206),+0.044 (−0.190)
+"ABIDE-I, site code UM_1: age score",+0.541,+0.078 (0.144),+0.226 (0.418),+0.494 (0.962),+0.646 (1.177),+0.081 (0.155),+0.078 (0.141)
+"ADHD-200, site 5 (NYU): mean of features",−0.498,−0.088 (0.177),−0.065 (0.131),−0.517 (1.032),−0.517 (1.026),−0.088 (0.176),−0.088 (0.177)
+"ADHD-200, site 5 (NYU): age score",+0.486,+0.069 (0.137),+0.077 (0.159),+0.495 (1.009),+0.516 (1.019),+0.069 (0.137),+0.069 (0.137)
+"EEG, Switzerland: mean of features (no age effect)",−0.106,0.000 (0.008),+0.001 (0.010),+0.089 (−0.977),+0.136 (−1.213),0.000 (0.012),0.000 (0.008)
+"EEG, Switzerland: age score",+0.549,+0.081 (0.149),+0.100 (0.190),+0.493 (0.914),+0.504 (0.926),+0.083 (0.152),+0.081 (0.149)
+"EEG, Germany: mean of features (no age effect)",−0.179,+0.055 (−0.282),+0.055 (−0.288),+0.045 (−0.223),+0.017 (−0.089),+0.055 (−0.277),+0.055 (−0.282)
+"EEG, Germany: age score",+0.646,+0.021 (0.032),+0.027 (0.041),+0.511 (0.814),+0.597 (0.913),+0.027 (0.042),+0.021 (0.032)

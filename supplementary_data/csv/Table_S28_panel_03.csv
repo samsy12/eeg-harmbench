@@ -1,0 +1,25 @@
+(c) Site,criterion,selected at λ ≥ 0.75: none,site z-scoring,ComBat,ComBat + covariates,PC removal,ComBat-GAM
+"ABIDE-I, site code UM_1",whole-data fit,0.00,0.99,0.01,0.00,0.00,0.00
+,inside folds,0.00,0.13,0.77,0.06,0.00,0.04
+,"whole-data fit, covariates removed",0.05,0.10,0.02,0.07,0.10,0.65
+,"inside folds, covariates removed",0.01,0.00,0.00,0.03,0.10,0.86
+,support-vector decoder,0.00,0.93,0.07,0.01,0.00,0.00
+,between-site share of variance,0.00,1.00,0.00,0.00,0.00,0.00
+"ADHD-200, site 5 (NYU)",whole-data fit,0.00,0.99,0.01,0.00,0.00,0.00
+,inside folds,0.00,0.14,0.86,0.00,0.00,0.01
+,"whole-data fit, covariates removed",0.01,0.04,0.01,0.05,0.04,0.85
+,"inside folds, covariates removed",0.03,0.00,0.00,0.00,0.05,0.93
+,support-vector decoder,0.00,0.98,0.01,0.00,0.01,0.00
+,between-site share of variance,0.00,1.00,0.00,0.00,0.00,0.00
+"EEG, Switzerland",whole-data fit,0.00,1.00,0.00,0.00,0.00,0.00
+,inside folds,0.00,0.56,0.44,0.00,0.01,0.00
+,"whole-data fit, covariates removed",0.00,0.03,0.03,0.06,0.07,0.81
+,"inside folds, covariates removed",0.01,0.00,0.00,0.03,0.07,0.89
+,support-vector decoder,0.00,0.97,0.03,0.00,0.00,0.00
+,between-site share of variance,0.00,1.00,0.00,0.00,0.00,0.00
+"EEG, Germany",whole-data fit,0.00,1.00,0.00,0.00,0.00,0.00
+,inside folds,0.00,0.66,0.28,0.00,0.06,0.00
+,"whole-data fit, covariates removed",0.04,0.05,0.04,0.07,0.19,0.60
+,"inside folds, covariates removed",0.07,0.00,0.01,0.04,0.14,0.74
+,support-vector decoder,0.00,0.82,0.14,0.00,0.04,0.00
+,between-site share of variance,0.00,1.00,0.00,0.00,0.00,0.00

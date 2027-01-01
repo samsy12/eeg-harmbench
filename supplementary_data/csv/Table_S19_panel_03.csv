@@ -1,0 +1,5 @@
+(c) Criterion,assignments with regret above 0.2,of,site z-scoring selected,ComBat,PC removal,ComBat-GAM
+whole-data fit,227,227,0.73,0.27,0.00,0.00
+inside folds,227,227,0.51,0.39,0.10,0.00
+"whole-data fit, covariates removed",22,227,0.82,0.14,0.00,0.05
+"inside folds, covariates removed",39,227,0.15,0.21,0.62,0.03
