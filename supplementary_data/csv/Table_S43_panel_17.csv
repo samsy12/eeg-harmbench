@@ -1,0 +1,5 @@
+"(q) ComBat-GAM and the value set by the fold sizes, all levels",Value set by the fold sizes,"ComBat-GAM, no shrinkage: median difference (5th to 95th percentile)",ComBat-GAM,"ComBat + covariates, no shrinkage",PC removal
+three scanners,0.300,+0.050 (−0.034 to +0.150),+0.000,+0.083,+0.167
+two scanners,0.488,+0.036 (−0.063 to +0.126),+0.012,+0.027,+0.081
+three EEG studies,0.325,+0.029 (−0.042 to +0.108),+0.008,+0.108,+0.146
+two EEG studies,0.488,+0.025 (−0.075 to +0.101),+0.201,+0.124,+0.098

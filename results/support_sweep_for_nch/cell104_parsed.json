@@ -1,0 +1,31 @@
+{
+ "truth": -0.569,
+ "rules": {
+  "V0": "True",
+  "Vc": "True",
+  "V1": "False",
+  "V2": "True",
+  "P1": "not judged",
+  "P2": "not judged",
+  "P3": "not judged"
+ },
+ "versions": "{'python': '3.13.18', 'numpy': '2.4.6', 'scipy': '1.16.3', 'pandas': '2.2.3', 'sklearn': '1.6.1', 'mne': '1.13.2', 'fooof': '1.1.0', 'requests': '2.34.2'}",
+ "plan": "site 1: 142, site 2: 273, site 4: 155, together 570 (of 1215); 11 settings with 5 jitters -> 3780 simulations",
+ "download": "fetched 810 files (11.86 GB) in 8.0 min; already there with the server's size: 0; FAILED: 0 []",
+ "simulation": "first pass: 405 recordings in 23.3 min (0.37 s of wall time per simulation); could not be read: 0; simulations that failed: 0",
+ "Vc": "Vc: this cell's analysis on the saved table against Cell 102b's output: no correction -0.683 (-0.683); NCH, three controls -0.582 (-0.582); noise floor alone -0.583 (-0.583); support ratio of the noise floor 3.342 (3.34); contrast error of the exponents, three controls 0.222 (0.22); the same, noise floor alone 0.236 (0.24) -> Vc True",
+ "V2": "V2: the paper's setting simulated again against the saved table: the three medians differ by 0.0000, 0.0000, 0.0000 (limit 0.02); the noise floor's support ratio 3.249 against 3.249 on the same 570 saved rows (limit of the difference 0.15); rows missing 0.0% -> V2 True",
+ "V1": [
+  "V1: the paper's setting simulated again, 570 recording-sites of 570 planned, against the saved rows (absolute differences; limit 1e-6, for the fitted exponents and offsets 1e-4):",
+  "band power        largest 1.24e-14; median 0; 99th percentile 1.78e-15; values above 1e-06: 0 of 54150",
+  "exponent          largest 0.000376; median 6.03e-10; 99th percentile 1.61e-08; values above 0.0001: 2 of 10830",
+  "offset            largest 0.000319; median 7.55e-10; 99th percentile 2.05e-08; values above 0.0001: 2 of 10830",
+  "alpha frequency   largest 0; median 0; 99th percentile 0; values above 1e-06: 0 of 570",
+  "gated controls    largest 1.33e-15; median 4.77e-18; 99th percentile 8.88e-16; values above 1e-06: 0 of 1710",
+  "other controls    largest 1.02e-06; median 1.11e-16; 99th percentile 5.48e-08; values above 1e-06: 1 of 2850   (not part of V1)",
+  "drawn parameters  largest 1.78e-15; median 0; 99th percentile 4.44e-16; values above 1e-06: 0 of 2850   (not part of V1)",
+  "number of clean epochs equal in 570 of 570 rows",
+  "-> V1 (all planned rows there and within the limits): False; rows outside a limit: 2"
+ ],
+ "rows_E": "3780 simulated rows of 405 recordings; sampling rates: {250.0: 401, 100.0: 4}; length in s: median 476, shortest 404; recordings at another rate: ['sub-010276_EC', 'sub-010276_EO', 'sub-010277_EC', 'sub-010277_EO']"
+}

@@ -1,0 +1,10 @@
+"(b) three scanners: accuracy, whole-data fit",λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+none,0.876,0.849,0.758,0.519,0.088
+site z-scoring,0.080,0.104,0.133,0.142,0.061
+ComBat,0.135,0.160,0.179,0.165,0.064
+ComBat + covariates,0.102,0.104,0.104,0.092,0.063
+PC removal,0.209,0.241,0.238,0.201,0.073
+ComBat-GAM,0.065,0.073,0.066,0.055,0.052
+"ComBat, no shrinkage",0.080,0.104,0.133,0.142,0.061
+"ComBat + covariates, no shrinkage",0.060,0.069,0.075,0.084,0.062
+"ComBat-GAM, no shrinkage",0.040,0.041,0.040,0.045,0.049

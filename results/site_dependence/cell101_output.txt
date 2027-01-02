@@ -1,0 +1,210 @@
+
+======================== A  the files: one copy each from the Drive to the runtime's disk, with a time limit ========================
+abide: copied features/abide/abide_thickness.csv in 5 s
+    abide_thickness.csv: 0.54 MB, md5 674b39cc4dc29763b7a61ee2525cee26
+adhd: copied features/adhd200/adhd200_thickness.csv in 0 s
+    adhd200_thickness.csv: 0.28 MB, md5 c2dbdb205b05485b97e7c52dcafb4e89
+eeg_npz: copied data/harmnqeeg/cache_logpower_v1.npz in 1 s
+    cache_logpower_v1.npz: 27.07 MB, md5 0df6c9102948059ff32935bd36d42535
+eeg_meta: copied data/harmnqeeg/cache_logpower_v1_meta.csv in 0 s
+    cache_logpower_v1_meta.csv: 0.20 MB, md5 ed881cf0452f0072c719f9afd3cff804
+eeg_oof: copied data/harmnqeeg/harmnqeeg_h1_oof_predictions.csv in 0 s
+    harmnqeeg_h1_oof_predictions.csv: 0.13 MB, md5 0abcc981f4de509aa7fc5d8eb7860c02
+v3: copied features/lemon_sim_v3/features_sim_v3.csv in 0 s
+    features_sim_v3.csv: 5.79 MB, md5 aa27b94a8dcb4d1ae84816addf212898
+v1: copied features/lemon_sim/features_sim.csv in 2 s
+    features_sim.csv: 5.36 MB, md5 13b5a9b8b6ad1318bbfef36d2350b1e5
+iqm: copied release/eeg-harmbench/results/abide_iqm_gate.csv in 3 s
+    abide_iqm_gate.csv: 0.00 MB, md5 6ae48e3e159d1621a20670a14833bb26
+tier2: copied release/eeg-harmbench/results/tier2_results.csv in 0 s
+    tier2_results.csv: 0.00 MB, md5 64771e74564e9f171ca77cf1d274b298
+csu: copied release/eeg-harmbench/results/csu_features.csv in 0 s
+    csu_features.csv: 0.03 MB, md5 2774769e8f4e69f878a491d493cf8f1c
+[37 s]
+
+======================== B  the three resources and their pooled models; rule V (the sample and the model are the paper's) ========================
+
+ABIDE-I: 1035 rows, 8 dropped for missing values -> 1027 subjects; 68 regional columns (first: thk_lh_bankssts); age column AGE_AT_SCAN; site column SITE_ID; sex column SEX; diagnosis column DX_GROUP
+  1027 subjects, 20 sites; age 6.5 to 64.0; mean ages of the sites 10.0 to 34.4
+  pooled model: R2 at fold seed 0 0.593 (kept output: 0.593); mean over the 20 fold assignments 0.597 (kept output: 0.597); mean absolute error at seed 0 3.68 years; R2 of the prediction averaged over the 20 assignments 0.603
+  RULE V, ABIDE-I: the sample is the paper's (1027 subjects, 20 sites) and the pooled R2 of seed 0 is within 0.01 of the kept output: True
+
+ADHD-200: 536 rows, 0 dropped for missing values -> 536 subjects; 68 regional columns (first: thk_lh_bankssts); age column age; site column site; sex column Gender; diagnosis column DX
+  536 subjects, 7 sites; age 7.2 to 26.3; mean ages of the sites 8.8 to 17.6
+  pooled model: R2 at fold seed 0 0.633 (kept output: 0.633); mean over the 20 fold assignments 0.627 (kept output: 0.627); mean absolute error at seed 0 1.65 years; R2 of the prediction averaged over the 20 assignments 0.638
+  RULE V, ADHD-200: the sample is the paper's (536 subjects, 7 sites) and the pooled R2 of seed 0 is within 0.01 of the kept output: True
+
+HarMNqEEG: 1966 files -> 1949 with an age -> 1949 with finite features; 882 features on 18 channels; channels dropped [('Cz', 'Russia', 1.0)]
+  1949 subjects, 14 sites; age 5.2 to 97.0; mean ages of the sites 12.6 to 59.8
+  pooled model: R2 at fold seed 0 0.686 (kept output: 0.686); mean over the 20 fold assignments 0.696; mean absolute error at seed 0 8.59 years; R2 of the prediction averaged over the 20 assignments 0.704
+  beside the predictions that Cell 82 saved (seed 0): 1949 of 1949 subjects found there; largest difference of the prediction 3.89e-11 years, of the age 0.00e+00
+  RULE V, HarMNqEEG: the sample is the paper's (1949 subjects, 14 sites) and the pooled R2 of seed 0 is within 0.01 of the kept output: True
+[11 s]
+
+======================== C  THE MEASURE: at fixed age, sex and diagnosis, do the predictions follow the site's mean age? rules C and P ========================
+
+ABIDE-I
+  sex: categories and their numbers {'1': 870, '2': 157}; with a column of their own: ['2'] (all others are counted with the most frequent)
+  diagnosis: categories and their numbers {'2': 528, '1': 499}; with a column of their own: ['1'] (all others are counted with the most frequent)
+  knots of the spline of age at [8.57, 11.99, 14.57, 19.0, 33.0]; covariate columns 6
+  blocks for the exchange: 101 of 10 to 17 subjects; ages inside a block span a median of 0.45 years (largest 26.3); distinct ages: 654 among 1027 subjects
+  RULE C, ABIDE-I: the predictor given only the site gives a slope of 1.017 (must lie in 0.9 to 1.1): True
+  THE MEASURE: +0.265 years of predicted age per year of the site's mean age; interval [+0.113, +0.402] (2000 of 2000 resamples of the sites gave a number)
+  its null (site labels exchanged within blocks, 2000 times): mean +0.039, SD 0.030; the slope of the offsets less their mean under that exchange: +0.227
+  exchange within blocks: p = 0.0005; exchange over sites (10,000 orders): p = 0.0005
+  in years: the sites' mean ages span 24.4 years, so at fixed age, sex and diagnosis the predictions at the oldest and the youngest site differ by +6.46 years by this measure
+  RULE P, ABIDE-I: PULLED TOWARD THE SITE'S MEAN AGE
+
+ADHD-200
+  sex: categories and their numbers {'1.0': 307, '0.0': 228, 'not given': 1}; with a column of their own: ['0.0'] (all others are counted with the most frequent)
+  diagnosis: categories and their numbers {'0': 287, '1': 148, '3': 68, 'pending': 26, '2': 7}; with a column of their own: ['1', '3'] (all others are counted with the most frequent)
+  knots of the spline of age at [7.72, 9.42, 11.26, 13.96, 18.48]; covariate columns 7
+  blocks for the exchange: 51 of 10 to 19 subjects; ages inside a block span a median of 0.73 years (largest 8.1); distinct ages: 406 among 536 subjects
+  RULE C, ADHD-200: the predictor given only the site gives a slope of 1.015 (must lie in 0.9 to 1.1): True
+  THE MEASURE: +0.186 years of predicted age per year of the site's mean age; interval [-0.077, +0.285] (1993 of 2000 resamples of the sites gave a number)
+  its null (site labels exchanged within blocks, 2000 times): mean +0.033, SD 0.041; the slope of the offsets less their mean under that exchange: +0.152
+  exchange within blocks: p = 0.0005; exchange over sites (every order): p = 0.0302
+  in years: the sites' mean ages span 8.8 years, so at fixed age, sex and diagnosis the predictions at the oldest and the youngest site differ by +1.63 years by this measure
+  RULE P, ADHD-200: NOT FOUND (the interval includes zero)
+
+HarMNqEEG
+  sex: categories and their numbers {'M': 926, 'F': 887, 'U': 134, 'not given': 2}; with a column of their own: ['F'] (all others are counted with the most frequent)
+  diagnosis: the table has no such column; not among the covariates
+  knots of the spline of age at [7.99, 18.0, 22.0, 30.1, 72.99]; covariate columns 5
+  blocks for the exchange: 194 of 10 to 17 subjects; ages inside a block span a median of 0.41 years (largest 19.0); distinct ages: 964 among 1949 subjects
+  RULE C, HarMNqEEG: the predictor given only the site gives a slope of 1.005 (must lie in 0.9 to 1.1): True
+  THE MEASURE: +0.139 years of predicted age per year of the site's mean age; interval [-0.089, +0.415] (2000 of 2000 resamples of the sites gave a number)
+  its null (site labels exchanged within blocks, 2000 times): mean +0.059, SD 0.018; the slope of the offsets less their mean under that exchange: +0.080
+  exchange within blocks: p = 0.0005; exchange over sites (10,000 orders): p = 0.2780
+  in years: the sites' mean ages span 47.1 years, so at fixed age, sex and diagnosis the predictions at the oldest and the youngest site differ by +6.57 years by this measure
+  RULE P, HarMNqEEG: NOT FOUND (the interval includes zero)
+[5 s]
+
+======================== D  without a verdict: the site left out of training; matched pairs; other knots; single fold assignments; site by site ========================
+
+ABIDE-I
+  each site left out of the training of its own predictions: R2 of these predictions 0.460
+      the measure with the site left out: +0.175 [-0.061, +0.376]; its null (sites exchanged within blocks BEFORE training, 100 times): mean +0.017, SD 0.033; exchange within blocks p = 0.010
+      with the site in training (section C): +0.265 [+0.113, +0.402], null mean +0.039
+      in training less left out: +0.090 [-0.019, +0.200] (the same resamples of the sites for both); each less the mean of its own null: +0.068
+  matched pairs (two sites, same categories, ages within 1.0 year): 17883 pairs holding 1005 of 1027 subjects; slope +0.191 [+0.043, +0.338]; with the site left out +0.084 [-0.208, +0.364]
+  other splines of age (the measure, the mean of its null): a straight line in age: +0.328, +0.119; 3 knots: +0.286, +0.067; 4 knots: +0.262, +0.037; 7 knots: +0.262, +0.036; the 5 knots of the rule: +0.265, +0.039
+  each of the 20 fold assignments alone: +0.254 to +0.277, median +0.265; the interval of the regression over sites itself (t, 18 degrees of freedom): [+0.148, +0.382]
+  for scale: within sites the prediction rises by 0.465 years per year of age; between sites the mean prediction rises by 0.790 years per year of the site's mean age
+  site by site, in the order of the mean ages (offsets in years, centred on their weighted mean; 'less null': less the offset the same site gets under the exchange within blocks):
+        site   n  mean_age  sd_age  offset  offset_less_null  offset_site_left_out
+    STANFORD  38    10.003   1.583  -4.388            -3.780                -7.914
+         KKI  48    10.014   1.259  -0.410            -0.130                 0.291
+        OHSU  26    10.709   1.757   0.134            -0.016                 0.379
+      UCLA_2  25    12.538   1.501  -1.685            -1.530                -1.852
+        YALE  56    12.714   2.851   1.399             1.470                 7.037
+      UCLA_1  72    13.193   2.385  -1.196            -0.954                -0.897
+        UM_1 100    13.394   2.923  -0.371            -0.308                 1.183
+    LEUVEN_2  34    14.088   1.358  -1.322            -1.307                -1.211
+        SDSU  36    14.413   1.813   0.578             0.354                 1.033
+         NYU 175    15.261   6.549  -1.368            -1.267                -2.767
+        UM_2  34    16.015   3.307  -0.650            -0.173                -0.355
+        OLIN  34    16.588   3.414  -1.364            -1.573                -1.583
+     TRINITY  47    16.956   3.432   0.211             0.104                 0.630
+        PITT  56    18.942   6.872   1.443             1.014                 1.594
+    LEUVEN_1  29    22.586   3.489   0.985             1.075                 0.914
+         USM  71    22.695   8.286   1.292             1.176                 0.667
+     MAX_MUN  52    25.308  11.769   0.266             0.204                -0.635
+         CMU  27    26.593   5.579   2.151             2.154                 1.904
+     CALTECH  37    27.722  10.304   1.775             1.721                -0.020
+         SBL  30    34.367   8.456   8.446             6.992                 7.305
+
+ADHD-200
+  each site left out of the training of its own predictions: R2 of these predictions 0.390
+      the measure with the site left out: +0.052 [-0.334, +0.196]; its null (sites exchanged within blocks BEFORE training, 100 times): mean -0.057, SD 0.045; exchange within blocks p = 0.030
+      with the site in training (section C): +0.186 [-0.077, +0.285], null mean +0.033
+      in training less left out: +0.134 [-0.069, +0.378] (the same resamples of the sites for both); each less the mean of its own null: +0.043
+  matched pairs (two sites, same categories, ages within 1.0 year): 3853 pairs holding 509 of 536 subjects; slope +0.185 [-0.009, +0.349]; with the site left out +0.041 [-0.288, +0.236]
+  other splines of age (the measure, the mean of its null): a straight line in age: +0.149, +0.018; 3 knots: +0.180, +0.036; 4 knots: +0.184, +0.032; 7 knots: +0.184, +0.027; the 5 knots of the rule: +0.186, +0.033
+  each of the 20 fold assignments alone: +0.167 to +0.213, median +0.184; the interval of the regression over sites itself (t, 5 degrees of freedom): [+0.006, +0.366]
+  for scale: within sites the prediction rises by 0.598 years per year of age; between sites the mean prediction rises by 0.755 years per year of the site's mean age
+  site by site, in the order of the mean ages (offsets in years, centred on their weighted mean; 'less null': less the offset the same site gets under the exchange within blocks):
+    site   n  mean_age  sd_age  offset  offset_less_null  offset_site_left_out
+       6  38     8.816   1.131  -0.358            -0.337                -0.568
+       3  83    10.243   1.338  -0.208            -0.318                 0.839
+       1  38    11.094   1.672   0.720             0.625                 1.302
+       5 259    11.446   2.927  -0.298            -0.185                -0.509
+       2  26    14.537   2.487  -0.362            -0.198                -0.178
+       7  38    14.733   2.943   0.319             0.195                 0.284
+       4  54    17.608   3.235   1.444             1.132                 0.523
+
+HarMNqEEG
+  each site left out of the training of its own predictions: R2 of these predictions 0.492
+      the measure with the site left out: -0.084 [-0.261, +0.620]; its null (sites exchanged within blocks BEFORE training, 100 times): mean +0.004, SD 0.023; exchange within blocks p = 0.010
+      with the site in training (section C): +0.139 [-0.089, +0.415], null mean +0.059
+      in training less left out: +0.224 [-0.238, +0.313] (the same resamples of the sites for both); each less the mean of its own null: +0.168
+  matched pairs (two sites, same categories, ages within 1.0 year): 41832 pairs holding 1925 of 1949 subjects; slope +0.214 [-0.016, +0.499]; with the site left out +0.011 [-0.280, +0.725]
+  other splines of age (the measure, the mean of its null): a straight line in age: +0.181, +0.100; 3 knots: +0.172, +0.094; 4 knots: +0.149, +0.075; 7 knots: +0.130, +0.057; the 5 knots of the rule: +0.139, +0.059
+  each of the 20 fold assignments alone: +0.132 to +0.148, median +0.139; the interval of the regression over sites itself (t, 12 degrees of freedom): [+0.016, +0.263]
+  for scale: within sites the prediction rises by 0.639 years per year of age; between sites the mean prediction rises by 0.818 years per year of the site's mean age
+  site by site, in the order of the mean ages (offsets in years, centred on their weighted mean; 'less null': less the offset the same site gets under the exchange within blocks):
+           site   n  mean_age  sd_age  offset  offset_less_null  offset_site_left_out
+           Bern  46    12.616   1.501   3.611             3.636                 5.573
+       Barbados  70    13.177  12.984   3.353             3.208                 6.934
+        NewYork 376    16.369  12.391  -0.916            -0.656                 0.994
+      Chongqing 256    20.047   1.641  -4.463            -2.358                -3.488
+        Chengdu  40    23.950   1.627   0.083             1.344                 3.503
+         Russia 299    25.498  10.514  -2.837            -1.294                -5.623
+       Cuba2003  55    28.153  11.180   0.541            -0.141                 2.477
+       Cuba2004  14    28.508   4.359  -5.845            -5.407                -5.117
+         Cuba90 198    30.866  23.159   1.936             1.340                 2.269
+          CHBMP 133    31.357   9.232  -0.789            -1.117                 1.391
+       Malaysia  28    32.214  12.718  -0.902             0.169                 0.442
+       Colombia  21    33.143   6.819  -5.296            -4.420                -5.240
+        Germany 203    38.953  20.079   4.955             0.531                11.289
+    Switzerland 210    59.759  22.899   3.978             3.518                -7.497
+[142 s]
+
+======================== E  Fig. 5 drawn again (the lines of Cell 67b with the six changes listed in the header) ========================
+drawn: fig5_preconditions.png. The numbers drawn (also in fig5_values_drawn.csv):
+  panel           item  gate  support_ratio
+      A      nc_line50 0.043            NaN
+      A      nc_line60 0.026            NaN
+      A    nc_hf_floor 0.049            NaN
+      A     nc_rolloff 0.109            NaN
+      A nc_ap_resid_hf 0.403            NaN
+      A    nc_lf_slope 0.286            NaN
+      A  nc_max_chcorr 0.556            NaN
+      B     Line 60 Hz 0.034          0.710
+      B    Noise floor 0.293          4.990
+      C       anat_cnr 0.066          6.995
+      C       anat_efc 0.059         15.881
+      C      anat_fber 0.115          6.455
+      C      anat_fwhm 0.235          8.810
+      C       anat_qi1 0.153          7.010
+      C       anat_snr 0.056         12.340
+  panel A, controls below 0.10: ['nc_line50', 'nc_line60', 'nc_hf_floor']; panel C, support ratios 6.5 to 15.9 (the text: 6.5 to 16; every one above the limit of 2: True)
+  panel B's four numbers are typed, as in Cell 67b: gate 0.034 and 0.293, support ratio 0.71 and 4.99 (Cells 52 and 53; found again from the raw files by Cell 98, rule R3)
+[1 s]
+
+======================== F  Supplementary Fig. 1 drawn again (the lines of Cell 56 with the three changes listed in the header); rule F ========================
+  check of the fast computation against the lines of Cell 22 on one design: differences 0.0e+00, 1.4e-17
+the ten matched designs (eyes open, 12 participants, the 41 features; medians over 300 samples), computed now beside the kept output of Cell 98b:
+         subject  device  subject, kept  device, kept
+  sites                                              
+  0-1-2    0.883   0.089          0.883         0.089
+  0-1-3    0.933   0.024          0.933         0.024
+  0-1-4    0.901   0.069          0.901         0.069
+  0-2-3    0.877   0.086          0.877         0.086
+  0-2-4    0.838   0.132          0.838         0.132
+  0-3-4    0.873   0.089          0.873         0.089
+  1-2-3    0.857   0.103          0.857         0.103
+  1-2-4    0.811   0.158          0.811         0.158
+  1-3-4    0.863   0.100          0.863         0.100
+  2-3-4    0.809   0.166          0.809         0.166
+RULE F, the ten pairs equal the kept output to the third decimal: True   (largest difference 0.0004)
+drawn: figS1_three_system.png. Panel C: real 0.71 and 0.11 (typed, as in Cell 56; Cell 22's output); simulated, ten designs: subject 0.809 to 0.933, device 0.024 to 0.166 (the text: 0.81-0.93 and 0.02-0.17); Melnik et al. 2017: 0.32 and 0.09 (typed)
+[7 s]
+
+======================== G  the environment of this runtime, and what was decided ========================
+versions: {'python': '3.13.18', 'numpy': '2.4.6', 'scipy': '1.16.3', 'pandas': '2.2.3'}
+ABIDE-I: V True | C True | P PULLED TOWARD THE SITE'S MEAN AGE
+ADHD-200: V True | C True | P NOT FOUND (the interval includes zero)
+HarMNqEEG: V True | C True | P NOT FOUND (the interval includes zero)
+F (the ten designs of Supplementary Fig. 1C): True
+[0 s]

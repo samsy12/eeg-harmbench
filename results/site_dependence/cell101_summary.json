@@ -1,0 +1,501 @@
+{
+ "cell": "101 v1",
+ "started": "2026-11-30 17:36:31",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3"
+ },
+ "fixed": {
+  "ALPHA": 10.0,
+  "KFOLD": 5,
+  "N_SEEDS": 20,
+  "N_BOOT": 2000,
+  "N_PERM": 2000,
+  "N_PERM_LEFT_OUT": 100,
+  "BLOCK": 10,
+  "CALIPER": 1.0,
+  "KNOT_PCT": [
+   5,
+   27.5,
+   50,
+   72.5,
+   95
+  ],
+  "MIN_CAT": 10,
+  "V_TOL": 0.01,
+  "C_RANGE": [
+   0.9,
+   1.1
+  ],
+  "P_LIMIT": 0.05,
+  "F_TOL": 0.0005
+ },
+ "files": {
+  "abide": {
+   "name": "abide_thickness.csv",
+   "bytes": 543335,
+   "md5": "674b39cc4dc29763b7a61ee2525cee26"
+  },
+  "adhd": {
+   "name": "adhd200_thickness.csv",
+   "bytes": 275328,
+   "md5": "c2dbdb205b05485b97e7c52dcafb4e89"
+  },
+  "eeg_npz": {
+   "name": "cache_logpower_v1.npz",
+   "bytes": 27073602,
+   "md5": "0df6c9102948059ff32935bd36d42535"
+  },
+  "eeg_meta": {
+   "name": "cache_logpower_v1_meta.csv",
+   "bytes": 201466,
+   "md5": "ed881cf0452f0072c719f9afd3cff804"
+  },
+  "eeg_oof": {
+   "name": "harmnqeeg_h1_oof_predictions.csv",
+   "bytes": 129322,
+   "md5": "0abcc981f4de509aa7fc5d8eb7860c02"
+  },
+  "v3": {
+   "name": "features_sim_v3.csv",
+   "bytes": 5793175,
+   "md5": "aa27b94a8dcb4d1ae84816addf212898"
+  },
+  "v1": {
+   "name": "features_sim.csv",
+   "bytes": 5359149,
+   "md5": "13b5a9b8b6ad1318bbfef36d2350b1e5"
+  },
+  "iqm": {
+   "name": "abide_iqm_gate.csv",
+   "bytes": 731,
+   "md5": "6ae48e3e159d1621a20670a14833bb26"
+  },
+  "tier2": {
+   "name": "tier2_results.csv",
+   "bytes": 465,
+   "md5": "64771e74564e9f171ca77cf1d274b298"
+  },
+  "csu": {
+   "name": "csu_features.csv",
+   "bytes": 33508,
+   "md5": "2774769e8f4e69f878a491d493cf8f1c"
+  }
+ },
+ "resources": {
+  "ABIDE-I": {
+   "n": 1027,
+   "sites": 20,
+   "r2_seed0": 0.5931596006240603,
+   "r2_mean": 0.5974791415313951,
+   "r2_of_mean_prediction": 0.6031161947967142,
+   "mae_seed0": 3.6759152082755393,
+   "V": true
+  },
+  "ADHD-200": {
+   "n": 536,
+   "sites": 7,
+   "r2_seed0": 0.6328544311603386,
+   "r2_mean": 0.6268188309662749,
+   "r2_of_mean_prediction": 0.6375804807311389,
+   "mae_seed0": 1.6533673848415775,
+   "V": true
+  },
+  "HarMNqEEG": {
+   "n": 1949,
+   "sites": 14,
+   "r2_seed0": 0.6856294129281293,
+   "r2_mean": 0.6959558655563766,
+   "r2_of_mean_prediction": 0.7035115385582519,
+   "mae_seed0": 8.586503623084234,
+   "V": true
+  }
+ },
+ "measure": {
+  "ABIDE-I": {
+   "theta": 0.26507130963316294,
+   "lo": 0.11254150494561692,
+   "hi": 0.4017531208220824,
+   "null_mean": 0.03895832603526981,
+   "null_sd": 0.03034748991412076,
+   "slope_of_offsets_less_null": 0.22680560319911253,
+   "p_blocks": 0.0004997501249375312,
+   "p_sites": 0.0004999500049995,
+   "site_only_slope": 1.017098034820665,
+   "C": true,
+   "V": true,
+   "verdict": "PULLED TOWARD THE SITE'S MEAN AGE",
+   "span_of_site_mean_ages": 24.363637719298247,
+   "knots": [
+    8.566,
+    11.9915,
+    14.57,
+    19.0,
+    33.0
+   ],
+   "covariate_columns": 6,
+   "left_out": [],
+   "blocks": 101,
+   "resamples_finite": 2000
+  },
+  "ADHD-200": {
+   "theta": 0.18559610510418237,
+   "lo": -0.07657846545148254,
+   "hi": 0.2845215045293083,
+   "null_mean": 0.03322723287201767,
+   "null_sd": 0.040507869492214486,
+   "slope_of_offsets_less_null": 0.15245298027914406,
+   "p_blocks": 0.0004997501249375312,
+   "p_sites": 0.03015873015873016,
+   "site_only_slope": 1.0145481307950488,
+   "C": true,
+   "V": true,
+   "verdict": "NOT FOUND (the interval includes zero)",
+   "span_of_site_mean_ages": 8.79280701754386,
+   "knots": [
+    7.725,
+    9.42125,
+    11.265,
+    13.963750000000001,
+    18.4825
+   ],
+   "covariate_columns": 7,
+   "left_out": [],
+   "blocks": 51,
+   "resamples_finite": 1993
+  },
+  "HarMNqEEG": {
+   "theta": 0.13930235753852133,
+   "lo": -0.08861362066438423,
+   "hi": 0.4147805257456341,
+   "null_mean": 0.059090114257658616,
+   "null_sd": 0.0183786692950179,
+   "slope_of_offsets_less_null": 0.08021939177505151,
+   "p_blocks": 0.0004997501249375312,
+   "p_sites": 0.277972202779722,
+   "site_only_slope": 1.0049825793550373,
+   "C": true,
+   "V": true,
+   "verdict": "NOT FOUND (the interval includes zero)",
+   "span_of_site_mean_ages": 47.142539888020195,
+   "knots": [
+    7.992,
+    18.0,
+    22.0,
+    30.096999999999987,
+    72.99425051334703
+   ],
+   "covariate_columns": 5,
+   "left_out": [],
+   "blocks": 194,
+   "resamples_finite": 2000
+  }
+ },
+ "without_verdict": {
+  "ABIDE-I": {
+   "left_out": {
+    "r2": 0.46000613843067284,
+    "theta": 0.17542688597127098,
+    "lo": -0.0609025533856558,
+    "hi": 0.3764029085311823,
+    "null_mean": 0.017144493641856672,
+    "null_sd": 0.033422385883876235,
+    "p_blocks": 0.009900990099009901,
+    "in_training_less_left_out": 0.08964442366189196,
+    "difference_lo": -0.018661457638103274,
+    "difference_hi": 0.20011523785866056,
+    "in_training_less_left_out_each_less_its_null": 0.06783059126847882
+   },
+   "pairs": {
+    "pairs": 17883,
+    "subjects_in_a_pair": 1005,
+    "theta": 0.19085282162989278,
+    "lo": 0.04269096196197377,
+    "hi": 0.33802606157365017,
+    "theta_left_out": 0.0839595899809175,
+    "lo_left_out": -0.20804248431731504,
+    "hi_left_out": 0.3643886032574273
+   },
+   "knots": {
+    "a straight line in age": {
+     "theta": 0.3280109282390045,
+     "null_mean": 0.11855868514542019
+    },
+    "3 knots": {
+     "theta": 0.2862590495547868,
+     "null_mean": 0.06686379465770932
+    },
+    "4 knots": {
+     "theta": 0.2620816137618538,
+     "null_mean": 0.036973592626535746
+    },
+    "7 knots": {
+     "theta": 0.26226005774625344,
+     "null_mean": 0.03620809981127568
+    }
+   },
+   "single_assignments": {
+    "lowest": 0.2542368583990711,
+    "median": 0.26484066339913337,
+    "highest": 0.27748954305143947
+   },
+   "t_interval": [
+    0.14792328414833406,
+    0.38221933511799183
+   ],
+   "slopes": {
+    "within": 0.465005447930005,
+    "between": 0.7897200052422497
+   }
+  },
+  "ADHD-200": {
+   "left_out": {
+    "r2": 0.38954446153825606,
+    "theta": 0.051967601642351355,
+    "lo": -0.3341229957119881,
+    "hi": 0.196428523734868,
+    "null_mean": -0.05693593297986566,
+    "null_sd": 0.04546408789616616,
+    "p_blocks": 0.0297029702970297,
+    "in_training_less_left_out": 0.13362850346183103,
+    "difference_lo": -0.06948500251732273,
+    "difference_hi": 0.3784094519368442,
+    "in_training_less_left_out_each_less_its_null": 0.04346533760994767
+   },
+   "pairs": {
+    "pairs": 3853,
+    "subjects_in_a_pair": 509,
+    "theta": 0.18486875929464808,
+    "lo": -0.009218959728239141,
+    "hi": 0.3489369662513487,
+    "theta_left_out": 0.040653289750436576,
+    "lo_left_out": -0.28838541203612456,
+    "hi_left_out": 0.23631145997868874
+   },
+   "knots": {
+    "a straight line in age": {
+     "theta": 0.1493426856975523,
+     "null_mean": 0.01793622788064004
+    },
+    "3 knots": {
+     "theta": 0.18028553343644724,
+     "null_mean": 0.03617654562335943
+    },
+    "4 knots": {
+     "theta": 0.18370155914681952,
+     "null_mean": 0.03219744546453343
+    },
+    "7 knots": {
+     "theta": 0.1840024442487987,
+     "null_mean": 0.027210935193141515
+    }
+   },
+   "single_assignments": {
+    "lowest": 0.1668001358553181,
+    "median": 0.1842499205998433,
+    "highest": 0.21304065778501943
+   },
+   "t_interval": [
+    0.005578319272804527,
+    0.3656138909355602
+   ],
+   "slopes": {
+    "within": 0.5983750579194954,
+    "between": 0.7550323416575456
+   }
+  },
+  "HarMNqEEG": {
+   "left_out": {
+    "r2": 0.49233429261818906,
+    "theta": -0.08422275768075327,
+    "lo": -0.26120725792088645,
+    "hi": 0.6203140040581251,
+    "null_mean": 0.003693284055219734,
+    "null_sd": 0.022851935548483974,
+    "p_blocks": 0.009900990099009901,
+    "in_training_less_left_out": 0.2235251152192746,
+    "difference_lo": -0.23764430191519464,
+    "difference_hi": 0.3127394852099781,
+    "in_training_less_left_out_each_less_its_null": 0.16812828501683572
+   },
+   "pairs": {
+    "pairs": 41832,
+    "subjects_in_a_pair": 1925,
+    "theta": 0.21447156414188795,
+    "lo": -0.016429546744746046,
+    "hi": 0.49861902198340974,
+    "theta_left_out": 0.010926898909408346,
+    "lo_left_out": -0.2801693638545914,
+    "hi_left_out": 0.7254729443009789
+   },
+   "knots": {
+    "a straight line in age": {
+     "theta": 0.18123070888265466,
+     "null_mean": 0.09951775562081773
+    },
+    "3 knots": {
+     "theta": 0.17244708565411773,
+     "null_mean": 0.0937526579597272
+    },
+    "4 knots": {
+     "theta": 0.14853482760699072,
+     "null_mean": 0.07514846479979646
+    },
+    "7 knots": {
+     "theta": 0.12964992099333617,
+     "null_mean": 0.05748769664018359
+    }
+   },
+   "single_assignments": {
+    "lowest": 0.13218388242347934,
+    "median": 0.13921275426228125,
+    "highest": 0.14783453928773688
+   },
+   "t_interval": [
+    0.015819398786453692,
+    0.262785316290589
+   ],
+   "slopes": {
+    "within": 0.63900581326987,
+    "between": 0.8176849012899013
+   }
+  }
+ },
+ "fig5": {
+  "gate_sim": {
+   "nc_line50": 0.04332913089702218,
+   "nc_line60": 0.02571025442064821,
+   "nc_hf_floor": 0.04949600305354075,
+   "nc_rolloff": 0.10915379374262699,
+   "nc_ap_resid_hf": 0.402757899858074,
+   "nc_lf_slope": 0.28645411627435313,
+   "nc_max_chcorr": 0.5559975756283557
+  },
+  "gate_real": {
+   "Line 60 Hz": 0.034,
+   "Noise floor": 0.293
+  },
+  "supp_real": {
+   "Line 60 Hz": 0.71,
+   "Noise floor": 4.99
+  },
+  "iqm": [
+   {
+    "iqm": "anat_cnr",
+    "r_age": 0.066027435440867,
+    "r_dx": 0.0557582915837537,
+    "r_sex": 0.041913191475902,
+    "support_ratio": 6.99468015635416,
+    "verdict": "PASS + EXTRAPOLATION"
+   },
+   {
+    "iqm": "anat_efc",
+    "r_age": 0.0443675732583211,
+    "r_dx": 0.0140683043556131,
+    "r_sex": 0.0589189689604528,
+    "support_ratio": 15.881274841433566,
+    "verdict": "PASS + EXTRAPOLATION"
+   },
+   {
+    "iqm": "anat_fber",
+    "r_age": 0.0216841225924177,
+    "r_dx": 0.0141507403165754,
+    "r_sex": 0.1152242980669455,
+    "support_ratio": 6.45474458259755,
+    "verdict": "FAIL (entangled) + EXTRAPOLATION"
+   },
+   {
+    "iqm": "anat_fwhm",
+    "r_age": 0.2354598476297393,
+    "r_dx": 0.0078034648049273,
+    "r_sex": 0.0033673094710822,
+    "support_ratio": 8.809565018106841,
+    "verdict": "FAIL (entangled) + EXTRAPOLATION"
+   },
+   {
+    "iqm": "anat_qi1",
+    "r_age": 0.1531129446422229,
+    "r_dx": 0.0177349056796816,
+    "r_sex": 0.1489667726545943,
+    "support_ratio": 7.00982757752121,
+    "verdict": "FAIL (entangled) + EXTRAPOLATION"
+   },
+   {
+    "iqm": "anat_snr",
+    "r_age": 0.0462039723105428,
+    "r_dx": 0.0468980290640838,
+    "r_sex": 0.0555049768216588,
+    "support_ratio": 12.34000922832213,
+    "verdict": "PASS + EXTRAPOLATION"
+   }
+  ]
+ },
+ "figS1": {
+  "simulated": {
+   "0-1-2": {
+    "subject": 0.8827054947721533,
+    "device": 0.08934706129042486
+   },
+   "0-1-3": {
+    "subject": 0.9333803845748505,
+    "device": 0.023911407512743718
+   },
+   "0-1-4": {
+    "subject": 0.9005826740785017,
+    "device": 0.06914122323073496
+   },
+   "0-2-3": {
+    "subject": 0.8772402000098725,
+    "device": 0.08594171577045284
+   },
+   "0-2-4": {
+    "subject": 0.8380215843248853,
+    "device": 0.13197347907778037
+   },
+   "0-3-4": {
+    "subject": 0.8728252235739383,
+    "device": 0.08858617082149688
+   },
+   "1-2-3": {
+    "subject": 0.8569546098555904,
+    "device": 0.10326009891426163
+   },
+   "1-2-4": {
+    "subject": 0.8105649120047403,
+    "device": 0.15782641603736353
+   },
+   "1-3-4": {
+    "subject": 0.8626972638239367,
+    "device": 0.10013351367944884
+   },
+   "2-3-4": {
+    "subject": 0.8090106756089115,
+    "device": 0.1663600715196226
+   }
+  },
+  "real": {
+   "subject": 0.71,
+   "device": 0.11
+  },
+  "melnik": {
+   "subject": 0.32,
+   "device": 0.09
+  },
+  "source": "computed now"
+ },
+ "rules": {
+  "V ABIDE-I": true,
+  "V ADHD-200": true,
+  "V HarMNqEEG": true,
+  "C ABIDE-I": true,
+  "P ABIDE-I": "PULLED TOWARD THE SITE'S MEAN AGE",
+  "C ADHD-200": true,
+  "P ADHD-200": "NOT FOUND (the interval includes zero)",
+  "C HarMNqEEG": true,
+  "P HarMNqEEG": "NOT FOUND (the interval includes zero)",
+  "F": true
+ },
+ "ended": "2026-11-30 17:39:55"
+}

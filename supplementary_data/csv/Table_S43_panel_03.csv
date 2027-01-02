@@ -1,0 +1,11 @@
+(c) three scanners: age correlation of the mean of the features,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+reference,−0.423,−0.414,−0.435,−0.458,−0.481
+none,−0.309,−0.422,−0.514,−0.623,−0.730
+site z-scoring,−0.405,−0.378,−0.357,−0.262,−0.086
+ComBat,−0.417,−0.389,−0.367,−0.266,−0.083
+ComBat + covariates,−0.435,−0.428,−0.459,−0.473,−0.647
+PC removal,−0.055,−0.011,0.009,0.018,0.046
+ComBat-GAM,−0.434,−0.426,−0.453,−0.468,−0.648
+"ComBat, no shrinkage",−0.416,−0.388,−0.365,−0.268,−0.088
+"ComBat + covariates, no shrinkage",−0.434,−0.427,−0.456,−0.470,−0.646
+"ComBat-GAM, no shrinkage",−0.434,−0.425,−0.452,−0.466,−0.649

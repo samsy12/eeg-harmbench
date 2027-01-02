@@ -1,0 +1,247 @@
+ 
+======================== A  the files: one copy each from the Drive, with a time limit; the packages; the saved table and the site parameters ========================
+Mounted at /content/drive
+v3: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim_v3/features_sim_v3.csv in 5 s
+    features_sim_v3.csv: 5.79 MB, md5 aa27b94a8dcb4d1ae84816addf212898, 2025 rows x 153 columns
+sites: copied /content/drive/MyDrive/eeg_harmbench/features/lemon_sim_v3/site_params.json in 1 s
+    site_params.json: 5 sites
+variant: copied /content/drive/MyDrive/eeg_harmbench/release/eeg-harmbench/results/rankflip_v3_nch_variant.json in 3 s
+    rankflip_v3_nch_variant.json: {'controls': ['nc_line50', 'nc_line60', 'nc_hf_floor'], 'log': False, 'non_finite_values': 'missing -> site mean', 'ridge': 0.01}
+installing ['mne', 'fooof'] (mne>=1.6 and fooof==1.1.0, as Cell 47 did) ...
+versions: {'python': '3.13.18', 'numpy': '2.4.6', 'scipy': '1.16.3', 'pandas': '2.2.3', 'sklearn': '1.6.1', 'mne': '1.13.2', 'fooof': '1.1.0', 'requests': '2.34.2'}
+processors: 8; worker processes: 2
+site parameters: the Drive's file and the parameters made again from seed 0 are equal
+sites 1, 2, 4: 1: white 0.23 uV, 1/f 1.22 uV, 480 s, 200 Hz, reference linked_T; 2: white 0.2 uV, 1/f 1.29 uV, 120 s, 500 Hz, reference Cz; 4: white 1.97 uV, 1/f 1.03 uV, 240 s, 500 Hz, reference average   -> the high-noise site is site 4
+   [version 3] 203 subjects, 134 features; truth on the clean site: age effect -0.569 (Cell 73 uses -0.569), eyes-closed effect d = 1.66
+   [version 3] numeric columns that are neither features nor design: ['n_epochs', 'nc_line50', 'nc_line60', 'nc_hf_floor', 'nc_rolloff', 'nc_ap_resid_hf', 'nc_lf_slope', 'nc_max_chcorr', 'nc_len_s', 'true_noise_uv', 'true_pink_uv', 'true_line_uv', 'true_gain', 'true_nbad']
+   [version 3] gated controls: ['nc_line50', 'nc_line60', 'nc_hf_floor']
+   NCH reads its controls as: untransformed controls, missing -> site mean
+[44 s]
+
+======================== B  the plan: which recordings at which sites and settings; the jitter drawn again from the seeds (V0) ========================
+203 participants, 405 recordings; participants per site in the sweep's order: {1: 68, 2: 68, 4: 67}; participants whom the ties can put at two sites: 83
+recording-sites per setting: site 1: 142, site 2: 273, site 4: 155, together 570 (of 1215); 11 settings with 5 jitters -> 3780 simulations
+where the cell was written a simulation took 0.35 to 1.2 s: about 45 min of computing on one core, about 23 min with 2 processes (the run prints its own pace)
+V0: the drawn parameters of 2025 saved rows (sites [0, 1, 2, 3, 4]) drawn again from their seeds: largest relative difference 8.50e-15; rows off: 0 -> V0 True
+[0 s]
+
+======================== C  the raw recordings: from the dataset's server to the runtime's disk, every file with the size the server announced ========================
+recordings with a simulation still to do: 405 of 405
+free space on /content: 242 GB (the recordings take about 12 GB)
+the server lists 810 files of recordings (405 .set); wanted 810; not on the server's list: 0 []
+   195 of 810 files, 2.82 GB fetched in 2.0 min (23.3 MB/s); about 6 min left
+   399 of 810 files, 5.81 GB fetched in 4.0 min (24.1 MB/s); about 4 min left
+   606 of 810 files, 8.89 GB fetched in 6.0 min (24.6 MB/s); about 2 min left
+   809 of 810 files, 11.83 GB fetched in 8.0 min (24.6 MB/s); about 0 min left
+fetched 810 files (11.86 GB) in 8.0 min; already there with the server's size: 0; FAILED: 0 []
+[485 s]
+
+======================== D  the simulation: the lines of Cell 47 in processes of their own; one small file per recording, site and setting ========================
+to do: 3780 simulations of 405 recordings, in 2 worker processes (a line of progress every 120 s)
+   33 of 405 recordings (0 could not be read, 0 simulations failed) in 2.0 min; about 23 min left
+   66 of 405 recordings (0 could not be read, 0 simulations failed) in 4.0 min; about 21 min left
+   100 of 405 recordings (0 could not be read, 0 simulations failed) in 6.0 min; about 18 min left
+   136 of 405 recordings (0 could not be read, 0 simulations failed) in 8.0 min; about 16 min left
+   172 of 405 recordings (0 could not be read, 0 simulations failed) in 10.0 min; about 14 min left
+   208 of 405 recordings (0 could not be read, 0 simulations failed) in 12.0 min; about 11 min left
+   249 of 405 recordings (0 could not be read, 0 simulations failed) in 14.0 min; about 9 min left
+   288 of 405 recordings (0 could not be read, 0 simulations failed) in 16.0 min; about 7 min left
+   318 of 405 recordings (0 could not be read, 0 simulations failed) in 18.0 min; about 5 min left
+   353 of 405 recordings (0 could not be read, 0 simulations failed) in 20.0 min; about 3 min left
+   389 of 405 recordings (0 could not be read, 0 simulations failed) in 22.0 min; about 1 min left
+first pass: 405 recordings in 23.3 min (0.37 s of wall time per simulation); could not be read: 0; simulations that failed: 0
+simulations in the cache: 3780 of 3780; missing: 0
+[1395 s]
+
+======================== E  the simulated rows as one table; the paper's setting simulated again against the saved rows (V1) ========================
+3780 simulated rows of 405 recordings; sampling rates: {250.0: 401, 100.0: 4}; length in s: median 476, shortest 404; recordings at another rate: ['sub-010276_EC', 'sub-010276_EO', 'sub-010277_EC', 'sub-010277_EO']
+values of the gated controls that are missing or infinite: {'nc_line50': 0, 'nc_line60': 0, 'nc_hf_floor': 44}; smallest number of clean epochs: 58
+V1: the paper's setting simulated again, 570 recording-sites of 570 planned, against the saved rows (absolute differences; limit 1e-6, for the fitted exponents and offsets 1e-4):
+   band power        largest 1.24e-14; median 0; 99th percentile 1.78e-15; values above 1e-06: 0 of 54150
+   exponent          largest 0.000376; median 6.03e-10; 99th percentile 1.61e-08; values above 0.0001: 2 of 10830
+   offset            largest 0.000319; median 7.55e-10; 99th percentile 2.05e-08; values above 0.0001: 2 of 10830
+   alpha frequency   largest 0; median 0; 99th percentile 0; values above 1e-06: 0 of 570
+   gated controls    largest 1.33e-15; median 4.77e-18; 99th percentile 8.88e-16; values above 1e-06: 0 of 1710
+   other controls    largest 1.02e-06; median 1.11e-16; 99th percentile 5.48e-08; values above 1e-06: 1 of 2850   (not part of V1)
+   drawn parameters  largest 1.78e-15; median 0; 99th percentile 4.44e-16; values above 1e-06: 0 of 2850   (not part of V1)
+   number of clean epochs equal in 570 of 570 rows
+   -> V1 (all planned rows there and within the limits): False; rows outside a limit: 2
+[42 s]
+
+======================== S  the sweep at full confounding: the two screens, NCH over the orders of tied ages, the contrasts; the rules ========================
+truth of the age correlation -0.569; 50 random orders of tied ages (median [smallest, largest]); the high-noise site is site 4
+
+1. THE TWO SCREENS, on each setting's simulated rows at sites 1, 2 and 4. Per control: support ratio (limit 2) / gate (limit 0.10); in brackets the noise floor's ratio on the assigned rows, over the orders;
+   then the two parts of the noise floor's ratio (largest minus smallest site mean, mean SD inside the sites; log10 units) and the three parts of its gate (|Spearman| with the state, with alpha power, with age)
+   setting                                 rows       line 50      line 60  noise floor   [assigned rows]       gap / SD           gate parts  pass both screens
+   the saved table (the paper's)           1215   0.83 / 0.066  1.57 / 0.031  3.34 / 0.047  [3.13 to 3.23]   1.09 / 0.327  0.047 0.008 0.006  ['line50', 'line60']
+   jitter x 0.5, white noise x 1            570   0.70 / 0.102  2.15 / 0.047  6.50 / 0.097  [6.30 to 6.45]   1.11 / 0.170  0.097 0.070 0.014  []
+   jitter x 1, white noise x 1              570   0.61 / 0.086  1.84 / 0.072  3.25 / 0.107  [3.13 to 3.23]   1.07 / 0.329  0.107 0.070 0.013  ['line50', 'line60']
+   jitter x 1, white noise x 0.7            570   0.40 / 0.088  1.36 / 0.070  2.46 / 0.106  [2.36 to 2.45]   0.79 / 0.322  0.106 0.072 0.012  ['line50', 'line60']
+   jitter x 1, white noise x 0.5            570   0.18 / 0.092  0.96 / 0.069  1.75 / 0.102  [1.65 to 1.74]   0.55 / 0.316  0.102 0.073 0.015  ['line50', 'line60']
+   jitter x 1.5, white noise x 1            570   0.47 / 0.044  1.53 / 0.086  2.15 / 0.108  [2.02 to 2.12]   1.04 / 0.484  0.108 0.058 0.015  ['line50', 'line60']
+   jitter x 1.5, white noise x 0.7          570   0.30 / 0.049  1.15 / 0.085  1.64 / 0.106  [1.50 to 1.60]   0.78 / 0.477  0.106 0.064 0.017  ['line50', 'line60']
+   jitter x 1.5, white noise x 0.5          570   0.12 / 0.050  0.83 / 0.084  1.18 / 0.104  [1.04 to 1.13]   0.55 / 0.472  0.104 0.064 0.019  ['line50', 'line60']
+   jitter x 2, white noise x 1              570   0.30 / 0.034  1.28 / 0.093  1.59 / 0.107  [1.45 to 1.55]   1.02 / 0.641  0.107 0.032 0.020  ['line50', 'line60']
+   jitter x 2, white noise x 0.7            570   0.16 / 0.033  0.97 / 0.092  1.21 / 0.106  [1.07 to 1.17]   0.77 / 0.635  0.106 0.039 0.021  ['line50', 'line60']
+   jitter x 2, white noise x 0.5            570   0.04 / 0.033  0.71 / 0.090  0.88 / 0.104  [0.73 to 0.82]   0.55 / 0.631  0.104 0.043 0.023  ['line50', 'line60']
+   jitter x 2.5, white noise x 1            570   0.15 / 0.049  1.08 / 0.097  1.25 / 0.107  [1.11 to 1.20]   1.00 / 0.800  0.107 0.009 0.023  ['line50', 'line60']
+
+2. THE AGE CORRELATION AFTER EACH CORRECTION
+   the saved table (the paper's) (noise floor: support 3.34, gate 0.047; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.683 [-0.690, -0.675]   sweep's order -0.683   from the truth -0.114
+      removal of the true site means             -0.586 [-0.590, -0.577]   sweep's order -0.586   from the truth -0.017
+      NCH, all three controls                    -0.582 [-0.597, -0.572]   sweep's order -0.568   from the truth -0.013   contrast error: exponents 0.22, band power 0.95, offsets 0.97, all 0.82
+      NCH, noise floor alone                     -0.583 [-0.594, -0.573]   sweep's order -0.569   from the truth -0.014   contrast error: exponents 0.24, band power 0.90, offsets 0.95, all 0.78
+      NCH, the two line controls                 -0.664 [-0.671, -0.654]   sweep's order -0.662   from the truth -0.095   contrast error: exponents 0.64, band power 0.88, offsets 0.97, all 0.84
+      NCH, noise floor with its square           -0.563 [-0.573, -0.552]   sweep's order -0.549   from the truth +0.006   contrast error: exponents 0.20, band power 0.98, offsets 0.94, all 0.84
+      NCH, the controls that pass both screens   -0.664 [-0.671, -0.654]   sweep's order -0.662   from the truth -0.095   contrast error: exponents 0.64, band power 0.88, offsets 0.97, all 0.84
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.113 [-0.176, -0.054]; NCH with the passing controls -0.091 [-0.155, -0.037]
+   jitter x 0.5, white noise x 1 (noise floor: support 6.50, gate 0.097; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.691 [-0.697, -0.684]   sweep's order -0.691   from the truth -0.122
+      removal of the true site means             -0.613 [-0.616, -0.605]   sweep's order -0.615   from the truth -0.043
+      NCH, all three controls                    -0.611 [-0.633, -0.594]   sweep's order -0.591   from the truth -0.042   contrast error: exponents 0.28, band power 0.99, offsets 1.02, all 0.86
+      NCH, noise floor alone                     -0.623 [-0.638, -0.605]   sweep's order -0.599   from the truth -0.054   contrast error: exponents 0.33, band power 0.88, offsets 0.95, all 0.79
+      NCH, the two line controls                 -0.688 [-0.693, -0.679]   sweep's order -0.686   from the truth -0.119   contrast error: exponents 0.82, band power 0.90, offsets 0.97, all 0.89
+      NCH, noise floor with its square           -0.583 [-0.602, -0.566]   sweep's order -0.564   from the truth -0.014   contrast error: exponents 0.22, band power 0.98, offsets 0.94, all 0.84
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.120 [-0.180, -0.063]
+   jitter x 1, white noise x 1 (noise floor: support 3.25, gate 0.107; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.683 [-0.690, -0.675]   sweep's order -0.683   from the truth -0.114
+      removal of the true site means             -0.586 [-0.590, -0.577]   sweep's order -0.586   from the truth -0.017
+      NCH, all three controls                    -0.582 [-0.597, -0.572]   sweep's order -0.568   from the truth -0.013   contrast error: exponents 0.22, band power 0.95, offsets 0.97, all 0.82
+      NCH, noise floor alone                     -0.583 [-0.594, -0.573]   sweep's order -0.569   from the truth -0.014   contrast error: exponents 0.24, band power 0.90, offsets 0.95, all 0.78
+      NCH, the two line controls                 -0.664 [-0.671, -0.654]   sweep's order -0.662   from the truth -0.095   contrast error: exponents 0.64, band power 0.88, offsets 0.97, all 0.84
+      NCH, noise floor with its square           -0.563 [-0.573, -0.552]   sweep's order -0.549   from the truth +0.006   contrast error: exponents 0.20, band power 0.98, offsets 0.94, all 0.84
+      NCH, the controls that pass both screens   -0.664 [-0.671, -0.654]   sweep's order -0.662   from the truth -0.095   contrast error: exponents 0.64, band power 0.88, offsets 0.97, all 0.84
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.113 [-0.176, -0.054]; NCH with the passing controls -0.091 [-0.155, -0.037]
+   jitter x 1, white noise x 0.7 (noise floor: support 2.46, gate 0.106; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.651 [-0.657, -0.645]   sweep's order -0.653   from the truth -0.082
+      removal of the true site means             -0.600 [-0.603, -0.591]   sweep's order -0.600   from the truth -0.031
+      NCH, all three controls                    -0.566 [-0.579, -0.557]   sweep's order -0.556   from the truth +0.003   contrast error: exponents 0.31, band power 1.08, offsets 0.99, all 0.99
+      NCH, noise floor alone                     -0.567 [-0.577, -0.558]   sweep's order -0.557   from the truth +0.002   contrast error: exponents 0.32, band power 1.03, offsets 0.97, all 0.94
+      NCH, the two line controls                 -0.632 [-0.638, -0.623]   sweep's order -0.630   from the truth -0.063   contrast error: exponents 0.63, band power 0.99, offsets 0.98, all 0.94
+      NCH, noise floor with its square           -0.558 [-0.568, -0.549]   sweep's order -0.547   from the truth +0.011   contrast error: exponents 0.33, band power 1.08, offsets 0.97, all 0.98
+      NCH, the controls that pass both screens   -0.632 [-0.638, -0.623]   sweep's order -0.630   from the truth -0.063   contrast error: exponents 0.63, band power 0.99, offsets 0.98, all 0.94
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.081 [-0.136, -0.032]; NCH with the passing controls -0.060 [-0.118, -0.011]
+   jitter x 1, white noise x 0.5 (noise floor: support 1.75, gate 0.102; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.616 [-0.623, -0.610]   sweep's order -0.618   from the truth -0.047
+      removal of the true site means             -0.610 [-0.614, -0.602]   sweep's order -0.611   from the truth -0.041
+      NCH, all three controls                    -0.556 [-0.568, -0.547]   sweep's order -0.552   from the truth +0.013   contrast error: exponents 0.58, band power 1.11, offsets 1.00, all 1.07
+      NCH, noise floor alone                     -0.559 [-0.566, -0.551]   sweep's order -0.552   from the truth +0.010   contrast error: exponents 0.56, band power 1.06, offsets 0.99, all 1.02
+      NCH, the two line controls                 -0.602 [-0.608, -0.593]   sweep's order -0.602   from the truth -0.033   contrast error: exponents 0.65, band power 1.04, offsets 0.99, all 1.01
+      NCH, noise floor with its square           -0.558 [-0.565, -0.550]   sweep's order -0.551   from the truth +0.011   contrast error: exponents 0.57, band power 1.09, offsets 1.00, all 1.05
+      NCH, the controls that pass both screens   -0.602 [-0.608, -0.593]   sweep's order -0.602   from the truth -0.033   contrast error: exponents 0.65, band power 1.04, offsets 0.99, all 1.01
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.047 [-0.098, +0.001]; NCH with the passing controls -0.031 [-0.080, +0.012]
+   jitter x 1.5, white noise x 1 (noise floor: support 2.15, gate 0.108; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.664 [-0.672, -0.655]   sweep's order -0.666   from the truth -0.095
+      removal of the true site means             -0.547 [-0.553, -0.537]   sweep's order -0.545   from the truth +0.022
+      NCH, all three controls                    -0.563 [-0.574, -0.554]   sweep's order -0.552   from the truth +0.006   contrast error: exponents 0.22, band power 0.98, offsets 1.01, all 0.84
+      NCH, noise floor alone                     -0.558 [-0.566, -0.549]   sweep's order -0.546   from the truth +0.011   contrast error: exponents 0.23, band power 0.96, offsets 1.01, all 0.83
+      NCH, the two line controls                 -0.635 [-0.643, -0.625]   sweep's order -0.632   from the truth -0.066   contrast error: exponents 0.49, band power 0.90, offsets 1.00, all 0.82
+      NCH, noise floor with its square           -0.561 [-0.570, -0.554]   sweep's order -0.553   from the truth +0.008   contrast error: exponents 0.21, band power 1.04, offsets 1.01, all 0.89
+      NCH, the controls that pass both screens   -0.635 [-0.643, -0.625]   sweep's order -0.632   from the truth -0.066   contrast error: exponents 0.49, band power 0.90, offsets 1.00, all 0.82
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.093 [-0.166, -0.035]; NCH with the passing controls -0.061 [-0.126, -0.006]
+   jitter x 1.5, white noise x 0.7 (noise floor: support 1.64, gate 0.106; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.631 [-0.640, -0.624]   sweep's order -0.634   from the truth -0.062
+      removal of the true site means             -0.571 [-0.576, -0.561]   sweep's order -0.569   from the truth -0.002
+      NCH, all three controls                    -0.548 [-0.558, -0.538]   sweep's order -0.541   from the truth +0.021   contrast error: exponents 0.33, band power 1.13, offsets 1.01, all 1.02
+      NCH, noise floor alone                     -0.544 [-0.552, -0.536]   sweep's order -0.536   from the truth +0.025   contrast error: exponents 0.34, band power 1.10, offsets 1.01, all 1.00
+      NCH, the two line controls                 -0.605 [-0.613, -0.595]   sweep's order -0.604   from the truth -0.036   contrast error: exponents 0.48, band power 1.05, offsets 1.00, all 0.97
+      NCH, noise floor with its square           -0.555 [-0.561, -0.547]   sweep's order -0.547   from the truth +0.014   contrast error: exponents 0.34, band power 1.15, offsets 1.01, all 1.04
+      NCH, the controls that pass both screens   -0.605 [-0.613, -0.595]   sweep's order -0.604   from the truth -0.036   contrast error: exponents 0.48, band power 1.05, offsets 1.00, all 0.97
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.062 [-0.124, -0.004]; NCH with the passing controls -0.034 [-0.090, +0.019]
+   jitter x 1.5, white noise x 0.5 (noise floor: support 1.18, gate 0.104; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.591 [-0.601, -0.585]   sweep's order -0.595   from the truth -0.022
+      removal of the true site means             -0.589 [-0.594, -0.579]   sweep's order -0.587   from the truth -0.020
+      NCH, all three controls                    -0.542 [-0.550, -0.532]   sweep's order -0.539   from the truth +0.027   contrast error: exponents 0.62, band power 1.16, offsets 1.02, all 1.10
+      NCH, noise floor alone                     -0.539 [-0.547, -0.531]   sweep's order -0.534   from the truth +0.030   contrast error: exponents 0.63, band power 1.13, offsets 1.01, all 1.08
+      NCH, the two line controls                 -0.580 [-0.588, -0.571]   sweep's order -0.581   from the truth -0.011   contrast error: exponents 0.55, band power 1.10, offsets 1.01, all 1.05
+      NCH, noise floor with its square           -0.550 [-0.556, -0.542]   sweep's order -0.546   from the truth +0.019   contrast error: exponents 0.60, band power 1.15, offsets 1.02, all 1.10
+      NCH, the controls that pass both screens   -0.580 [-0.588, -0.571]   sweep's order -0.581   from the truth -0.011   contrast error: exponents 0.55, band power 1.10, offsets 1.01, all 1.05
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.024 [-0.082, +0.030]; NCH with the passing controls -0.011 [-0.060, +0.038]
+   jitter x 2, white noise x 1 (noise floor: support 1.59, gate 0.107; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.628 [-0.641, -0.620]   sweep's order -0.635   from the truth -0.059
+      removal of the true site means             -0.495 [-0.502, -0.488]   sweep's order -0.496   from the truth +0.074
+      NCH, all three controls                    -0.542 [-0.556, -0.531]   sweep's order -0.534   from the truth +0.027   contrast error: exponents 0.23, band power 1.06, offsets 1.10, all 0.91
+      NCH, noise floor alone                     -0.535 [-0.548, -0.526]   sweep's order -0.527   from the truth +0.034   contrast error: exponents 0.25, band power 1.05, offsets 1.10, all 0.91
+      NCH, the two line controls                 -0.594 [-0.606, -0.582]   sweep's order -0.594   from the truth -0.025   contrast error: exponents 0.38, band power 0.96, offsets 1.07, all 0.86
+      NCH, noise floor with its square           -0.555 [-0.566, -0.547]   sweep's order -0.550   from the truth +0.014   contrast error: exponents 0.22, band power 1.12, offsets 1.11, all 0.96
+      NCH, the controls that pass both screens   -0.594 [-0.606, -0.582]   sweep's order -0.594   from the truth -0.025   contrast error: exponents 0.38, band power 0.96, offsets 1.07, all 0.86
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.063 [-0.140, +0.007]; NCH with the passing controls -0.023 [-0.091, +0.030]
+   jitter x 2, white noise x 0.7 (noise floor: support 1.21, gate 0.106; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.590 [-0.603, -0.582]   sweep's order -0.598   from the truth -0.021
+      removal of the true site means             -0.524 [-0.531, -0.516]   sweep's order -0.523   from the truth +0.045
+      NCH, all three controls                    -0.528 [-0.542, -0.518]   sweep's order -0.523   from the truth +0.041   contrast error: exponents 0.37, band power 1.23, offsets 1.07, all 1.10
+      NCH, noise floor alone                     -0.518 [-0.532, -0.508]   sweep's order -0.514   from the truth +0.051   contrast error: exponents 0.40, band power 1.22, offsets 1.06, all 1.09
+      NCH, the two line controls                 -0.570 [-0.584, -0.559]   sweep's order -0.571   from the truth -0.001   contrast error: exponents 0.38, band power 1.15, offsets 1.05, all 1.04
+      NCH, noise floor with its square           -0.545 [-0.554, -0.536]   sweep's order -0.541   from the truth +0.025   contrast error: exponents 0.36, band power 1.25, offsets 1.08, all 1.12
+      NCH, the controls that pass both screens   -0.570 [-0.584, -0.559]   sweep's order -0.571   from the truth -0.001   contrast error: exponents 0.38, band power 1.15, offsets 1.05, all 1.04
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.026 [-0.101, +0.043]; NCH with the passing controls -0.000 [-0.061, +0.053]
+   jitter x 2, white noise x 0.5 (noise floor: support 0.88, gate 0.104; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.550 [-0.564, -0.542]   sweep's order -0.559   from the truth +0.019
+      removal of the true site means             -0.548 [-0.555, -0.541]   sweep's order -0.548   from the truth +0.021
+      NCH, all three controls                    -0.522 [-0.535, -0.512]   sweep's order -0.521   from the truth +0.047   contrast error: exponents 0.68, band power 1.25, offsets 1.05, all 1.17
+      NCH, noise floor alone                     -0.514 [-0.528, -0.505]   sweep's order -0.513   from the truth +0.055   contrast error: exponents 0.71, band power 1.23, offsets 1.05, all 1.16
+      NCH, the two line controls                 -0.549 [-0.563, -0.539]   sweep's order -0.552   from the truth +0.020   contrast error: exponents 0.51, band power 1.20, offsets 1.04, all 1.13
+      NCH, noise floor with its square           -0.539 [-0.550, -0.531]   sweep's order -0.536   from the truth +0.030   contrast error: exponents 0.63, band power 1.23, offsets 1.06, all 1.16
+      NCH, the controls that pass both screens   -0.549 [-0.563, -0.539]   sweep's order -0.552   from the truth +0.020   contrast error: exponents 0.51, band power 1.20, offsets 1.04, all 1.13
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction +0.013 [-0.056, +0.079]; NCH with the passing controls +0.018 [-0.039, +0.073]
+   jitter x 2.5, white noise x 1 (noise floor: support 1.25, gate 0.107; outside; rows assigned 405, missing 0.0%; truth on the assigned rows -0.569)
+      no correction                              -0.582 [-0.595, -0.572]   sweep's order -0.592   from the truth -0.013
+      removal of the true site means             -0.455 [-0.464, -0.443]   sweep's order -0.454   from the truth +0.114
+      NCH, all three controls                    -0.504 [-0.521, -0.495]   sweep's order -0.504   from the truth +0.065   contrast error: exponents 0.27, band power 1.18, offsets 1.22, all 1.02
+      NCH, noise floor alone                     -0.496 [-0.514, -0.487]   sweep's order -0.496   from the truth +0.073   contrast error: exponents 0.28, band power 1.17, offsets 1.22, all 1.01
+      NCH, the two line controls                 -0.546 [-0.564, -0.534]   sweep's order -0.551   from the truth +0.023   contrast error: exponents 0.32, band power 1.07, offsets 1.18, all 0.94
+      NCH, noise floor with its square           -0.535 [-0.550, -0.526]   sweep's order -0.532   from the truth +0.034   contrast error: exponents 0.25, band power 1.21, offsets 1.24, all 1.04
+      NCH, the controls that pass both screens   -0.546 [-0.564, -0.534]   sweep's order -0.551   from the truth +0.023   contrast error: exponents 0.32, band power 1.07, offsets 1.18, all 0.94
+      participants resampled 500 times (sweep's order), difference from the truth, median [95% interval]: no correction -0.021 [-0.101, +0.059]; NCH with the passing controls +0.020 [-0.054, +0.080]
+
+3. HOW STRAIGHT THE RELATION IS between the noise floor and the instrument's effect on the mean exponent (simulated minus clean), with the truth in hand
+   setting                                 slope inside sites        by site 1 / 2 / 4  slope between  removed by the straight rule  R2 straight  R2 curved
+   the saved table (the paper's)                       -0.229 -0.130 / -0.097 / -0.438         -0.275                           83%        0.339      0.501
+   jitter x 0.5, white noise x 1                       -0.181 -0.147 / -0.083 / -0.366         -0.205                           88%        0.125      0.177
+   jitter x 1, white noise x 1                         -0.196 -0.154 / -0.109 / -0.385         -0.208                           94%        0.333      0.461
+   jitter x 1, white noise x 0.7                       -0.173 -0.154 / -0.109 / -0.314         -0.154                          112%        0.320      0.408
+   jitter x 1, white noise x 0.5                       -0.152 -0.154 / -0.109 / -0.239         -0.099                          154%        0.296      0.345
+   jitter x 1.5, white noise x 1                       -0.204 -0.167 / -0.126 / -0.387         -0.211                           97%        0.469      0.629
+   jitter x 1.5, white noise x 0.7                     -0.185 -0.167 / -0.126 / -0.322         -0.160                          115%        0.464      0.590
+   jitter x 1.5, white noise x 0.5                     -0.167 -0.167 / -0.126 / -0.251         -0.104                          160%        0.455      0.544
+   jitter x 2, white noise x 1                         -0.209 -0.185 / -0.140 / -0.369         -0.210                          100%        0.541      0.697
+   jitter x 2, white noise x 0.7                       -0.194 -0.185 / -0.140 / -0.315         -0.163                          119%        0.539      0.673
+   jitter x 2, white noise x 0.5                       -0.179 -0.185 / -0.140 / -0.253         -0.107                          168%        0.535      0.643
+   jitter x 2.5, white noise x 1                       -0.209 -0.196 / -0.150 / -0.341         -0.205                          102%        0.567      0.703
+
+Vc: this cell's analysis on the saved table against Cell 102b's output: no correction -0.683 (-0.683); NCH, three controls -0.582 (-0.582); noise floor alone -0.583 (-0.583); support ratio of the noise floor 3.342 (3.34); contrast error of the exponents, three controls 0.222 (0.22); the same, noise floor alone 0.236 (0.24) -> Vc True
+V2: the paper's setting simulated again against the saved table: the three medians differ by 0.0000, 0.0000, 0.0000 (limit 0.02); the noise floor's support ratio 3.249 against 3.249 on the same 570 saved rows (limit of the difference 0.15); rows missing 0.0% -> V2 True
+
+THE SETTINGS BY THE RULES, from the largest support ratio of the noise floor to the smallest. Differences are from the truth (-0.569).
+   'contrast': the error of the between-site contrasts that NCH removes from the 19 exponents, over the size of the true contrasts; 'true' is that size in SD of the truth.
+   setting                            support   gate  true  no correction    NCH, three controls   NCH, passing controls
+   jitter x 0.5, white noise x 1         6.50  0.097  0.82         -0.122    -0.042, contrast 0.28             none passes  -> not judged (outside the limit or the gate)
+   jitter x 1, white noise x 1           3.25  0.107  0.80         -0.114    -0.013, contrast 0.22     -0.095, contrast 0.64  -> not judged (outside the limit or the gate)
+   jitter x 1, white noise x 0.7         2.46  0.106  0.48         -0.082    +0.003, contrast 0.31     -0.063, contrast 0.63  -> not judged (outside the limit or the gate)
+   jitter x 1.5, white noise x 1         2.15  0.108  0.78         -0.095    +0.006, contrast 0.22     -0.066, contrast 0.49  -> not judged (outside the limit or the gate)
+   jitter x 1, white noise x 0.5         1.75  0.102  0.27         -0.047    +0.013, contrast 0.58     -0.033, contrast 0.65  -> not judged (outside the limit or the gate)
+   jitter x 1.5, white noise x 0.7       1.64  0.106  0.48         -0.062    +0.021, contrast 0.33     -0.036, contrast 0.48  -> not judged (outside the limit or the gate)
+   jitter x 2, white noise x 1           1.59  0.107  0.75         -0.059    +0.027, contrast 0.23     -0.025, contrast 0.38  -> not judged (outside the limit or the gate)
+   jitter x 2.5, white noise x 1         1.25  0.107  0.71         -0.013    +0.065, contrast 0.27     +0.023, contrast 0.32  -> not judged (outside the limit or the gate)
+   jitter x 2, white noise x 0.7         1.21  0.106  0.48         -0.021    +0.041, contrast 0.37     -0.001, contrast 0.38  -> not judged (outside the limit or the gate)
+   jitter x 1.5, white noise x 0.5       1.18  0.104  0.28         -0.022    +0.027, contrast 0.62     -0.011, contrast 0.55  -> not judged (outside the limit or the gate)
+   jitter x 2, white noise x 0.5         0.88  0.104  0.28         +0.019    +0.047, contrast 0.68     +0.020, contrast 0.51  -> not judged (outside the limit or the gate)
+
+RULE P1 (the paper's sites, inside both screens: the age correlation after NCH within 0.05 of the truth): not judged   (it holds in 0 of 0 such settings)
+RULE P2 (the same settings: the exponents' contrast error below 0.5): not judged   (it holds in 0 of 0)
+RULE P3 (the sites' noise floors drawn together, inside both screens: both criteria): not judged   (it holds in 0 of 0 such settings)
+[32 s]
+
+======================== Z  the rules, and the files ========================
+RULES, as fixed in the header:
+   V0  True
+   Vc  True
+   V1  False
+   V2  True
+   P1  not judged
+   P2  not judged
+   P3  not judged
+files in /content/cell104_out: ['cell104_V1_rows.csv', 'cell104_files.zip', 'cell104_orders.csv', 'cell104_output.txt', 'cell104_recordings.csv', 'cell104_rows_all_settings.csv', 'cell104_settings.csv', 'cell104_summary.json', 'cell104_sweep_by_order.csv', 'cell104_sweep_summary.csv', 'cell104_truth_rows.csv']; the zip has 5.5 MB
+[1 s]

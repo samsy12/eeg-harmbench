@@ -1,0 +1,13 @@
+setting,slope_inside,slope_site1,slope_site2,slope_site4,slope_between,removed_by_straight_rule_pct,r2_straight,r2_curved
+the saved table (the paper's),-0.229,-0.13,-0.097,-0.438,-0.275,83,0.339,0.501
+"jitter x 0.5, white noise x 1",-0.181,-0.147,-0.083,-0.366,-0.205,88,0.125,0.177
+"jitter x 1, white noise x 1",-0.196,-0.154,-0.109,-0.385,-0.208,94,0.333,0.461
+"jitter x 1, white noise x 0.7",-0.173,-0.154,-0.109,-0.314,-0.154,112,0.32,0.408
+"jitter x 1, white noise x 0.5",-0.152,-0.154,-0.109,-0.239,-0.099,154,0.296,0.345
+"jitter x 1.5, white noise x 1",-0.204,-0.167,-0.126,-0.387,-0.211,97,0.469,0.629
+"jitter x 1.5, white noise x 0.7",-0.185,-0.167,-0.126,-0.322,-0.16,115,0.464,0.59
+"jitter x 1.5, white noise x 0.5",-0.167,-0.167,-0.126,-0.251,-0.104,160,0.455,0.544
+"jitter x 2, white noise x 1",-0.209,-0.185,-0.14,-0.369,-0.21,100,0.541,0.697
+"jitter x 2, white noise x 0.7",-0.194,-0.185,-0.14,-0.315,-0.163,119,0.539,0.673
+"jitter x 2, white noise x 0.5",-0.179,-0.185,-0.14,-0.253,-0.107,168,0.535,0.643
+"jitter x 2.5, white noise x 1",-0.209,-0.196,-0.15,-0.341,-0.205,102,0.567,0.703

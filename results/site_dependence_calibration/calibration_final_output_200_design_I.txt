@@ -1,0 +1,9 @@
+design I (14 sites, n 1949), NULL: 200 datasets; pooled R2 0.68; THE MEASURE mean -0.0006 (SD 0.0210; t of the mean -0.4); mean of its null +0.0005 (SD of the null 0.0199); slope of the offsets less their null -0.0011
+      interval excludes zero 0.045 | exchange within blocks p<0.05 0.030 | exchange over sites p<0.05 0.005 | interval over sites (t) excludes zero 0.155
+      VERDICT: pulled 0.005, pushed 0.000, not found 0.955, not established 0.040 | interval and blocks only: 0.010 | interval and sites only: 0.005 | matched pairs mean +0.0061 (SD 0.0313)   [112 s]
+design I (14 sites, n 1949), OFFSET: 200 datasets; pooled R2 0.67; THE MEASURE mean +0.0077 (SD 0.0472; t of the mean +2.3); mean of its null +0.0023 (SD of the null 0.0201); slope of the offsets less their null +0.0054
+      interval excludes zero 0.090 | exchange within blocks p<0.05 0.340 | exchange over sites p<0.05 0.040 | interval over sites (t) excludes zero 0.185
+      VERDICT: pulled 0.010, pushed 0.000, not found 0.910, not established 0.080 | interval and blocks only: 0.080 | interval and sites only: 0.010 | matched pairs mean +0.0113 (SD 0.0592)   [232 s]
+design I (14 sites, n 1949), SITE: 200 datasets; pooled R2 0.72; THE MEASURE mean +0.3409 (SD 0.0331; t of the mean +145.6); mean of its null +0.0619 (SD of the null 0.0206); slope of the offsets less their null +0.2788
+      interval excludes zero 1.000 | exchange within blocks p<0.05 1.000 | exchange over sites p<0.05 1.000 | interval over sites (t) excludes zero 1.000
+      VERDICT: pulled 1.000, pushed 0.000, not found 0.000, not established 0.000 | interval and blocks only: 1.000 | interval and sites only: 1.000 | matched pairs mean +0.3413 (SD 0.0379)   [361 s]

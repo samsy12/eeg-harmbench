@@ -1,0 +1,10 @@
+"(n) two EEG studies: accuracy, whole-data fit",λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+none,0.955,0.957,0.943,0.820,0.476
+site z-scoring,0.468,0.665,0.773,0.714,0.309
+ComBat,0.745,0.830,0.841,0.734,0.311
+ComBat + covariates,0.795,0.773,0.694,0.530,0.271
+PC removal,0.342,0.349,0.346,0.323,0.237
+ComBat-GAM,0.769,0.721,0.585,0.346,0.192
+"ComBat, no shrinkage",0.468,0.665,0.773,0.714,0.309
+"ComBat + covariates, no shrinkage",0.334,0.331,0.357,0.408,0.272
+"ComBat-GAM, no shrinkage",0.212,0.213,0.210,0.219,0.188

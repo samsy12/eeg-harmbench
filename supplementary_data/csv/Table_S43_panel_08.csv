@@ -1,0 +1,11 @@
+(h) two scanners: age correlation of the age score,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+reference,0.556,0.561,0.546,0.552,0.550
+none,0.522,0.582,0.614,0.672,0.729
+site z-scoring,0.542,0.527,0.464,0.374,0.167
+ComBat,0.548,0.534,0.476,0.387,0.188
+ComBat + covariates,0.561,0.568,0.551,0.548,0.478
+PC removal,0.126,0.129,0.115,0.132,0.124
+ComBat-GAM,0.559,0.566,0.551,0.553,0.501
+"ComBat, no shrinkage",0.539,0.523,0.462,0.368,0.156
+"ComBat + covariates, no shrinkage",0.555,0.563,0.545,0.542,0.466
+"ComBat-GAM, no shrinkage",0.555,0.562,0.548,0.549,0.487

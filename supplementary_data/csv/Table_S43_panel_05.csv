@@ -1,0 +1,11 @@
+"(e) two scanners: accuracy, inside the folds (chance 0.500)",λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+none,0.942,0.923,0.899,0.793,0.540
+site z-scoring,0.524,0.564,0.638,0.674,0.584
+ComBat,0.564,0.606,0.646,0.666,0.572
+ComBat + covariates,0.544,0.535,0.518,0.512,0.559
+PC removal,0.536,0.541,0.580,0.614,0.570
+ComBat-GAM,0.518,0.521,0.511,0.487,0.451
+"ComBat, no shrinkage",0.524,0.564,0.638,0.674,0.584
+"ComBat + covariates, no shrinkage",0.502,0.490,0.498,0.543,0.570
+"ComBat-GAM, no shrinkage",0.503,0.523,0.515,0.532,0.518
+largest training class (decoder weights of zero),0.488,0.488,0.488,0.488,0.488

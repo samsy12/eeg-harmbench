@@ -1,0 +1,11 @@
+(k) three EEG studies: age correlation of the mean of the features,λ = 0,λ = 0.25,λ = 0.5,λ = 0.75,λ = 1
+reference,−0.033,−0.050,−0.072,−0.078,−0.102
+none,0.063,0.101,0.147,0.209,0.281
+site z-scoring,−0.045,−0.052,−0.055,−0.027,0.039
+ComBat,−0.038,−0.045,−0.048,−0.023,0.037
+ComBat + covariates,−0.040,−0.055,−0.076,−0.077,0.085
+PC removal,−0.041,−0.029,−0.089,−0.132,−0.230
+ComBat-GAM,−0.041,−0.068,−0.116,−0.134,−0.677
+"ComBat, no shrinkage",−0.038,−0.047,−0.050,−0.025,0.034
+"ComBat + covariates, no shrinkage",−0.041,−0.057,−0.079,−0.079,0.084
+"ComBat-GAM, no shrinkage",−0.042,−0.070,−0.118,−0.136,−0.677

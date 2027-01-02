@@ -1,0 +1,265 @@
+packages (installed here if they are not there):
+  mne 1.13.2
+  fooof 1.1.0; a test spectrum with exponent 1.3 and an alpha peak is fitted with exponent 1.300 (one model) and [1.3, 1.3] (group of two)
+  neuroCombat (no version given)
+downloading https://zenodo.org/api/records/15698441/files/dataset.zip/content (a line for every 0.5 GB; a pause of more than two minutes ends the attempt)
+    0.5 GB of 3.29 GB after 36 s
+    1.0 GB of 3.29 GB after 70 s
+    1.5 GB of 3.29 GB after 103 s
+    2.0 GB of 3.29 GB after 137 s
+    2.5 GB of 3.29 GB after 171 s
+    3.0 GB of 3.29 GB after 205 s
+archive downloaded to /content/dataset.zip (3.29 GB); md5 as listed in the record: True
+recordings found: 57 (19 participants); by system: BrainAmp 19, EPOC Flex 19, LiveAmp 19
+
+======================== A  the recordings and their rest blocks (headers and events only) ========================
+recordings whose rest block is as the protocol says (closed, open, closed, open; each stretch at least 60.5 s): 57 of 57
+  BrainAmp: 9 recordings at 250 Hz
+  BrainAmp: 10 recordings at 500 Hz
+  EPOC Flex: 19 recordings at 128 Hz
+  LiveAmp: 19 recordings at 500 Hz
+  between two markers: 71.6 to 73.8 s; from the last marker to the end of the file: 63.9 to 711.4 s
+day of the session read for 57 of 57 recordings
+[5 s]
+
+======================== B  checks before any statistic: the cell's readers against MNE's; the notebook's function on a whole window against the two-step version ========================
+BrainAmp, participant 001 (250 Hz, 519145 samples): MNE reads 519145 samples at 250 Hz; largest difference over the 19 channels of the rest block 5.68e-14 µV (the block itself: SD 44.4 µV); the readers agree: True
+    first eyes-open stretch, 2-60 s: the notebook's function on the window alone against filtering the block first: largest difference in log band power 0.00475, exponent 0.436, offset 0.597; alpha frequency 12.5 and 12.5; clean epochs 25 and 25 of 29
+EPOC Flex, participant 001 (128 Hz, 266368 samples): MNE reads 266368 samples at 128 Hz; largest difference over the 19 channels of the rest block 1.14e-12 µV (the block itself: SD 219.7 µV); the readers agree: True
+    first eyes-open stretch, 2-60 s: the notebook's function on the window alone against filtering the block first: largest difference in log band power 0.00694, exponent 0.0331, offset 0.0295; alpha frequency 7.0 and 7.0; clean epochs 6 and 6 of 29
+LiveAmp, participant 001 (500 Hz, 1052660 samples): MNE reads 1052660 samples at 500 Hz; largest difference over the 19 channels of the rest block 3.64e-12 µV (the block itself: SD 5153.7 µV); the readers agree: True
+    first eyes-open stretch, 2-60 s: the notebook's function on the window alone against filtering the block first: largest difference in log band power 0.00468, exponent 0.0179, offset 0.0184; alpha frequency 9.0 and 9.0; clean epochs 24 and 24 of 29
+the cell's readers agree with MNE's on one file of each system (limit 0.01 µV): True
+[6 s]
+
+======================== C  features of every recording: the 134 of the simulator's function (both states, both windows) and the 41 of the earlier three-system table (eyes open) ========================
+  001 BrainAmp  250 Hz | clean epochs EO 2-60 s: 54/58; EO 14-60 s: 42/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  002 BrainAmp  250 Hz | clean epochs EO 2-60 s: 41/58; EO 14-60 s: 33/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  003 BrainAmp  250 Hz | clean epochs EO 2-60 s: 56/58; EO 14-60 s: 44/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  004 BrainAmp  250 Hz | clean epochs EO 2-60 s: 37/58; EO 14-60 s: 31/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  005 BrainAmp  250 Hz | clean epochs EO 2-60 s: 34/58; EO 14-60 s: 26/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  006 BrainAmp  250 Hz | clean epochs EO 2-60 s: 56/58; EO 14-60 s: 44/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  007 BrainAmp  250 Hz | clean epochs EO 2-60 s: 57/58; EO 14-60 s: 45/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  008 BrainAmp  250 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  009 BrainAmp  500 Hz | clean epochs EO 2-60 s: 48/58; EO 14-60 s: 38/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  010 BrainAmp  500 Hz | clean epochs EO 2-60 s: 57/58; EO 14-60 s: 45/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  011 BrainAmp  500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  012 BrainAmp  250 Hz | clean epochs EO 2-60 s: 23/58; EO 14-60 s: 16/46; EC 2-60 s: 56/58; EC 14-60 s: 44/46; 8 channels EO: 58/58
+  ... 12 of 57 recordings (15 s)
+  013 BrainAmp  500 Hz | clean epochs EO 2-60 s: 41/58; EO 14-60 s: 32/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  014 BrainAmp  500 Hz | clean epochs EO 2-60 s: 48/58; EO 14-60 s: 38/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  015 BrainAmp  500 Hz | clean epochs EO 2-60 s: 46/58; EO 14-60 s: 38/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  016 BrainAmp  500 Hz | clean epochs EO 2-60 s: 41/58; EO 14-60 s: 34/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  018 BrainAmp  500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  020 BrainAmp  500 Hz | clean epochs EO 2-60 s: 50/58; EO 14-60 s: 41/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  021 BrainAmp  500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  001 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 9/58; EO 14-60 s: 8/46; EC 2-60 s: 50/58; EC 14-60 s: 39/46; 8 channels EO: 36/58
+  002 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 55/58; EO 14-60 s: 43/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  003 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 56/58; EO 14-60 s: 44/46; EC 2-60 s: 48/58; EC 14-60 s: 38/46; 8 channels EO: 56/58
+  004 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 24/58; EO 14-60 s: 19/46; EC 2-60 s: 51/58; EC 14-60 s: 42/46; 8 channels EO: 54/58
+  005 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 21/58; EO 14-60 s: 16/46; EC 2-60 s: 42/58; EC 14-60 s: 32/46; 8 channels EO: 46/58
+  ... 24 of 57 recordings (29 s)
+  006 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 53/58; EO 14-60 s: 41/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 56/58
+  007 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 47/58; EO 14-60 s: 37/46; EC 2-60 s: 55/58; EC 14-60 s: 43/46; 8 channels EO: 55/58
+  008 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 37/58; EO 14-60 s: 29/46; EC 2-60 s: 41/58; EC 14-60 s: 33/46; 8 channels EO: 49/58
+  009 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 22/58; EO 14-60 s: 18/46; EC 2-60 s: 55/58; EC 14-60 s: 43/46; 8 channels EO: 48/58
+  010 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 48/58; EO 14-60 s: 39/46; EC 2-60 s: 53/58; EC 14-60 s: 41/46; 8 channels EO: 47/58
+  011 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 52/58; EO 14-60 s: 42/46; EC 2-60 s: 53/58; EC 14-60 s: 42/46; 8 channels EO: 56/58
+  012 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 26/58; EO 14-60 s: 21/46; EC 2-60 s: 52/58; EC 14-60 s: 44/46; 8 channels EO: 58/58
+  013 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 14/58; EO 14-60 s: 10/46; EC 2-60 s: 57/58; EC 14-60 s: 45/46; 8 channels EO: 48/58
+  014 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 52/58; EO 14-60 s: 41/46; EC 2-60 s: 57/58; EC 14-60 s: 45/46; 8 channels EO: 57/58
+  015 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 36/58; EO 14-60 s: 28/46; EC 2-60 s: 56/58; EC 14-60 s: 44/46; 8 channels EO: 58/58
+  016 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 50/58; EO 14-60 s: 42/46; EC 2-60 s: 54/58; EC 14-60 s: 42/46; 8 channels EO: 57/58
+  018 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 57/58; EO 14-60 s: 45/46; EC 2-60 s: 57/58; EC 14-60 s: 45/46; 8 channels EO: 58/58
+  ... 36 of 57 recordings (39 s)
+  020 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 41/58; EO 14-60 s: 33/46; EC 2-60 s: 45/58; EC 14-60 s: 35/46; 8 channels EO: 56/58
+  021 EPOC Flex 128 Hz | clean epochs EO 2-60 s: 50/58; EO 14-60 s: 41/46; EC 2-60 s: 51/58; EC 14-60 s: 41/46; 8 channels EO: 53/58
+  001 LiveAmp   500 Hz | clean epochs EO 2-60 s: 42/58; EO 14-60 s: 31/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  002 LiveAmp   500 Hz | clean epochs EO 2-60 s: 55/58; EO 14-60 s: 44/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  003 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  004 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  005 LiveAmp   500 Hz | clean epochs EO 2-60 s: 29/58; EO 14-60 s: 23/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  006 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  007 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  008 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  009 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 57/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  010 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  ... 48 of 57 recordings (57 s)
+  011 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  012 LiveAmp   500 Hz | clean epochs EO 2-60 s: 56/58; EO 14-60 s: 44/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  013 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  014 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  015 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 57/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  016 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  018 LiveAmp   500 Hz | clean epochs EO 2-60 s: 55/58; EO 14-60 s: 43/46; EC 2-60 s: 57/58; EC 14-60 s: 45/46; 8 channels EO: 58/58
+  020 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+  021 LiveAmp   500 Hz | clean epochs EO 2-60 s: 58/58; EO 14-60 s: 46/46; EC 2-60 s: 58/58; EC 14-60 s: 46/46; 8 channels EO: 58/58
+rows written: 228 (134 features; recording x state x window) and 57 (41 features, eyes open, 2-60 s)
+[72 s]
+
+======================== D  the comparison with the authors' own table (eyes closed minus eyes open, alpha power, occipital channels) ========================
+statistical analyses/data/Analyses_AlphaDiff_128Hz.csv: 57 rows; recordings in both tables: 57
+Spearman between our difference (alpha power, mean of O1 and O2, 2-60 s) and theirs (their column for O1, O2 and Oz): 0.944; with our difference of logarithms: 0.840; within each system: BrainAmp 0.954, EPOC Flex 0.961, LiveAmp 0.863
+at least 0.6: True
+  share of recordings with more alpha power with eyes closed: ours 0.93, theirs 0.98
+[0 s]
+
+======================== E  PRIMARY: eyes open, 2-60 s, the 134 features. Who enters; the measures; the six predictions ========================
+clean epochs of the eyes-open stretches (of 58), by system:
+           min  median  max
+system                     
+BrainAmp    23    50.0   58
+EPOC Flex    9    47.0   57
+LiveAmp     29    58.0   58
+participants who enter (at least 20 clean epochs in all three recordings, no missing value): eyes open 17 of 19; eyes closed 19; both 17
+  not entering with eyes open: ['001', '013']
+the predictions are judged (at least 15 participants enter): True; P5 (at least 15 enter both states): True
+eyes open, 2-60 s: 17 participants x 3 systems = 51 recordings, 134 features
+  variance shares (Cell 22's formula): between participants 0.5739, between systems 0.1638
+  measures (Cell 22's lines) and decoding of the system (chance 0.333):
+              within_rms  between_share  rank_r    icc  decoding_package  decoding_one_left_out
+none               0.640          0.574   0.531  0.431             0.839                  0.843
+device-z           0.542          0.693   0.531  0.553             0.022                  0.000
+ComBat             0.551          0.681   0.531  0.538             0.150                  0.216
+PC-remove(3)       0.736          0.445   0.265  0.198             0.422                  0.353
+Destroyer          0.824          0.320   0.001 -0.002             0.400                  0.353
+  (our simulated three-site designs of 19 participants, eyes open, Cell 98b: between systems, medians of the ten triples 0.038 to 0.216, percentiles 0.026 to 0.271; between participants, medians 0.753 to 0.909, lowest 2.5th percentile 0.695)
+
+rank agreement of log alpha power between the systems (Spearman over the participants), by channel:
+         BA-EM  BA-LA  EM-LA  lowest  highest   mean
+channel                                             
+Fp1      0.863  0.870  0.843   0.843    0.870  0.859
+Fp2      0.926  0.895  0.887   0.887    0.926  0.903
+F7       0.784  0.794  0.860   0.784    0.860  0.813
+F3       0.721  0.782  0.836   0.721    0.836  0.779
+Fz       0.551  0.873  0.816   0.551    0.873  0.747
+F4       0.716  0.782  0.909   0.716    0.909  0.802
+F8       0.841  0.824  0.880   0.824    0.880  0.848
+T7       0.615  0.809  0.623   0.615    0.809  0.682
+C3       0.828  0.850  0.838   0.828    0.850  0.839
+Cz       0.681  0.819  0.841   0.681    0.841  0.780
+C4       0.929  0.848  0.850   0.848    0.929  0.876
+T8       0.836  0.858  0.880   0.836    0.880  0.858
+P7       0.532  0.826  0.787   0.532    0.826  0.715
+P3       0.419  0.787  0.613   0.419    0.787  0.606
+Pz       0.417  0.784  0.292   0.292    0.784  0.498
+P4       0.735  0.816  0.816   0.735    0.816  0.789
+P8       0.493  0.787  0.738   0.493    0.787  0.672
+O1       0.145  0.772  0.363   0.145    0.772  0.426
+O2       0.100  0.600  0.547   0.100    0.600  0.416
+  mean over the three pairs at O1 and O2: 0.421; over all 19 channels: lowest pair 0.10, highest 0.93, mean 0.73
+
+mean within-participant difference against the BrainAmp:
+                LiveAmp minus BrainAmp  EPOC Flex minus BrainAmp
+logbp_alpha_O1                  -0.181                    -0.270
+logbp_delta_C3                  -0.168                     0.596
+apexp_C3                         0.145                     0.152
+apexp_O1                         0.247                     0.203
+iaf                             -0.794                    -0.824
+  exponent, over the 19 channels: LiveAmp minus BrainAmp -0.034 to +0.357; EPOC Flex minus BrainAmp -0.300 to +0.246
+
+eyes closed minus eyes open, log alpha power at O1, mean / SD of the within-participant difference (17 participants), by system and after each correction of the table of both states:
+              BrainAmp  EPOC Flex  LiveAmp
+none             1.245      1.247    1.707
+device-z         1.245      1.247    1.707
+ComBat           1.245      1.247    1.707
+PC-remove(3)     0.223      0.195    0.590
+Destroyer       -0.106      0.233    0.329
+
+THE SIX PREDICTIONS (17 participants; thresholds fixed for 19):
+  P1  between-system share 0.164; predicted between 0.026 and 0.271: YES
+  P2  between-participant share 0.574; predicted below 0.695: YES
+  P3  rank agreement of alpha power at O1 and O2 0.421; predicted at least 0.7: NO
+  P4  exponent at C3, LiveAmp minus BrainAmp +0.145, EPOC Flex minus BrainAmp +0.152; predicted both no larger in size than 0.31: YES
+  P5  eyes-closed effect at O1: BrainAmp 1.24, EPOC Flex 1.25, LiveAmp 1.71; predicted at least 0.8 in each system: YES
+  P6  three principal components removed: ICC 0.431 -> 0.198, rank agreement 0.531 -> 0.265; predicted both lower: YES
+  held: ['P1', 'P2', 'P4', 'P5', 'P6']; did not hold: ['P3']; not judged: none
+
+not predictions (by construction; for the record):
+  device-z: within-participant RMS 0.640 -> 0.542 (lower: True); ICC 0.431 -> 0.553 (higher: True); eyes-closed effect changed by at most 6.7e-16
+  ComBat: within-participant RMS 0.640 -> 0.551 (lower: True); ICC 0.431 -> 0.538 (higher: True); eyes-closed effect changed by at most 6.7e-16
+  Destroyer: rank agreement 0.001, ICC -0.002, decoding 0.353 (chance 0.333); eyes-closed effect -0.11, 0.23, 0.33
+[3 s]
+
+======================== F  reported without prediction: eyes closed; the window 14-60 s; the 41 features of the earlier kind ========================
+eyes closed, 2-60 s: 19 participants x 3 systems = 57 recordings, 134 features
+  variance shares (Cell 22's formula): between participants 0.5581, between systems 0.1881
+  measures (Cell 22's lines) and decoding of the system (chance 0.333):
+              within_rms  between_share  rank_r    icc  decoding_package  decoding_one_left_out
+none               0.653          0.558   0.502  0.416             0.839                  0.860
+device-z           0.545          0.693   0.502  0.552             0.017                  0.000
+ComBat             0.554          0.681   0.502  0.536             0.161                  0.123
+PC-remove(3)       0.702          0.491   0.316  0.257             0.333                  0.175
+Destroyer          0.823          0.321  -0.001 -0.001             0.444                  0.439
+  (simulated, eyes closed, Cell 98b: between systems 0.023 to 0.250; between participants, lowest 2.5th percentile 0.716; largest shift of the exponent at C3 0.324)
+  rank agreement of alpha power at O1 and O2: 0.502; exponent at C3, LiveAmp minus BrainAmp +0.052, EPOC Flex minus BrainAmp +0.141
+
+eyes open, 14-60 s: 13 participants x 3 systems = 39 recordings, 134 features
+  variance shares (Cell 22's formula): between participants 0.5744, between systems 0.1776
+  measures (Cell 22's lines) and decoding of the system (chance 0.333):
+              within_rms  between_share  rank_r    icc  decoding_package  decoding_one_left_out
+none               0.640          0.574   0.535  0.439             0.822                  0.795
+device-z           0.541          0.703   0.535  0.571             0.044                  0.000
+ComBat             0.555          0.687   0.535  0.551             0.256                  0.282
+PC-remove(3)       0.757          0.414   0.207  0.162             0.344                  0.282
+Destroyer          0.831          0.308  -0.005 -0.013             0.356                  0.282
+  rank agreement of alpha power at O1 and O2: 0.424; exponent at C3, LiveAmp minus BrainAmp +0.096, EPOC Flex minus BrainAmp +0.146
+
+eyes closed, 14-60 s: 19 participants x 3 systems = 57 recordings, 134 features
+  variance shares (Cell 22's formula): between participants 0.5453, between systems 0.1921
+  measures (Cell 22's lines) and decoding of the system (chance 0.333):
+              within_rms  between_share  rank_r    icc  decoding_package  decoding_one_left_out
+none               0.662          0.545   0.484  0.400             0.800                  0.842
+device-z           0.554          0.681   0.484  0.533             0.017                  0.000
+ComBat             0.563          0.669   0.484  0.518             0.167                  0.175
+PC-remove(3)       0.705          0.487   0.312  0.251             0.317                  0.175
+Destroyer          0.823          0.321  -0.001 -0.001             0.444                  0.439
+  (simulated, eyes closed, Cell 98b: between systems 0.023 to 0.250; between participants, lowest 2.5th percentile 0.716; largest shift of the exponent at C3 0.324)
+  rank agreement of alpha power at O1 and O2: 0.507; exponent at C3, LiveAmp minus BrainAmp +0.055, EPOC Flex minus BrainAmp +0.121
+
+the 41 features of the earlier kind (the lines of Cell 21: 8 channels, reference as recorded, 256 Hz, high-pass 0.5 Hz, no further filter; eyes open, 2-60 s): 19 participants enter
+eyes open, 2-60 s, 41 features: 19 participants x 3 systems = 57 recordings, 41 features
+  variance shares (Cell 22's formula): between participants 0.3552, between systems 0.4744
+  measures (Cell 22's lines) and decoding of the system (chance 0.333):
+              within_rms  between_share  rank_r    icc  decoding_package  decoding_one_left_out
+none               0.783          0.355   0.470  0.241             0.789                  0.772
+device-z           0.548          0.667   0.470  0.513             0.017                  0.018
+ComBat             0.555          0.659   0.470  0.502             0.217                  0.193
+PC-remove(3)       0.691          0.497   0.290  0.272             0.300                  0.246
+Destroyer          0.831          0.306  -0.015 -0.020             0.378                  0.421
+  beside the earlier three-system recordings (12 participants, 3 minutes, eyes open): 0.708 between participants, 0.109 between devices; rank agreement of alpha power at O1 and O2 there 0.81, here 0.651
+[10 s]
+
+======================== G  reported without prediction: pairs of systems recorded on one day and days apart; the two controls for the two Brain Products systems ========================
+distance between two recordings of one participant (root mean square difference over the 134 standardized features), eyes open:
+                   count         mean        median       
+same_day           False True   False  True   False  True 
+pair                                                      
+BrainAmp-EPOC Flex    11     6  1.040  0.974  1.057  0.975
+BrainAmp-LiveAmp       5    12  1.069  0.835  1.037  0.791
+EPOC Flex-LiveAmp     11     6  1.353  1.279  1.314  1.188
+  all pairs: on one day 0.981 (n 24); days apart 1.173 (n 27). Descriptive: which pairs share a day is not balanced over the systems.
+
+the two candidate controls, BrainAmp and LiveAmp, eyes open (19 participants with both; the EPOC Flex has no signal at these frequencies):
+  means by system:
+          nc_line50  nc_hf_floor
+device                          
+BrainAmp       0.32        -1.08
+LiveAmp        1.87        -1.14
+  within-system SD: {'nc_line50': 0.51, 'nc_hf_floor': 0.38}
+  gate (within-system |Spearman| with log alpha power at O1; the paper's limit 0.2): {'nc_line50': 0.353, 'nc_hf_floor': 0.18}
+  support, nc_line50: gap between the two system means 1.550 | / mean within-system SD (0.505) = 3.07 | / mean within-system range (1.961) = 0.79 | the two ranges do not overlap: False
+  support, nc_hf_floor: gap between the two system means 0.063 | / mean within-system SD (0.385) = 0.16 | / mean within-system range (1.306) = 0.05 | the two ranges do not overlap: False
+  the BrainAmp by its rate (it was recorded at 250 Hz for some participants and at 500 Hz for others):
+      nc_line50       nc_hf_floor      
+          count  mean       count  mean
+fs                                     
+250.0         9  0.17           9 -1.20
+500.0        10  0.46          10 -0.96
+[0 s]
+
+======================== H  the environment of this runtime, and what was decided ========================
+versions: {'python': '3.13.18', 'numpy': '2.4.6', 'scipy': '1.16.3', 'pandas': '2.2.3', 'sklearn': '1.6.1', 'mne': '1.13.2', 'fooof': '1.1.0', 'neuroCombat': 'no version given'}
+readers agree with MNE's: True; the authors' table: Spearman 0.944, at least 0.6: True
+predictions: P1 YES, P2 YES, P3 NO, P4 YES, P5 YES, P6 YES
+[0 s]
